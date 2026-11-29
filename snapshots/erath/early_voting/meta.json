@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-11-28T16:27:13Z",
-  "html_sha256": "58dc57d0c5f41d89f49f53315c06efd79865ad31f9fc23b16ee0ae6881645c9b",
+  "fetched_at": "2026-11-29T16:34:10Z",
+  "html_sha256": "ea9df3987ac57998996483afdf61a2b304c4835fe28e23d7cbcdac307b5a33c9",
   "text_sha256": "94df130c471a0c545095f4882e977d4c61f68aef83d6f9fb932aeda4ddfb14b4",
-  "byte_size": 142018,
+  "byte_size": 142031,
   "title": "Current Elections | Erath County, TX",
   "noncitizen_voting": {
     "present": false,
