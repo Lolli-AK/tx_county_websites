@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-29T16:34:10Z",
-  "html_sha256": "db64a03cc932824ba1ab223b44695ab889af4bd27a4531f7833b95933f48e690",
+  "fetched_at": "2026-11-30T20:35:09Z",
+  "html_sha256": "4373a4fa6d18f6823ebedb10b5e8915372305c28f2c376fc7bafad928dc0119d",
   "text_sha256": "438e264e6c431289bac892bb2645ecebd4eaf33f39e3c7819bf16a58eabed660",
-  "byte_size": 19759,
+  "byte_size": 19763,
   "title": "Welcome to the Official Website of Orange County, Texas - Early Voting Totals",
   "noncitizen_voting": {
     "present": false,

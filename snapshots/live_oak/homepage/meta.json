@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-29T16:34:10Z",
-  "html_sha256": "47c990f8adacee6577a77d347c883cf4fd964277b38a129e744a176f479f79ee",
+  "fetched_at": "2026-11-30T20:35:09Z",
+  "html_sha256": "82a7b1a409d37047954510e3467fd7abaa8ef32b2f58c695c6e4d6f6c6464e97",
   "text_sha256": "46a21882554794d74b73e0fb276b63ea1eefd70893db21f13aded4c5d81902dc",
-  "byte_size": 79162,
+  "byte_size": 79404,
   "title": "Home Page - Live Oak County",
   "noncitizen_voting": {
     "present": false,

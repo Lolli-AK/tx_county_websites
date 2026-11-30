@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-29T16:34:10Z",
-  "html_sha256": "788a5587ef67bfff7faf8b578f9afda4eb55483f0908107a23d02b6029377446",
+  "fetched_at": "2026-11-30T20:35:09Z",
+  "html_sha256": "71fabce947a79ebb12110ba01676f6a7f626be93965e43c6279899cb395d94c0",
   "text_sha256": "25299ba1f9ef1ad72cdaee7be10ef1dee6394fe5489251e44ec2825f74ce95e9",
-  "byte_size": 44962,
+  "byte_size": 44966,
   "title": "Welcome to the Official Website of Orange County, Texas - Election Results",
   "noncitizen_voting": {
     "present": false,

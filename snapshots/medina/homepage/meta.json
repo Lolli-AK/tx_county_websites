@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-29T16:34:10Z",
-  "html_sha256": "4c2351389d1d0d085f93584ab4295e6a58f652b884b820fd06f8bd2a3ed1e317",
+  "fetched_at": "2026-11-30T20:35:09Z",
+  "html_sha256": "e0fc90f911f3833f5b4ee989d85a36f6c6ff71a89c5444868c55a923f11dbdc0",
   "text_sha256": "58b1bd89189d491e4ae199965e612399ed85cc79594e023fa7338cf35f1310ae",
-  "byte_size": 54902,
+  "byte_size": 54616,
   "title": "Homepage | Medina County TX",
   "noncitizen_voting": {
     "present": false,

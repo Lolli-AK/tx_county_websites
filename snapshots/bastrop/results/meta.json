@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-11-29T16:34:10Z",
-  "html_sha256": "3b1a9a37f0a61bdff2d768dbd0b13c7cbec1e37eac4ea0ef8f6cff00dfbff80f",
-  "text_sha256": "5aaf7b9a3e8fa964279f6862a4c3c2a3122b9c3e42628bd57f3f4306f2c9143d",
+  "fetched_at": "2026-11-30T20:35:09Z",
+  "html_sha256": "d77ad4ac4b2c2c52514cd5e91bff5ed9889783e457dcaeb12163a869bbe0ec7e",
+  "text_sha256": "e06487a191f8af32d5363583280a639cd2dd7e032afd325ab20cda04cd3b0415",
   "byte_size": 39883,
   "title": "Election Results - Bastrop County, TX Elections",
   "noncitizen_voting": {

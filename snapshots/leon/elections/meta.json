@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-29T16:34:10Z",
-  "html_sha256": "8df3971ab7b9adb53a695480f33831929dcddef14b8e5486ef70efbb10836e6d",
+  "fetched_at": "2026-11-30T20:35:09Z",
+  "html_sha256": "5cb299796c726fb22214e62e346d31dc3eda4f3f248092507e4fd2288515862b",
   "text_sha256": "ee6c14fcbe0bef867920f1e025b6db8c11863db56db9a9c5fb34aa5abad023c4",
-  "byte_size": 339591,
+  "byte_size": 340017,
   "title": "Leon County, Texas",
   "noncitizen_voting": {
     "present": false,
