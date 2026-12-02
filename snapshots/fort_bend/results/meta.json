@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-30T20:35:09Z",
-  "html_sha256": "064cf40020aabeb2751b5c29057fc9689bbc6447dadda6426ca1574e18d691c2",
+  "fetched_at": "2026-12-02T05:05:44Z",
+  "html_sha256": "a9756ca0aed91c64bec452d0ef5d2470ad45811f93076ada8def06cb1ac6b4fb",
   "text_sha256": "7d87e897f2034af141153b2d45f2f6fa9b49f04c2c049918879fc099313a7e99",
-  "byte_size": 158478,
+  "byte_size": 158496,
   "title": "2026 Election Results | Fort Bend County",
   "noncitizen_voting": {
     "present": false,

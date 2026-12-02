@@ -11,9 +11,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-11-30T20:35:09Z",
-  "html_sha256": "bf59c75b192d6e099e8cd5e98a8f1c8d973846dc496ac7a4e83b2542c8e10df9",
-  "text_sha256": "15ef7a08562e0593b86b0b3fcc9146f59fa8737a2e387d312d4f8702f8ad9511",
+  "fetched_at": "2026-12-02T05:05:44Z",
+  "html_sha256": "bb69ade21b64c85270ad8edef1dddc6d46548b5358764e60f12d028e0afe9e6e",
+  "text_sha256": "265088fedec499a930b4dbba291b0d3f7a557ddf0144739f625db538754ad4a2",
   "byte_size": 44993,
   "title": "Election Day Vote Centers - El Paso County, TX Elections | El Paso County Elections Department",
   "noncitizen_voting": {

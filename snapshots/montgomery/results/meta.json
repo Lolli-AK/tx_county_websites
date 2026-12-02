@@ -10,9 +10,9 @@
   "content_type": "text/html",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-30T20:35:09Z",
-  "html_sha256": "9121eda08e3c853423364738ce251ec3248d8dbe1b937737b7a0871595047ce2",
-  "text_sha256": "0d822656283415a7e8896fb046a6169caba87f0112c9b161f327aabda0b91546",
+  "fetched_at": "2026-12-02T05:05:44Z",
+  "html_sha256": "0cd2aab2c6b1a24ca01dd83818ffcfc50fc59963de90be0ad57081dbd4d8b1ee",
+  "text_sha256": "a472837fe8eadca64aab60ada1061c20d4f206fd3f32f687aa2c2d2dc0709179",
   "byte_size": 119353,
   "title": "Montgomery County Elections Results Archive",
   "noncitizen_voting": {

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-30T20:35:09Z",
-  "html_sha256": "84d9217fb1ed25dab74bec0b334e3f7f774d9f22ce67415801473b2be4657eff",
+  "fetched_at": "2026-12-02T05:05:44Z",
+  "html_sha256": "9a4429fa7873a88129523e0f3c28fbc8f3c76846b4790153b4528cfff32a6a09",
   "text_sha256": "ab8a10388ad2374e9c8348b000fb344550f321a14560c3b56a811ffe9f161b91",
-  "byte_size": 94174,
+  "byte_size": 94132,
   "title": "Uvalde County Texas Official Website",
   "noncitizen_voting": {
     "present": false,

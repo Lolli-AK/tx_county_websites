@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-30T20:35:09Z",
-  "html_sha256": "96b881e96c7f07fa6f5c6a8ec79e45b94196f1bc6e3e1f7fe6075d2ce2547717",
+  "fetched_at": "2026-12-02T05:05:44Z",
+  "html_sha256": "bbe7c700505c5e0f954f70160cb3cfc065152f76d080c344e4a06c83d9067b58",
   "text_sha256": "f5249e63cb3e4f8fa17b701cebfb03d01b648c86d7d6538b0535c902b97d8cf6",
-  "byte_size": 224590,
+  "byte_size": 224593,
   "title": "Washington County, Texas",
   "noncitizen_voting": {
     "present": false,

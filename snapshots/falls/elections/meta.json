@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-30T20:35:09Z",
-  "html_sha256": "e1c69f0cea6d975b00659b47283ae26735a23feac6e6a330a20127df8ab09163",
+  "fetched_at": "2026-12-02T05:05:44Z",
+  "html_sha256": "2598ef6a7bc62c6a7d7d9c8cf9e57d3ed7b1e1127773499157b87b9ac5455f58",
   "text_sha256": "f6ca86daa52d8e76e8f3851c134552130456f2675bb5b7f0aaeffd3cea06383a",
-  "byte_size": 209916,
+  "byte_size": 209982,
   "title": "Elections | Falls County, Texas",
   "noncitizen_voting": {
     "present": false,
