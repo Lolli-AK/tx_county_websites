@@ -2,19 +2,20 @@
   "county": "Real",
   "page_type": "elections",
   "requested_url": "https://www.co.real.tx.us/page/real.Elections",
-  "final_url": "https://www.co.real.tx.us/page/real.Elections",
+  "final_url": "https://www.co.real.tx.us/page/Elections",
   "redirect_chain": [
-    "https://www.co.real.tx.us/page/real.Elections"
+    "https://www.co.real.tx.us/page/real.Elections",
+    "https://www.co.real.tx.us/page/Elections"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-02T05:05:44Z",
-  "html_sha256": "89903129dbf3ad1da071a7dbb77d641ac94470ae246b8fef88ff4e36add78dfe",
-  "text_sha256": "c389c20e7aaf1aff67bb8ade198edd36caedeaabc9fe5777059a62ac384e2204",
-  "byte_size": 181709,
-  "title": "Real County, Texas",
+  "fetched_at": "2026-12-03T09:31:21Z",
+  "html_sha256": "50acc473b6c1c0151e4b7575a21f7f45a36cebf0feaba54ab67a5ae8ca6c468f",
+  "text_sha256": "9746a4aa63c58fd7340119ab38674624e0b34f49044cab56aa1cff7279e3f0ba",
+  "byte_size": 106907,
+  "title": "Elections | Real County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

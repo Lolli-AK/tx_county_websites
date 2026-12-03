@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-02T05:05:44Z",
-  "html_sha256": "56f86a9e46e02a01513048aaea8143cc9147dfbecf5b11f54fd5872782446038",
-  "text_sha256": "b2da092ce880771a47fa06e80289ce72567a297adb08ebf8464ffb091413acdc",
-  "byte_size": 297528,
+  "fetched_at": "2026-12-03T09:31:21Z",
+  "html_sha256": "770cbe62bfda11682b0735ea8a82c8b48437145599d3ef39059e7a68c86dfe18",
+  "text_sha256": "27775210110ccd56bc5a360784e4948be058886589f9ebcc697bd48a006a07b9",
+  "byte_size": 308105,
   "title": "Armstrong County, Texas",
   "noncitizen_voting": {
     "present": false,
@@ -27,7 +27,7 @@
       "fvap",
       "military_overseas_voter"
     ],
-    "count": 7
+    "count": 8
   },
   "error": null
 }

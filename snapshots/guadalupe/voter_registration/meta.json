@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-02T05:05:44Z",
-  "html_sha256": "37166f178d94e9377b1bab9735350c31c007e8be51bb8290ee11c4b41b828618",
+  "fetched_at": "2026-12-03T09:31:21Z",
+  "html_sha256": "dd1350ba6948b61f0d6ab6fda161c3932ada1bde3770190aa48b72063b9628d0",
   "text_sha256": "3be78a2a287461fb37b71bbfd65a24dc3814d653d51ad12cb46fbf6bec31eb65",
-  "byte_size": 47507,
+  "byte_size": 47469,
   "title": "Voter Registration | Guadalupe County, Texas",
   "noncitizen_voting": {
     "present": false,

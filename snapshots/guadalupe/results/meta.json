@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-02T05:05:44Z",
-  "html_sha256": "c91e09672e5f5ab8aaf0c2d454f188878c21cead53e2989115f87aa5b69aefcf",
+  "fetched_at": "2026-12-03T09:31:21Z",
+  "html_sha256": "bd3950482148fbeadc0f1d5bf88b724c49d9b0f7759d5cef39207bdb655afebf",
   "text_sha256": "405beb4453ebc7390311f76c2ae2a16df2892ee69a1ad84423078b66e3a31e3f",
-  "byte_size": 257482,
+  "byte_size": 257444,
   "title": "Elections History | Guadalupe County, Texas",
   "noncitizen_voting": {
     "present": false,

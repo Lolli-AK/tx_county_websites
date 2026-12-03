@@ -2,19 +2,20 @@
   "county": "Young",
   "page_type": "elections",
   "requested_url": "https://www.co.young.tx.us/page/young.Elections",
-  "final_url": "https://www.co.young.tx.us/page/young.Elections",
+  "final_url": "https://www.co.young.tx.us/page/Elections",
   "redirect_chain": [
-    "https://www.co.young.tx.us/page/young.Elections"
+    "https://www.co.young.tx.us/page/young.Elections",
+    "https://www.co.young.tx.us/page/Elections"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-02T05:05:44Z",
-  "html_sha256": "1ecca3b23f2bd56df9454ca1904fac63326c0e95a7e2976a6b67d7296c3b814a",
-  "text_sha256": "85eadf886872d2c8339099b16824e0f86422a881fcadc2a4a1eddc142c2306aa",
-  "byte_size": 51465,
-  "title": "Young County, Texas",
+  "fetched_at": "2026-12-03T09:31:21Z",
+  "html_sha256": "e6603b3546aa41b15ed85177d16c6f2ca8a9aab385597afc51f2ee9eaae07d66",
+  "text_sha256": "ec0ce77e401f353797cff76494a7b9ee0ae33e27d52a36ad9c301ddec5f91dc8",
+  "byte_size": 60481,
+  "title": "Elections & Voting | Young County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

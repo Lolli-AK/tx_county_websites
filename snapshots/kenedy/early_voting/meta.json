@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-02T05:05:44Z",
-  "html_sha256": "eae626ee22f90bfc68bc6d32ca97ab14ab45bb5b01df38d2849662141757b669",
+  "fetched_at": "2026-12-03T09:31:21Z",
+  "html_sha256": "539c5c4620812d4d6f38d595567a53db49b527b1e7584639dec8f0e2bc4157ff",
   "text_sha256": "7deaea1f09092c55df7f09474c44ae5202756f340f627446ae7d50bcacc4ecab",
-  "byte_size": 106269,
+  "byte_size": 106283,
   "title": "Current Election – Kenedy County",
   "noncitizen_voting": {
     "present": false,

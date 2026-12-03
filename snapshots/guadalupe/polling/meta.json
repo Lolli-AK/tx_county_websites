@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-02T05:05:44Z",
-  "html_sha256": "6424fb75635eda8f92708738cc0dc2d821792330b0bc2cdf6e633763921a3906",
+  "fetched_at": "2026-12-03T09:31:21Z",
+  "html_sha256": "bdc1cb12e0b0cc6a241ded54ff46c8d9852a98c14c0fcf8c1dbd59c1b1ef50d0",
   "text_sha256": "10f0b2f2c8d2f9daad397e0ecbe75b4b2dd4415fbce7d2f31487086cdf016bec",
-  "byte_size": 49683,
+  "byte_size": 49645,
   "title": "Justices of the Peace Maps | Guadalupe County, Texas",
   "noncitizen_voting": {
     "present": false,

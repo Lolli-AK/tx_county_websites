@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-02T05:05:44Z",
-  "html_sha256": "21ad56478230741244bb27f888d7eb8b1a63ba3fbcc59b87a5ef2a9c419447ca",
+  "fetched_at": "2026-12-03T09:31:21Z",
+  "html_sha256": "bf1d9aae2986f81c1b4656774afb0520366986db3b2eded65fa3076aa99cde73",
   "text_sha256": "200ac84c7c168a4264b2f4ac9e3e56a677771825777ef79cb214490195497d71",
-  "byte_size": 120801,
+  "byte_size": 120806,
   "title": "Current/Upcoming Elections – Midland County, TX Elections",
   "noncitizen_voting": {
     "present": false,

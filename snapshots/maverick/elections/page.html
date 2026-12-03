@@ -80,9 +80,9 @@
       Maverick County, TX
      </span>
      <div class="flex items-center gap-2">
-      <a aria-label="Current weather: 59 degrees Fahrenheit" class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-white/10 hover:bg-white/20 ring-1 ring-white/20 text-white font-bold text-[11px] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300" href="/weather">
+      <a aria-label="Current weather: 69 degrees Fahrenheit" class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-white/10 hover:bg-white/20 ring-1 ring-white/20 text-white font-bold text-[11px] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300" href="/weather">
        <span>
-        59°F
+        69°F
        </span>
       </a>
       <div aria-label="Language selector" class="lang-pill" role="group">
@@ -260,6 +260,28 @@
     </div>
    </div>
   </header>
+  <aside aria-label="Latest agenda" class="bg-gradient-to-r from-amber-500 via-amber-400 to-amber-500 text-amber-950 border-y border-amber-600/50 shadow-sm" role="region">
+   <div class="container mx-auto px-3 sm:px-4 py-1.5 flex items-center justify-between gap-3 min-w-0">
+    <div class="flex items-center gap-2 min-w-0">
+     <span class="shrink-0 inline-flex w-6 h-6 rounded-md bg-amber-900/15 ring-1 ring-amber-900/20 items-center justify-center">
+     </span>
+     <span class="hidden sm:inline text-[10px] uppercase tracking-widest font-extrabold shrink-0">
+      Agenda
+     </span>
+     <span aria-hidden="true" class="hidden sm:inline-block w-px h-4 bg-amber-900/30 shrink-0">
+     </span>
+     <span class="text-xs sm:text-sm font-bold md:truncate leading-snug">
+      Commissioners Court Regular Meeting ·
+      <span class="font-bold">
+       Wednesday, December 9, 2026 at 5:00 PM
+      </span>
+     </span>
+    </div>
+    <a class="shrink-0 inline-flex items-center justify-center gap-1 bg-amber-900 hover:bg-amber-950 text-white px-2.5 py-1 rounded-md font-bold text-[11px] sm:text-xs transition shadow-sm" href="/agendas/138">
+     View
+    </a>
+   </div>
+  </aside>
   <main class="flex-1 focus:outline-none" id="main" tabindex="-1">
    <section class="bg-gradient-to-b from-[var(--county-primary)]/5 to-transparent border-b border-ink-200">
     <div class="container mx-auto px-4 py-14">
@@ -290,101 +312,60 @@
       <p class="mt-3 text-sm md:text-base text-blue-100 leading-relaxed max-w-3xl">
        Summary of Precinct Returns certified on November 16, 2026. The totals include early voting votes by precinct.
       </p>
-      <ul class="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <ul class="mt-7 grid gap-3 sm:grid-cols-3">
        <li class="min-w-0">
-        <figure class="rounded-2xl bg-white text-ink-900 p-3 shadow-lg h-full flex flex-col">
-         <button aria-label="View full size: Page 1 · Federal and State" class="block w-full rounded-xl overflow-hidden bg-ink-100 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-300" data-cert="0" type="button">
-          <img alt="Page 1 · Federal and State. U.S. Senator, U.S. Representative Districts 23 and 28, Governor." class="w-full h-auto hover:opacity-95 transition" height="1305" loading="lazy" src="https://pub-3ec9fd02caf74c549229cabadbf2564d.r2.dev/elections/results/2026/official/summary-of-precinct-returns-page-1-federal-state.webp" width="720"/>
-         </button>
-         <figcaption class="mt-3 px-1 flex-1 flex flex-col">
-          <span class="block font-extrabold leading-snug">
+        <a class="group flex h-full items-start gap-3 rounded-2xl bg-white/10 hover:bg-white/15 ring-1 ring-white/15 p-4 transition focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-300" href="https://pub-HEX.r2.dev/elections/results/2026/official/summary-of-precinct-returns-page-1-federal-state.webp" rel="noopener" target="_blank">
+         <span class="min-w-0">
+          <span class="block font-bold leading-snug group-hover:underline">
            Page 1 · Federal and State
           </span>
-          <span class="block text-xs text-ink-600 mt-1 leading-relaxed">
+          <span class="block text-xs text-blue-100 mt-1 leading-relaxed">
            U.S. Senator, U.S. Representative Districts 23 and 28, Governor
           </span>
-          <span class="mt-3 flex gap-3 text-sm font-bold">
-           <button class="text-[var(--county-primary)] hover:underline" data-cert="0" type="button">
-            View full size
-           </button>
-           <a class="text-[var(--county-primary)] hover:underline" download="" href="https://pub-HEX.r2.dev/elections/results/2026/official/summary-of-precinct-returns-page-1-federal-state.webp">
-            Download
-           </a>
-          </span>
-         </figcaption>
-        </figure>
+         </span>
+        </a>
        </li>
        <li class="min-w-0">
-        <figure class="rounded-2xl bg-white text-ink-900 p-3 shadow-lg h-full flex flex-col">
-         <button aria-label="View full size: Page 2 · Judicial and County" class="block w-full rounded-xl overflow-hidden bg-ink-100 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-300" data-cert="1" type="button">
-          <img alt="Page 2 · Judicial and County. Courts of Appeals, District Judges 293rd and 365th, County Judge, County Court at Law, District Clerk, County Clerk, County Treasurer." class="w-full h-auto hover:opacity-95 transition" height="1199" loading="lazy" src="https://pub-3ec9fd02caf74c549229cabadbf2564d.r2.dev/elections/results/2026/official/summary-of-precinct-returns-page-2-judicial-county.webp" width="720"/>
-         </button>
-         <figcaption class="mt-3 px-1 flex-1 flex flex-col">
-          <span class="block font-extrabold leading-snug">
+        <a class="group flex h-full items-start gap-3 rounded-2xl bg-white/10 hover:bg-white/15 ring-1 ring-white/15 p-4 transition focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-300" href="https://pub-HEX.r2.dev/elections/results/2026/official/summary-of-precinct-returns-page-2-judicial-county.webp" rel="noopener" target="_blank">
+         <span class="min-w-0">
+          <span class="block font-bold leading-snug group-hover:underline">
            Page 2 · Judicial and County
           </span>
-          <span class="block text-xs text-ink-600 mt-1 leading-relaxed">
+          <span class="block text-xs text-blue-100 mt-1 leading-relaxed">
            Courts of Appeals, District Judges 293rd and 365th, County Judge, County Court at Law, District Clerk, County Clerk, County Treasurer
           </span>
-          <span class="mt-3 flex gap-3 text-sm font-bold">
-           <button class="text-[var(--county-primary)] hover:underline" data-cert="1" type="button">
-            View full size
-           </button>
-           <a class="text-[var(--county-primary)] hover:underline" download="" href="https://pub-HEX.r2.dev/elections/results/2026/official/summary-of-precinct-returns-page-2-judicial-county.webp">
-            Download
-           </a>
-          </span>
-         </figcaption>
-        </figure>
+         </span>
+        </a>
        </li>
        <li class="min-w-0">
-        <figure class="rounded-2xl bg-white text-ink-900 p-3 shadow-lg h-full flex flex-col">
-         <button aria-label="View full size: Page 3 · Commissioners and Justices of the Peace" class="block w-full rounded-xl overflow-hidden bg-ink-100 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-300" data-cert="2" type="button">
-          <img alt="Page 3 · Commissioners and Justices of the Peace. County Commissioners Precincts 1, 2 and 4, Justices of the Peace Precincts 1, 2, 3 (Places 1 and 2) and 4." class="w-full h-auto hover:opacity-95 transition" height="1205" loading="lazy" src="https://pub-3ec9fd02caf74c549229cabadbf2564d.r2.dev/elections/results/2026/official/summary-of-precinct-returns-page-3-commissioners-jp.webp" width="720"/>
-         </button>
-         <figcaption class="mt-3 px-1 flex-1 flex flex-col">
-          <span class="block font-extrabold leading-snug">
+        <a class="group flex h-full items-start gap-3 rounded-2xl bg-white/10 hover:bg-white/15 ring-1 ring-white/15 p-4 transition focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-300" href="https://pub-HEX.r2.dev/elections/results/2026/official/summary-of-precinct-returns-page-3-commissioners-jp.webp" rel="noopener" target="_blank">
+         <span class="min-w-0">
+          <span class="block font-bold leading-snug group-hover:underline">
            Page 3 · Commissioners and Justices of the Peace
           </span>
-          <span class="block text-xs text-ink-600 mt-1 leading-relaxed">
+          <span class="block text-xs text-blue-100 mt-1 leading-relaxed">
            County Commissioners Precincts 1, 2 and 4, Justices of the Peace Precincts 1, 2, 3 (Places 1 and 2) and 4
           </span>
-          <span class="mt-3 flex gap-3 text-sm font-bold">
-           <button class="text-[var(--county-primary)] hover:underline" data-cert="2" type="button">
-            View full size
-           </button>
-           <a class="text-[var(--county-primary)] hover:underline" download="" href="https://pub-HEX.r2.dev/elections/results/2026/official/summary-of-precinct-returns-page-3-commissioners-jp.webp">
-            Download
-           </a>
-          </span>
-         </figcaption>
-        </figure>
+         </span>
+        </a>
        </li>
       </ul>
+      <a class="group mt-6 flex items-start gap-4 rounded-2xl bg-white text-ink-900 p-5 shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-300" href="https://pub-HEX.r2.dev/elections/2026-general/Post_Election_Hand_Count_Audit_December_2_2026.pdf" rel="noopener" target="_blank">
+       <span class="shrink-0 inline-flex items-center justify-center w-12 h-12 rounded-xl bg-gradient-to-br from-blue-700 to-blue-900 text-white shadow-md">
+       </span>
+       <span class="min-w-0 flex-1">
+        <span class="block text-[10px] font-extrabold uppercase tracking-widest text-blue-700">
+         Audit · December 2, 2026
+        </span>
+        <span class="block mt-1 font-extrabold leading-snug group-hover:text-[var(--county-primary)]">
+         Summary and Certification of Post-Election Hand Count Audit Results
+        </span>
+        <span class="block text-xs text-ink-600 mt-1 leading-relaxed">
+         Electronic tabulation compared with the hand count (early voting, Election Day and ballots by mail), completed December 1, 2026 · Marianna Flores-Garcia, General Custodian of Election Records · PDF, 15 pages
+        </span>
+       </span>
+      </a>
      </div>
-    </div>
-    <div aria-label="Results certificate" aria-modal="true" class="fixed inset-0 z-[1200] hidden bg-black/95 text-white" id="cert-viewer" role="dialog">
-     <div class="absolute inset-x-0 top-0 flex items-center justify-between p-3 z-10">
-      <span aria-live="polite" class="text-sm font-semibold tabular-nums px-2" id="cv-count">
-      </span>
-      <button aria-label="Close" class="w-11 h-11 grid place-items-center rounded-full bg-white/10 hover:bg-white/20" id="cv-close" type="button">
-      </button>
-     </div>
-     <div class="absolute inset-0 flex overflow-x-auto snap-x snap-mandatory" id="cv-track">
-      <div class="w-full h-full shrink-0 snap-center overflow-y-auto px-2 pt-16 pb-6 sm:px-16">
-       <img alt="Page 1 · Federal and State" class="mx-auto w-full max-w-3xl h-auto select-none bg-white" data-src="https://pub-HEX.r2.dev/elections/results/2026/official/summary-of-precinct-returns-page-1-federal-state.webp" draggable="false"/>
-      </div>
-      <div class="w-full h-full shrink-0 snap-center overflow-y-auto px-2 pt-16 pb-6 sm:px-16">
-       <img alt="Page 2 · Judicial and County" class="mx-auto w-full max-w-3xl h-auto select-none bg-white" data-src="https://pub-HEX.r2.dev/elections/results/2026/official/summary-of-precinct-returns-page-2-judicial-county.webp" draggable="false"/>
-      </div>
-      <div class="w-full h-full shrink-0 snap-center overflow-y-auto px-2 pt-16 pb-6 sm:px-16">
-       <img alt="Page 3 · Commissioners and Justices of the Peace" class="mx-auto w-full max-w-3xl h-auto select-none bg-white" data-src="https://pub-HEX.r2.dev/elections/results/2026/official/summary-of-precinct-returns-page-3-commissioners-jp.webp" draggable="false"/>
-      </div>
-     </div>
-     <button aria-label="Previous page" class="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 w-12 h-12 grid place-items-center rounded-full bg-white/10 hover:bg-white/25 disabled:opacity-30" id="cv-prev" type="button">
-     </button>
-     <button aria-label="Next page" class="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 w-12 h-12 grid place-items-center rounded-full bg-white/10 hover:bg-white/25 disabled:opacity-30" id="cv-next" type="button">
-     </button>
     </div>
    </section>
    <section class="container mx-auto px-4 pt-10">

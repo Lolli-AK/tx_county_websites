@@ -6,14 +6,14 @@
   "redirect_chain": [
     "https://wichitacountytx.com/"
   ],
-  "http_status": 202,
-  "content_type": "text/html",
-  "render_mode": "headless",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-02T05:05:44Z",
-  "html_sha256": "de84c19f09c031f4a26cea55c4c9c40b711abfeeb8b781b765d751a31da9f8cc",
-  "text_sha256": "5d7b87874c7c10930414e6720270a8e4a1116675d3f5b95803f4f93c846f4156",
-  "byte_size": 49784,
+  "fetched_at": "2026-12-03T09:31:21Z",
+  "html_sha256": "c761e7098b43666a9332980e79ea32d71110869d5c5df1d2aa74685802348234",
+  "text_sha256": "e7303c945b542b44634138726beb435525ab62c088b76441a0a3ceddf06bcea2",
+  "byte_size": 45752,
   "title": "Wichita County | Wichita County",
   "noncitizen_voting": {
     "present": false,
