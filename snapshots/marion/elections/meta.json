@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://marioncountytaxoffice.com/elections/"
   ],
-  "http_status": 403,
-  "content_type": "text/html",
+  "http_status": null,
+  "content_type": null,
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-03T09:31:21Z",
-  "html_sha256": "80f6219d5c8526276263b593105791c8c58148174243e782b32d24922688ad51",
-  "text_sha256": "9319cb7d2e6c377765eaae716a7ffdef6ea15b73a0a8c8123ed62fa3f799d716",
-  "byte_size": 387,
-  "title": "Checking your browser...",
+  "fetched_at": "2026-12-04T16:29:45Z",
+  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "byte_size": 0,
+  "title": null,
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content; headless_hard_timeout: killed after 180s"
+  "error": "plain_fetch_error: ConnectError: [Errno -3] Temporary failure in name resolution"
 }

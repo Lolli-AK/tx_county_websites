@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.deltacountytx.com/tax-assessor-collector/page/voter-registration"
   ],
-  "http_status": 403,
+  "http_status": 200,
   "content_type": "text/html; charset=UTF-8",
-  "render_mode": "headless",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-03T09:31:21Z",
-  "html_sha256": "993ae06dc70b9bddb5fe76fbcdf1811800605d889070ef1c0649e9ce67cdeb20",
-  "text_sha256": "3616de7ffc103d1b057e9d939c1a527dfd4e46f43f46dcae981d89604f34cd1b",
-  "byte_size": 3216,
-  "title": "Just a moment...",
+  "fetched_at": "2026-12-04T16:29:45Z",
+  "html_sha256": "f9ad286adfcfa6747d2fda2395cbfb3a09539835ace0c624a69a7e4c07b6d359",
+  "text_sha256": "229b97a21c30e11911d0cb1fd807d72d11017ae78de47229eb89024224580c9f",
+  "byte_size": 89785,
+  "title": "Voter Registration | Delta County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content"
+  "error": null
 }

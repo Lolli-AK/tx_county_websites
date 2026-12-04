@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-03T09:31:21Z",
-  "html_sha256": "29f501994f54636fcfbb4c5e4349b3ad5aac8189d17b9957cfee0a5d4015d67c",
+  "fetched_at": "2026-12-04T16:29:45Z",
+  "html_sha256": "08c7f0e9706300c431d1cebc73dba5b907249db4e5d6917ab943d8a4eb6bba8f",
   "text_sha256": "ed59a0f8f0bb04b0e00d1ed5d61f4b98fc5dfcf71d3afb2a8bec4c507d050fe0",
-  "byte_size": 44494,
+  "byte_size": 44339,
   "title": "Election Results (Archive) | Wise County, TX",
   "noncitizen_voting": {
     "present": false,
