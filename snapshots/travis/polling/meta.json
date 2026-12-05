@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-04T16:29:45Z",
-  "html_sha256": "b531c5d3c0b4a787d1ad5bba611c97fd45400a377c85511c0c8276795e3c8660",
+  "fetched_at": "2026-12-05T16:39:24Z",
+  "html_sha256": "7b0f4f3517b75bff56a67067dbdc03ea94eef667b2cb38e049fd359f8ba9b87b",
   "text_sha256": "aebc992d3cde3100d9bf66e1c6d81040d47b307b5faa2c08e13def4f852ac45d",
-  "byte_size": 83780,
+  "byte_size": 83778,
   "title": "Current Election – Travis County Clerk",
   "noncitizen_voting": {
     "present": false,

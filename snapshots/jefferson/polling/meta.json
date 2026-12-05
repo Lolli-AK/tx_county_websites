@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-04T16:29:45Z",
-  "html_sha256": "87c912508e6e7b08084996ac87da166fe91d749766b857c01ff4015f45e69dbf",
+  "fetched_at": "2026-12-05T16:39:24Z",
+  "html_sha256": "04596d65fc7a024b1728401f5555de5c9f0db8ff9160d5712f790c55b67bb5f4",
   "text_sha256": "4ae4e5676c64a037b47ac3e7a6d52741a6f0e21b00a8d70aec6dd54ff18f69dd",
-  "byte_size": 132732,
+  "byte_size": 132604,
   "title": "Election Polling Locations & Times – Jefferson County, Texas",
   "noncitizen_voting": {
     "present": false,

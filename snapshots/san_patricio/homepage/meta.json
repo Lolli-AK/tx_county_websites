@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-04T16:29:45Z",
-  "html_sha256": "122215c9b7ceb01544ffa42fb0eb678b35a4a1f501fd440036fbe106eb340b2d",
+  "fetched_at": "2026-12-05T16:39:24Z",
+  "html_sha256": "b5c6b3b55366612615ae5615bd45c51282ca0c6dad892624ec400908a8fa22da",
   "text_sha256": "3da14d2973b5902dae064cc82327a305f514893a5bf089ec199143d6fc5e0ab7",
-  "byte_size": 57183,
+  "byte_size": 57205,
   "title": "San Patricio County Homepage | San Patricio County,Tx",
   "noncitizen_voting": {
     "present": false,

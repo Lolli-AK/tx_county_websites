@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-04T16:29:45Z",
-  "html_sha256": "db1ffa98e05ad07d76208afc63d7564ec742362c518a668dede100c5c89dad6a",
+  "fetched_at": "2026-12-05T16:39:24Z",
+  "html_sha256": "3a58c74799a99b396dc1d11c58d00a2ed794135662f8e446545d6cbbb5c9bb48",
   "text_sha256": "5b307568e5f93e582c1b2b3388de8e56f0e3410b4198c178a424aac0d03ee5a3",
-  "byte_size": 180134,
+  "byte_size": 180176,
   "title": "Elections Administrator | claycounty",
   "noncitizen_voting": {
     "present": false,

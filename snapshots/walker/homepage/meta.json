@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-04T16:29:45Z",
-  "html_sha256": "67463a3cfd4fd05abee51532b356829ce0dc5d1df9dce9d138062124ba63ce52",
+  "fetched_at": "2026-12-05T16:39:24Z",
+  "html_sha256": "e70ed5ef5c84f8291f6416b13e284965f224f0c7fca5ea7f0c27f7b49250f9a8",
   "text_sha256": "4939a717e541fcdac598ccc20aea091237941f18f20d5e8fe85cc772cd39099d",
-  "byte_size": 30650,
+  "byte_size": 30505,
   "title": "Home / Walker County, TX",
   "noncitizen_voting": {
     "present": false,

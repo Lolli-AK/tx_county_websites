@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-04T16:29:45Z",
-  "html_sha256": "5368b916bf9e968d8c3cc3a515a0a36f7409944564b33a99d22c0cbb2d222612",
+  "fetched_at": "2026-12-05T16:39:24Z",
+  "html_sha256": "d88b748164af559c5446c37fde24b82e77ef4ead9b990b6ff3beb09876ede542",
   "text_sha256": "4d52d7c401e4eddf1c9112e22517aa1aa29c52705025f833c18761b0b4eee8dc",
-  "byte_size": 131512,
+  "byte_size": 131384,
   "title": "Archived Election Results – Jefferson County, Texas",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-04T16:29:45Z",
-  "html_sha256": "4ba106553a04ef9f4ba2c866fa570793334785afd0373d5fa5609a05377b6704",
+  "fetched_at": "2026-12-05T16:39:24Z",
+  "html_sha256": "55fcb10b6dfb8f4f6451c2f472839b852c6a9dc4ecea8c841d1ffc070e57aee5",
   "text_sha256": "0d6f72d940a28498859d29b151d8f12d7178eb1377c9934da5588bdd9cc5729e",
-  "byte_size": 28990,
+  "byte_size": 29032,
   "title": "Uvalde County Elections",
   "noncitizen_voting": {
     "present": false,
