@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "dad8cb29af663cdb489b8e4156d908038ae7ac12fb53fd75f829492ef59b1c3d",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "54d31bd36de09eca4d13111c58aba942825afe41c0e6022710e0a8ec586a0730",
   "text_sha256": "176ccbf7c4b66d5e82b330369fb5d6306ecf08505627236a2d75ed5f436b0380",
-  "byte_size": 46911,
+  "byte_size": 46850,
   "title": "Register to Vote | Andrews County, TX",
   "noncitizen_voting": {
     "present": false,

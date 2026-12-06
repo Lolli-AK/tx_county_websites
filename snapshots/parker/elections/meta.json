@@ -11,10 +11,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "c749ab48257a4fdbc95e8b00ea1615ecdca5da1499b7969762edfa80f13cfc91",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "cec2a9c5ef89121ed6e65104383884abd1832661c22ccf06f2b5c1bef4654103",
   "text_sha256": "e0af7a7a0c1e2639c3bdbd1dbb85b72cfc9936992d93d75ae5409ff09d4bf80e",
-  "byte_size": 45822,
+  "byte_size": 45834,
   "title": "Staff Directory • Elections",
   "noncitizen_voting": {
     "present": false,

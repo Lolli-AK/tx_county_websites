@@ -7,26 +7,24 @@
     "https://www.vctx.org/page/elections.upcoming",
     "https://www.victoriacountytx.gov/page/elections.upcoming"
   ],
-  "http_status": 200,
+  "http_status": 404,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "22ca3e399eacae02f0c27e3f43d3c14a466873042b5b3da0725266823d1920f1",
-  "text_sha256": "c22fc5ce3c5be26efebdf2cf617ef6f6abbd60e4fdc9e814ea817920d2f6900a",
-  "byte_size": 65046,
-  "title": "November 3 General Election | Victoria County, TX",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "d527ed3737d860626bf55a8f364885c419ffbc9b0bb6f73ebebf1de08bb7cbb3",
+  "text_sha256": "5d933966ebbfdd71bab3a9e39a3c8e8f8f6122f307d92845a87b1fafe77f0ecc",
+  "byte_size": 40742,
+  "title": "Custom404 • Victoria County, TX • CivicEngage",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "military_overseas_voter"
-    ],
-    "count": 1
+    "present": false,
+    "terms": [],
+    "count": 0
   },
   "error": null
 }

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "681e76d699a421e758ac350acf11a842a7c9603027eb60b825806c6dbcf51f64",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "5a26216ef498c8199423659f91c194e2644ea8caad881f47d4d1271bea29b8b8",
   "text_sha256": "5bbc4d3d9283922be90b169cfe95b18ab2295b61496b49ab916523f05fc31e51",
-  "byte_size": 74359,
+  "byte_size": 74432,
   "title": "Voter Registration Information | Ellis County, TX Official Website",
   "noncitizen_voting": {
     "present": false,

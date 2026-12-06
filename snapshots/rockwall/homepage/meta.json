@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "fc4b42f1f6e17f48212e119bb5fbfb3bc50950dac926e01e7be5c0f5c6d1a682",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "ea21b6b07297e92a990cf662ec575e35c4a7b6d76591fb396ad8ce18c7df2234",
   "text_sha256": "578f89723e247ed4bceb2e0bce3627ad7d52f2be090840f2c98d7c73fbe2bb96",
-  "byte_size": 61294,
+  "byte_size": 61080,
   "title": "Rockwall County-Official Website | Official Website",
   "noncitizen_voting": {
     "present": false,

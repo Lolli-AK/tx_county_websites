@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "659475d60418e938b84b530601ba3fb8b3fa31869776a47139cc32b00aed1ef2",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "8d45e7ea8e628ffa9e5e9f615821be11621b8a6b205e835e1023414b48b4b596",
   "text_sha256": "7305fe9f57d60c74db199cc7d37d3f8640649d042dd7871130b9745417a57bd5",
-  "byte_size": 40495,
+  "byte_size": 40333,
   "title": "Custom404 • Webb County, TX • CivicEngage",
   "noncitizen_voting": {
     "present": false,

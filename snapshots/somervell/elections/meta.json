@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "4175a016170b5bc2c460dfb3fae23481839329a8df88dfa6e68292c1b938a80c",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "f35f976dd29b5ba0f1955a6c33befe74714baa4516acf1f569aade7902949e0f",
   "text_sha256": "b07baa9b2bdff9105a280e59275978bba783c43181bc36378e282e5c496cda61",
-  "byte_size": 49385,
+  "byte_size": 49503,
   "title": "Elections | Somervell County, TX",
   "noncitizen_voting": {
     "present": false,

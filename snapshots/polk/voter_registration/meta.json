@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "45a41a6a0fa2c8f373cfb79ec9c66fedbbef3e3a862d99f98b79d3a63a80ba8b",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "4a6c42268fc5619f7a788e5d3bb4c2b37093b29cf6d3e2822a6fe8cf14e9ac43",
   "text_sha256": "4203ce42ed7f2a2267ba23d0e5f734cc2e8d6b2d9af406ac241b38fe6ff56a92",
-  "byte_size": 44124,
+  "byte_size": 44001,
   "title": "Voter Registration | Polk County, TX",
   "noncitizen_voting": {
     "present": false,

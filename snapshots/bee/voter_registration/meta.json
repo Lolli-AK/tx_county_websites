@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "65d3894571a3e4ba97bb3bb5efdf7603edc8be6f6b1bdbd32b8e84fd22ee8d8a",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "2abedd84e511393f4971a3f1bfe1bc57fc494196f6705787a9e48c155d027622",
   "text_sha256": "85fe87e33cc4daa7e3088e2c5f6a4f532abe4922d3e80b344eca9087108b7f93",
-  "byte_size": 40259,
+  "byte_size": 40269,
   "title": "Voter Registration | Bee County, TX",
   "noncitizen_voting": {
     "present": false,

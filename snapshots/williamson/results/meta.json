@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "2875da861d953156d3cba49071fdb6c6b1fabae2b0367ea0bf6fb416bd110894",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "28317c2235d9f2ee513ce526ba9c6c08b37961a5fe385efd4a8f40922f3f59ed",
   "text_sha256": "ab62e653254cde90a48cbbc0e6540cda582dee09b0ba9a9e217bd933a5fc01ce",
-  "byte_size": 282305,
+  "byte_size": 282420,
   "title": "Results Archive | Williamson County, TX",
   "noncitizen_voting": {
     "present": false,

@@ -37,8 +37,6 @@
     Skip to Main Content
    </a>
   </div>
-  <form id="frmReferenceFormForTelerikEditorDialogs">
-  </form>
   <input id="GoogleMapsKey" type="hidden"/>
   <input id="cpcDomain" type="hidden"/>
   <input id="hdnStructureID" type="hidden"/>
@@ -71,22 +69,22 @@
          <div data-cprole="structuralContainer" id="mainNavTS">
           <nav aria-label="Main" class="siteNav mainNav" data-cprole="nav" id="mainNav">
            <ol class="rootNavMenu" data-parent="1" id="mainNavMenu" role="menu">
-            <li class="topMenuItem" data-displaymegamenu="True" data-pageid="27" id="MainItem27" role="none">
+            <li class="topMenuItem hasChildren" data-displaymegamenu="True" data-pageid="27" id="MainItem27" role="none">
              <a aria-controls="mainNavMegaMenu27" aria-expanded="false" aria-haspopup="true" class="navMainItem mainNavItem mainNavItem1" href="/27/Elected-RANDOM" id="mainNavElectedGovernment" role="menuitem" target="_self">
               Elected Government
              </a>
             </li>
-            <li class="topMenuItem" data-displaymegamenu="True" data-pageid="35" id="MainItem35" role="none">
+            <li class="topMenuItem hasChildren" data-displaymegamenu="True" data-pageid="35" id="MainItem35" role="none">
              <a aria-controls="mainNavMegaMenu35" aria-expanded="false" aria-haspopup="true" class="navMainItem mainNavItem mainNavItem2" href="/35/Departments" id="mainNavDepartments" role="menuitem" target="_self">
               Departments
              </a>
             </li>
-            <li class="topMenuItem" data-displaymegamenu="True" data-pageid="101" id="MainItem101" role="none">
+            <li class="topMenuItem hasChildren" data-displaymegamenu="True" data-pageid="101" id="MainItem101" role="none">
              <a aria-controls="mainNavMegaMenu101" aria-expanded="false" aria-haspopup="true" class="navMainItem mainNavItem mainNavItem3" href="/101/Services" id="mainNavServices" role="menuitem" target="_self">
               Services
              </a>
             </li>
-            <li class="topMenuItem" data-displaymegamenu="True" data-pageid="9" id="MainItem9" role="none">
+            <li class="topMenuItem hasChildren" data-displaymegamenu="True" data-pageid="9" id="MainItem9" role="none">
              <a aria-controls="mainNavMegaMenu9" aria-expanded="false" aria-haspopup="true" class="navMainItem mainNavItem mainNavItem4" href="/9/How-Do-I" id="mainNavHowDoI" role="menuitem" target="_self">
               How Do I...
              </a>
@@ -181,7 +179,7 @@
                  </div>
                 </div>
                 <div class="widgetBody cpGrid cpGrid2">
-                 <nav aria-labelledby="GraphicLinkHeaderText" class="widgetGraphicLinksNav">
+                 <nav class="widgetGraphicLinksNav">
                   <div class="row wide">
                    <div class="col col1 first">
                     <ul class="semanticList">
@@ -237,7 +235,7 @@
                  </div>
                 </div>
                 <div class="widgetBody cpGrid cpGrid2">
-                 <nav aria-labelledby="GraphicLinkHeaderText" class="widgetGraphicLinksNav">
+                 <nav class="widgetGraphicLinksNav">
                   <div class="row wide">
                    <div class="col col1 first">
                     <ul class="semanticList">
@@ -295,7 +293,7 @@
                  </div>
                 </div>
                 <div class="widgetBody cpGrid cpGrid2">
-                 <nav aria-labelledby="GraphicLinkHeaderText" class="widgetGraphicLinksNav">
+                 <nav class="widgetGraphicLinksNav">
                   <div class="row wide">
                    <div class="col col1 first">
                     <ul class="semanticList">
@@ -351,7 +349,7 @@
                  </div>
                 </div>
                 <div class="widgetBody cpGrid cpGrid2">
-                 <nav aria-labelledby="GraphicLinkHeaderText" class="widgetGraphicLinksNav">
+                 <nav class="widgetGraphicLinksNav">
                   <div class="row wide">
                    <div class="col col1 first">
                     <ul class="semanticList">
@@ -660,16 +658,16 @@ Saturday
                            </time>
                           </span>
                          </td>
-                         <td class="today">
-                          <a href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=5&amp;CID=14%2C22" tabindex="0">
+                         <td>
+                          <span>
                            <time datetime="2026-12-05">
                             5
                            </time>
-                          </a>
+                          </span>
                          </td>
                         </tr>
                         <tr>
-                         <td>
+                         <td class="today">
                           <span>
                            <time datetime="2026-12-06">
                             6
@@ -879,18 +877,6 @@ Saturday
                       <input name="day-list" type="hidden"/>
                       <div class="col col1 first">
                        <ol class="semanticList">
-                        <li class="widgetItem" data-event-i-d="867">
-                         <h4 class="widgetTitle">
-                          Sat, Dec. 5
-                         </h4>
-                         <div class="widgetDesc">
-                          <strong>
-                           <a href="/Calendar.aspx?EID=867">
-                            Election Day for District 8 Special Election
-                           </a>
-                          </strong>
-                         </div>
-                        </li>
                         <li class="widgetItem" data-event-i-d="868">
                          <h4 class="widgetTitle">
                           Mon, Dec. 7
@@ -915,10 +901,6 @@ Saturday
                           </strong>
                          </div>
                         </li>
-                       </ol>
-                      </div>
-                      <div class="col col1 last">
-                       <ol class="semanticList">
                         <li class="widgetItem" data-event-i-d="870">
                          <h4 class="widgetTitle">
                           Tue, Dec. 8
@@ -931,6 +913,10 @@ Saturday
                           </strong>
                          </div>
                         </li>
+                       </ol>
+                      </div>
+                      <div class="col col1 last">
+                       <ol class="semanticList">
                         <li class="widgetItem" data-event-i-d="871">
                          <h4 class="widgetTitle">
                           Thu, Dec. 10
@@ -951,6 +937,18 @@ Saturday
                           <strong>
                            <a href="/Calendar.aspx?EID=872">
                             Judge Oscar Liendo Christmas Breakfast
+                           </a>
+                          </strong>
+                         </div>
+                        </li>
+                        <li class="widgetItem" data-event-i-d="873">
+                         <h4 class="widgetTitle">
+                          Sat, Dec. 12
+                         </h4>
+                         <div class="widgetDesc">
+                          <strong>
+                           <a href="/Calendar.aspx?EID=873">
+                            Election Day for Joint General Runoff Election
                            </a>
                           </strong>
                          </div>
@@ -1492,7 +1490,7 @@ Saturday
                  </div>
                 </div>
                 <div class="widgetBody cpGrid cpGrid3">
-                 <nav aria-labelledby="GraphicLinkHeaderText" class="widgetGraphicLinksNav">
+                 <nav class="widgetGraphicLinksNav">
                   <div class="row wide">
                    <div class="col col1 first">
                     <ul class="semanticList">
@@ -1810,6 +1808,7 @@ Saturday
    <div id="google_translate_element">
    </div>
   </div>
+  <input id="hdnLiveEditTabsModuleID" type="hidden"/>
   <div>
   </div>
   <div class="hidden activeWidgetSkinComponentsOnPageJson">

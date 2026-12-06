@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "133e0f77be79a522bbf321e473d25ec8f6b09e0cb82005bef426ce2329339830",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "19ea856e12db11a1bb4531c6d663ca80afc6a3c845ba7f10a961ae40e689b295",
   "text_sha256": "2ed7bb4281ee3e889c683e1cdbe9c13e28810e75c232f8990aa223b7559e2472",
-  "byte_size": 72193,
+  "byte_size": 72449,
   "title": "Elections Administration | Erath County, TX",
   "noncitizen_voting": {
     "present": false,

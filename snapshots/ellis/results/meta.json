@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "65f6eab3843eae920468f8e1e54063198bdb572104279c12d02982ecc0c32124",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "2092e86196f9308b467113a4e5cb0d85bf0338f76571f06108c1d5af8e9a1714",
   "text_sha256": "6698d9da20ef4675fbc8fd96c1087748bb2a8fdbca22747c8e1e1a678dcd986f",
-  "byte_size": 54272,
+  "byte_size": 54345,
   "title": "Prior Election Results | Ellis County, TX Official Website",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "042a3bc0383a3869b3bc77a23086c13917755390b25866e7248aea422cb07674",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "4789befd7952197dc0c534678d01423f51c56449f146cf93163c7fb58c480816",
   "text_sha256": "9f5ff775e54abc5217fd0f35f42548fb744b885cd160d83d63b337713d7134b8",
-  "byte_size": 59522,
+  "byte_size": 59440,
   "title": "Gillespie County, TX | Official Website",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "d16aee9ac718e0629ce2f90e958c1da54f11dfcd3d6086465a67fccda50b4d5a",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "31f8c9a574e38a1f9d47784b247fb18cd62ac436330e82306aeb9031718ccc3c",
   "text_sha256": "4db97c05e39e5c1b6ba4b3546e7621069b5057580f327bd16159b37cbbe00ee0",
-  "byte_size": 44326,
+  "byte_size": 44507,
   "title": "Register to Vote | Randall County, TX",
   "noncitizen_voting": {
     "present": false,

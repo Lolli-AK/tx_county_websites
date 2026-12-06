@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "88b02c0a1a21c268b27b6acbd643b7c491b5ab9b0a995b8d21d6ecf6104e3f97",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "daecfc7b7d41b5a4e49f64b5145d9c8548d9ccde68acdedbcf9aed9797f25ae9",
   "text_sha256": "b13679a50698699532f297fd74663a823299eaaafdb95962b0c3ec17f1a4a4e0",
-  "byte_size": 55432,
+  "byte_size": 55619,
   "title": "Elections / Voter Registration | Henderson County, TX",
   "noncitizen_voting": {
     "present": false,

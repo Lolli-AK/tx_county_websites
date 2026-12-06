@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "7703c7e7faf5fcd0244ec6363e996d8a30279f928018adfa76d30e225b9f297b",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "3910bda01927ec9dd780eee2849e72d8a04cf1dc954424e85c6a808b82b7cc7d",
   "text_sha256": "213645bee861459044abd3da02417d48b311fde631233fbf03804b65763bb90e",
-  "byte_size": 42765,
+  "byte_size": 42674,
   "title": "Voter Registration Information | Gillespie County, TX",
   "noncitizen_voting": {
     "present": false,

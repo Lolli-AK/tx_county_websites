@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "6381370fadad4fa5190700b551f6a583b691c34b755fa884dd975c26b9c88ed2",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "aa0ee9fbb3a5f42f56e1a27a1f0bbab51262181bbf945fb71d2ea732988819e4",
   "text_sha256": "431a91a4d2471249abc51bd929a786b75ca29a8a81752e460126d679344a9e4f",
-  "byte_size": 144042,
+  "byte_size": 144122,
   "title": "Elections | Winkler County, TX",
   "noncitizen_voting": {
     "present": false,

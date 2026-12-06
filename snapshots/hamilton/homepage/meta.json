@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "40da7e726981fa3104617c7e6423205baf2bdb9123cd235f165393b43b26c546",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "6398dc82a7333dbd1db85a896ed78aa7d58f3f0887629faa1ef0c62b62f12cdd",
   "text_sha256": "2c7ba8955b83647c8027b92f68b166ef20099a2dc50dbcf12ebebb3d8c016b5a",
-  "byte_size": 103495,
+  "byte_size": 103357,
   "title": "Hamilton County, TX | Official Website",
   "noncitizen_voting": {
     "present": false,

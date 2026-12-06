@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "1969d2207592eaed5e28006616c28ff085f22ce95e69e0439da1d0c4fc427ebf",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "b95cdfff1a4e6746c0885049cd6358e30119cfb43d89b77488c4d819fabf1809",
   "text_sha256": "4c80a9fec426edb63d12174498ae179c0f6550b6cfdf4861e1541875c02c84ff",
-  "byte_size": 37233,
+  "byte_size": 37099,
   "title": "Custom404 • Haskell County, TX • CivicEngage",
   "noncitizen_voting": {
     "present": false,

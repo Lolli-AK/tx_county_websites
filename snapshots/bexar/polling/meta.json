@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.bexar.org/3184/Election-Day-Vote-Information"
   ],
-  "http_status": 404,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": 429,
+  "content_type": "text/html; charset=UTF-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "f2868201d9895b160d001a799218c27f6cc71e517f5e74d4cd09689c5cb829e7",
-  "text_sha256": "d8e4ca2034400245958020204b822afe28817ee38ce6f4ef64eb18bb044eb071",
-  "byte_size": 52083,
-  "title": "Custom404 • Bexar County, TX • CivicEngage",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "914e43d3de0d7adde847bdbc40008a65764480c375235cce6a9b471d4d595cbd",
+  "text_sha256": "2484f8099621d76858573c2321dd81c88d15004873730dbedd285241d4c6542e",
+  "byte_size": 3166,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

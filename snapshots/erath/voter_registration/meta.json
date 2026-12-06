@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "7f7612b2e6f08c2e59508c1f9531fab40989604d3707bbbdb2aa984405925997",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "e2ad748753fd10739accf0d6e1d6d9527380d7258dfa755c8edec4263903c1d0",
   "text_sha256": "237695c18cb1c4a328a5150974d28a3877577fc3780ff12ed03b8d9d715a6549",
-  "byte_size": 76127,
+  "byte_size": 76335,
   "title": "Voter Registration | Erath County, TX",
   "noncitizen_voting": {
     "present": false,

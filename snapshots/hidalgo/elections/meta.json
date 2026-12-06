@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "3fd0c5eb086e7ab248103aa245c735fcbba7d5626ebb58007e645535aba4fa2a",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "a8bc855eb87ba25a7add8cc0fa37e6348e467c104d6b178f775024f0696f4dfc",
   "text_sha256": "a1f403840ef0811a83309f4ee0b82557df0536e3000099bca0b61d904c14589c",
-  "byte_size": 81531,
+  "byte_size": 81631,
   "title": "Hidalgo County Elections Department | Hidalgo County, TX - Official Website",
   "noncitizen_voting": {
     "present": false,

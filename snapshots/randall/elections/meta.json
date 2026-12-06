@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "ab8c2a6271db6d754aebc292ac9b9ff4926e45f1382fa99b9f2683fa5138c945",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "692b7157f16da71a6d0f6c8a7a64e9873428a870a98ff82625f372e05e0f9c36",
   "text_sha256": "9afa6e824fbffd86e1bb2aaa7188f8f9ffba60333a01adcadea6ab3d64af1635",
-  "byte_size": 45994,
+  "byte_size": 45943,
   "title": "Voter Registration | Randall County, TX",
   "noncitizen_voting": {
     "present": false,

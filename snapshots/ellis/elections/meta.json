@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "1fe2932514be755810fc38b8b2070dc27a6b7276f33774f15a84d7f4b6bd7271",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "29626bb9c05b478e5c2c2067149f973e56724da6cdc232cfcfb2412f3a2172ae",
   "text_sha256": "2a20e229dfdb6ba486c3aa05c006f27431c53c497d7bc16817aff042aa2a6d0d",
-  "byte_size": 69229,
+  "byte_size": 69302,
   "title": "Elections | Ellis County, TX Official Website",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "bc63128d6836faa0782534b368eabb924da4b1c91107827196b88fb9d8dc776f",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "64c4310201d89886e833eabffa045ba411a8ecbce49ffda9c685f477b658842f",
   "text_sha256": "8447964bbd2e297a4ac4ab38818002cf86925622a7c3f76f68e3cfde117ab88c",
-  "byte_size": 76411,
+  "byte_size": 76486,
   "title": "Elections | Chambers County, TX",
   "noncitizen_voting": {
     "present": false,

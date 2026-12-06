@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "ff35b08155c1a230f7823216e1b86d710f92935e93b24f03b3b12eee5c6576a9",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "34dde34927d69ee8e1f3e97bfc02a2ad050519ab7cfcacf8f0f51749493bdc76",
   "text_sha256": "268bd166802c2e44726836b8c7f0e0973d6503f29ba45d35b868959ce25536cb",
-  "byte_size": 304142,
+  "byte_size": 304235,
   "title": "Election Notices - Van Zandt County",
   "noncitizen_voting": {
     "present": false,

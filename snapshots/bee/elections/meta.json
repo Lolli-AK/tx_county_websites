@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "7b4551a43ebd7d6ab9584aa3853ae06526177432d3fbed793be8850586fd3c94",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "9729104bd4aa76e6eff32033a883b94bde30ee3fa5f28ce236ddb450718f8dcc",
   "text_sha256": "327a2b95e7764372b23d2a0406ff58c5c9b9a1b229ec7da5d584d6635de9db15",
-  "byte_size": 60667,
+  "byte_size": 60859,
   "title": "Elections Administration | Bee County, TX",
   "noncitizen_voting": {
     "present": false,

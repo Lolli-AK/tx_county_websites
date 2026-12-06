@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "92835316813b0534c4e60ad79669dadd6a805bcc02a6b5b107514d2dd1a2c967",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "d3a6f1ff1be0cd3de16a2ca83eb258ea4402eca9ef8bca0097c684a7065d1299",
   "text_sha256": "6eae8eda95f94fb8380a6b243419fdfc6126243d97fa47eb69c03e4fbf012966",
-  "byte_size": 98359,
+  "byte_size": 98453,
   "title": "Current Election | Taylor County, TX - Official Website",
   "noncitizen_voting": {
     "present": false,

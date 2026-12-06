@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "e8763ebb2701ebbd9cc5cf153922f8ba83824fa87ccc7950892ef7a702257c0b",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "782c6e1c960d5c385c41e11ef14615062d649c587e3e5c173c9ff6dc5ca16c5e",
   "text_sha256": "b585ff5e9a652c961973458b2b1fd92ff835a36fdb0ba917e2198826bcd37a99",
-  "byte_size": 61811,
+  "byte_size": 61754,
   "title": "Current Election Information | Smith County, TX",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-05T16:39:24Z",
-  "html_sha256": "e825db2eaf8ba1e7d47a52da9890f97e7ff4bda499278fada9b30f7f5e6661ae",
+  "fetched_at": "2026-12-06T16:39:29Z",
+  "html_sha256": "9aecbdbcf03416ca80cb45b825e3a1bed9315b5ff679d1f750c7dc9f6442e037",
   "text_sha256": "ec40fa557d841e5db12c39e26db83d131acb9014ca6bf5e8eeb82c9ab641d992",
-  "byte_size": 95596,
+  "byte_size": 95865,
   "title": "Elections | Williamson County, TX",
   "noncitizen_voting": {
     "present": false,
