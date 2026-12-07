@@ -2,31 +2,28 @@
   "county": "Bexar",
   "page_type": "elections",
   "requested_url": "https://www.bexar.org/elections",
-  "final_url": "https://elections.bexar.gov/",
+  "final_url": "https://www.bexar.org/elections",
   "redirect_chain": [
-    "https://www.bexar.org/elections",
-    "https://elections.bexar.gov/"
+    "https://www.bexar.org/elections"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": 429,
+  "content_type": "text/html; charset=UTF-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-06T16:39:29Z",
-  "html_sha256": "6073a8d1fc0ed671195a377e2227d7ad05b73fd34bc0080e418395be82975c45",
-  "text_sha256": "c48c8d8aced7a874ce59697f062aa51ad6daac29da620164c4f4ae803f35afc9",
-  "byte_size": 106418,
-  "title": "Bexar County Elections, TX | Official Website",
+  "fetched_at": "2026-12-07T21:05:32Z",
+  "html_sha256": "25ff125a32eeb69186195c80b9b0e2be2c8db5dfd9908feb8d4dd646f381e49f",
+  "text_sha256": "0b6721dd9c5b6eb16522620876a52bf9488c4efdfe18457b3a290d49e673dcdf",
+  "byte_size": 3192,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "military_overseas_voter"
-    ],
-    "count": 1
+    "present": false,
+    "terms": [],
+    "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

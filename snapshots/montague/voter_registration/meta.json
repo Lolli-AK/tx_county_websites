@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-06T16:39:29Z",
-  "html_sha256": "04ffc0672bd4579cd07887b170df170ff378373e8a31440f8dd095dc2334dd81",
+  "fetched_at": "2026-12-07T21:05:32Z",
+  "html_sha256": "e9c6c6e3948974f89a93c80b8c7a13135267440ac87128f9333d501dbfc693e7",
   "text_sha256": "577dcdce08273ec95502a01e1c16f622cf5a2e9edd564819140ee5eeb13bae25",
-  "byte_size": 35710,
+  "byte_size": 35763,
   "title": "Montague County, Texas",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-06T16:39:29Z",
-  "html_sha256": "ef199bb4157a930a3d58e602e23180624072b7582cf2d7fa7de82ab0856bf1be",
+  "fetched_at": "2026-12-07T21:05:32Z",
+  "html_sha256": "48a37412cc818222a707842a1e6f41b93e9f59283949904e1b399fac1abbf997",
   "text_sha256": "d8ec0590dd1521e58424dacdb9ce113377765100d967786be755ec68a11c025e",
-  "byte_size": 31473,
+  "byte_size": 31912,
   "title": "Jefferson County TX",
   "noncitizen_voting": {
     "present": false,

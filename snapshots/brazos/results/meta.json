@@ -2,19 +2,20 @@
   "county": "Brazos",
   "page_type": "results",
   "requested_url": "https://elections.brazoscountytx.gov/results/",
-  "final_url": "https://elections.brazoscountytx.gov/results/",
+  "final_url": "https://elections.brazoscountytx.gov/results/?ki-cf-botcl=1",
   "redirect_chain": [
-    "https://elections.brazoscountytx.gov/results/"
+    "https://elections.brazoscountytx.gov/results/",
+    "https://elections.brazoscountytx.gov/results/?ki-cf-botcl=1"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=UTF-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=utf-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-06T16:39:29Z",
-  "html_sha256": "3f0619350ea8d852c200a2a03e881a3e085741d2e96fa7a334d41dbb812b3700",
-  "text_sha256": "1c65de8dec1a4053f046925bf4a0f5272d03b5e4758e9ef1509e40d270e1d1a3",
-  "byte_size": 77009,
-  "title": "Results – Brazos Votes",
+  "fetched_at": "2026-12-07T21:05:32Z",
+  "html_sha256": "1a2e9f265b61e707743731b2b7dd8b79d85010e5241b824d351029df3dac6f26",
+  "text_sha256": "31ad7bb0f1019def3907167b1289ddbb3c88e9bb15e6684abe1b0bcc0d705811",
+  "byte_size": 3237,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +26,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

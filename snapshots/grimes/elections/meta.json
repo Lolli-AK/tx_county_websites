@@ -2,15 +2,16 @@
   "county": "Grimes",
   "page_type": "elections",
   "requested_url": "http://grimescountytexas.gov/index.asp?SEC={0AAAC5B5-04F7-460F-87D2-8DFEFAE23817}",
-  "final_url": "http://grimescountytexas.gov/index.asp?SEC={0AAAC5B5-04F7-460F-87D2-8DFEFAE23817}",
+  "final_url": "https://grimescountytexas.gov/index.asp?SEC={0AAAC5B5-04F7-460F-87D2-8DFEFAE23817}",
   "redirect_chain": [
-    "http://grimescountytexas.gov/index.asp?SEC={0AAAC5B5-04F7-460F-87D2-8DFEFAE23817}"
+    "http://grimescountytexas.gov/index.asp?SEC={0AAAC5B5-04F7-460F-87D2-8DFEFAE23817}",
+    "https://grimescountytexas.gov/index.asp?SEC={0AAAC5B5-04F7-460F-87D2-8DFEFAE23817}"
   ],
   "http_status": 200,
   "content_type": "text/html",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-06T16:39:29Z",
+  "fetched_at": "2026-12-07T21:05:32Z",
   "html_sha256": "97e3c4a759d3eaa6af720518786d068a7a65cc3fcef312a573eaaaa97b805e02",
   "text_sha256": "a7fa01afd3ae3216ebd3a190be36541b3f16b3362755dd322442592ca61f67e3",
   "byte_size": 79335,
