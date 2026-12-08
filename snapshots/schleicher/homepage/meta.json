@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-07T21:05:32Z",
-  "html_sha256": "90f824a194f71a6de45d301d2878040850966d9f141426e6bd30e2c67ed732df",
+  "fetched_at": "2026-12-08T19:51:51Z",
+  "html_sha256": "eb5a29e0970cfd708129a84f39dfb115d1d2b8e9814efbdf49729587a2d851df",
   "text_sha256": "28b80352f331bbf487f97b4865d3206b2e7a4023c2c57821c3d7157d179386f0",
-  "byte_size": 43674,
+  "byte_size": 43654,
   "title": "Home | Schleicher County, TX",
   "noncitizen_voting": {
     "present": false,

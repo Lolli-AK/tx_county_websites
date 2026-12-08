@@ -2,28 +2,31 @@
   "county": "Bexar",
   "page_type": "elections",
   "requested_url": "https://www.bexar.org/elections",
-  "final_url": "https://www.bexar.org/elections",
+  "final_url": "https://elections.bexar.gov",
   "redirect_chain": [
-    "https://www.bexar.org/elections"
+    "https://www.bexar.org/elections",
+    "https://elections.bexar.gov"
   ],
-  "http_status": 429,
-  "content_type": "text/html; charset=UTF-8",
-  "render_mode": "headless",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-07T21:05:32Z",
-  "html_sha256": "25ff125a32eeb69186195c80b9b0e2be2c8db5dfd9908feb8d4dd646f381e49f",
-  "text_sha256": "0b6721dd9c5b6eb16522620876a52bf9488c4efdfe18457b3a290d49e673dcdf",
-  "byte_size": 3192,
-  "title": "Just a moment...",
+  "fetched_at": "2026-12-08T19:51:51Z",
+  "html_sha256": "2f0c47b5fc90c156e885515ad8e64e9244b42e1ec7c2be0d9fb13cf938b9fea0",
+  "text_sha256": "a9c67fa4db3a5cc0f7ceb2b6c0afc37d4c2cbdcb16824f737a0f2c2ca9bb3d5c",
+  "byte_size": 104689,
+  "title": "Bexar County Elections, TX | Official Website",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "military_overseas_voter"
+    ],
+    "count": 1
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content"
+  "error": null
 }

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-07T21:05:32Z",
-  "html_sha256": "630ec0a3901d0b13e8853dbdb31a9059994e36ec96041a8b8a00851a724fa86a",
+  "fetched_at": "2026-12-08T19:51:51Z",
+  "html_sha256": "bb75f9e09db1d1f3a84ab0cb0373b5999b91d50c9a3d28ff6420932050e56010",
   "text_sha256": "294c219baa3303284af9a65a1d7ebacef55f1abb0e4503ce8c4ad2e879737a5f",
-  "byte_size": 46426,
+  "byte_size": 46424,
   "title": "Election Results - Burnet County Elections",
   "noncitizen_voting": {
     "present": false,

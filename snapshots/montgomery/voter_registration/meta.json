@@ -10,9 +10,9 @@
   "content_type": "text/html",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-07T21:05:32Z",
-  "html_sha256": "44758562e9475702bbccde29e9e6d508549d2065944d8514b97d48eb3f429068",
-  "text_sha256": "06eefd11e5afa54f8d340c861532e17b589a46d54d297b9f7f45bd8c099d84e6",
+  "fetched_at": "2026-12-08T19:51:51Z",
+  "html_sha256": "41a9a08c05ff0ff8387dda80f9356e48b21c74014fb143578096ea594d065b4c",
+  "text_sha256": "f59a3917ea059f71d67fb195fdb3f55e877ab13b9705045505c61bb5505461b5",
   "byte_size": 17489,
   "title": "Montgomery County Elections Voter Registration",
   "noncitizen_voting": {

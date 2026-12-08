@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.co.bailey.tx.us/"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": null,
+  "content_type": null,
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-07T21:05:32Z",
-  "html_sha256": "1704183ceb7e94679a60079f7770e5e9cce97637721fe760138160d7e7d87949",
-  "text_sha256": "0ab09bdd86198c5c2cf95e9de04d675e547ef68d59117b3870c8305e7d44da0f",
-  "byte_size": 23736,
-  "title": "Bailey County, Texas",
+  "fetched_at": "2026-12-08T19:51:51Z",
+  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "byte_size": 0,
+  "title": null,
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "plain_fetch_error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.co.bailey.tx.us'. (_ssl.c:1018)"
 }

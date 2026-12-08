@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-07T21:05:32Z",
-  "html_sha256": "f9b31ea8345f1b7f11d016b484de24bb5385e9284708765cb3fbf9a2e9124c94",
+  "fetched_at": "2026-12-08T19:51:51Z",
+  "html_sha256": "43a8e1b8d668e2651bc171d434fa6ee2f372c9f61e22153376ae0eda87ac7bc3",
   "text_sha256": "d83ff728463dec1feb6112d10f6153a10fe8774844240c4ba05b712bcc417590",
-  "byte_size": 44942,
+  "byte_size": 44984,
   "title": "Denton County, TX Elections | Elections Information",
   "noncitizen_voting": {
     "present": false,

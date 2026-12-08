@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-07T21:05:32Z",
-  "html_sha256": "10f1fe9a0dbc1996333e13fad1438d8d61bbcfe8a92d57d06bbdbbeed4b993cd",
-  "text_sha256": "807f15bed0f0474f0c5f20707f7828a924ced6935b898610e57ee1f01b6b0e74",
-  "byte_size": 158759,
+  "fetched_at": "2026-12-08T19:51:51Z",
+  "html_sha256": "b1e08613537e03130ab5efc257a363269d21b7a5d81660c4384e708a47c68252",
+  "text_sha256": "83ca74cad9d89bc3c7edd0fff451be26a163c41ccad743e4d969eab88ebae0c3",
+  "byte_size": 176398,
   "title": "Upcoming Election – Franklin, TX",
   "noncitizen_voting": {
     "present": false,
@@ -25,7 +25,7 @@
     "terms": [
       "military_overseas_voter"
     ],
-    "count": 7
+    "count": 8
   },
   "error": null
 }

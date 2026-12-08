@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-07T21:05:32Z",
-  "html_sha256": "07d12e48628bc33489bf3bf0f066afe81a5c41dd3c2c502216b0e64094152862",
+  "fetched_at": "2026-12-08T19:51:51Z",
+  "html_sha256": "604c8adf41b91eec18fdbe9633f19f531a8c596cb6631d14f5706254709717a8",
   "text_sha256": "5932e3c4ce0ada734d6bef04bce96a407618c15c04e0d45b9c1a58d701aeff58",
-  "byte_size": 57096,
+  "byte_size": 57100,
   "title": "Elections - Parmer County",
   "noncitizen_voting": {
     "present": false,

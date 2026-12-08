@@ -6,28 +6,24 @@
   "redirect_chain": [
     "https://www.co.bailey.tx.us/page/bailey.Elections"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": null,
+  "content_type": null,
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-07T21:05:32Z",
-  "html_sha256": "e9243f3179c538c75b9387606e67898b6b9160d06ec1332e2164ccb78cb4a29b",
-  "text_sha256": "8cd9e18ddc4ee0b193e4ac51e440342e33d9f368328a06084c271c800d6cc6d5",
-  "byte_size": 261822,
-  "title": "Bailey County, Texas",
+  "fetched_at": "2026-12-08T19:51:51Z",
+  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "byte_size": 0,
+  "title": null,
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "uocava_form",
-      "fvap",
-      "military_overseas_voter"
-    ],
-    "count": 4
+    "present": false,
+    "terms": [],
+    "count": 0
   },
-  "error": null
+  "error": "plain_fetch_error: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.co.bailey.tx.us'. (_ssl.c:1018)"
 }

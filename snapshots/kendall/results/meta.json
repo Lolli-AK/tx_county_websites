@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-07T21:05:32Z",
-  "html_sha256": "0651fd7b50239530befd1e3b88af4d2a2cfc000ee251c1aead3c38c8749eb50d",
+  "fetched_at": "2026-12-08T19:51:51Z",
+  "html_sha256": "1eda9107ceeec9a91715d9474859a9bddec34919a4a54c0c0cef88aa45ba61a3",
   "text_sha256": "742e673e4e72e42d5eae7bf4cfbdec61cae79784cdbe900d4b27cc7989f8eb59",
-  "byte_size": 41076,
+  "byte_size": 41078,
   "title": "Election Results & Maps | Kendall County, TX",
   "noncitizen_voting": {
     "present": false,
