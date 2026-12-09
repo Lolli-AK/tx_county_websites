@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://wichitacountytx.com/"
   ],
-  "http_status": 200,
+  "http_status": 520,
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-08T19:51:51Z",
-  "html_sha256": "c761e7098b43666a9332980e79ea32d71110869d5c5df1d2aa74685802348234",
-  "text_sha256": "e7303c945b542b44634138726beb435525ab62c088b76441a0a3ceddf06bcea2",
-  "byte_size": 45752,
-  "title": "Wichita County | Wichita County",
+  "fetched_at": "2026-12-09T22:51:18Z",
+  "html_sha256": "d8446560bdde49259e704d2d2f4ace72cd23a0ad8f76fb6db377c79fe672aaa8",
+  "text_sha256": "318227015539918dd7f2d02d14c653c8a916fe8c21eaa1b2375ca9dbebef5016",
+  "byte_size": 7017,
+  "title": "wichitacountytx.com | 520: Web server is returning an unknown error",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

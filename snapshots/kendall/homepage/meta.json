@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.kendallcountytx.gov/"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": null,
+  "content_type": null,
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-08T19:51:51Z",
-  "html_sha256": "a064cdb6007868481872e23784974d886b85d6f887b9bae1734a2901a4ff5148",
-  "text_sha256": "f47ec323e2904a5ce3360c8908b49cf8ab8955272908bc133eedde55deaf095b",
-  "byte_size": 56057,
-  "title": "Kendall County, TX | Official Website",
+  "fetched_at": "2026-12-09T22:51:18Z",
+  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "byte_size": 0,
+  "title": null,
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "plain_fetch_error: ConnectTimeout: timed out"
 }

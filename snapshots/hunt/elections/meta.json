@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-08T19:51:51Z",
-  "html_sha256": "9c3b748820041e8042120cc92210f54d042fca5d8e2e6b35678c43630c6fa624",
+  "fetched_at": "2026-12-09T22:51:18Z",
+  "html_sha256": "551f1b6d97101adc960f74903b045637afdb5c291b83437686fd998c1abda707",
   "text_sha256": "8f834868016fa478728cb777d7522132cb88c3fa65486b5d00f4c16f051973fb",
-  "byte_size": 69646,
+  "byte_size": 69634,
   "title": "Elections-Voter Administration | Hunt County, Texas",
   "noncitizen_voting": {
     "present": false,

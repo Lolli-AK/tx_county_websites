@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.co.erath.tx.us/184/Elections-Administration"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-08T19:51:51Z",
-  "html_sha256": "580e89c882670abc6c5dc04d4efe9a028b535afaddf56b67841564a43f5816e6",
-  "text_sha256": "053da59404788d9ceea231e91d07ea51ed444858cd57bcd7fa707be279532403",
-  "byte_size": 54053,
-  "title": "Elections Administration | Erath County, TX",
+  "fetched_at": "2026-12-09T22:51:18Z",
+  "html_sha256": "194109e8d2049ebf8e5fc2d7fe16376a953f4d2577ec5af7dc48f4fcf0d7715e",
+  "text_sha256": "0d76d0e89acd21319b45800ab4d8bb57d3f3a4796d90247c1581139fa8af7d3d",
+  "byte_size": 3207,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

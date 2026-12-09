@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-08T19:51:51Z",
-  "html_sha256": "3b1957bc951209e5f061cf58ce449a56d4d4b40af84458055f5091a0b674abcd",
+  "fetched_at": "2026-12-09T22:51:18Z",
+  "html_sha256": "081487788a312fc46a2b2a45dfe2f5ce1f6df4b18c98a1cb7546b2736663ef58",
   "text_sha256": "0b54f17842ae969d45e2353e6a13871ae6c5522ca7a3a5b928aae1477cbc035a",
-  "byte_size": 29040,
+  "byte_size": 29038,
   "title": "Precinct Map – Atascosa County",
   "noncitizen_voting": {
     "present": false,

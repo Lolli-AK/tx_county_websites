@@ -6,27 +6,24 @@
   "redirect_chain": [
     "https://www.co.sabine.tx.us/page/sabine.Elections"
   ],
-  "http_status": 200,
+  "http_status": 404,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-08T19:51:51Z",
-  "html_sha256": "657d1870d00d5abf46f40d1b4c2c374b6aac14668965d33c841c0407f2616acc",
-  "text_sha256": "1cae2d75ac50dc7ee667a36f2a0ec5c32e5acfc809129435773713d80fa5e40a",
-  "byte_size": 34771,
-  "title": "Sabine County, Texas",
+  "fetched_at": "2026-12-09T22:51:18Z",
+  "html_sha256": "70fdb8d3b2c0e25731088cdd9fbefdeb35e103161875040ff075e87d2e43febe",
+  "text_sha256": "1cf7bedbb662699b68d476e44565ae4910e475e34a9d21a53a095aeb3529b4fc",
+  "byte_size": 18305,
+  "title": "Not Found 404 | Sabine County",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "uocava_form",
-      "military_overseas_voter"
-    ],
-    "count": 2
+    "present": false,
+    "terms": [],
+    "count": 0
   },
   "error": null
 }

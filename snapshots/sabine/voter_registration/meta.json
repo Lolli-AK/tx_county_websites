@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.co.sabine.tx.us/page/sabine.Elections%20Voter%20Registration"
   ],
-  "http_status": 200,
+  "http_status": 404,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-08T19:51:51Z",
-  "html_sha256": "76fe71d72e16b1c8178a10c6607d16eb746672897058abbb67b6e7b48604bc99",
-  "text_sha256": "7fb0a088e6b6daa03bb60cf23f83890141152fb8168b8e185761378ac33f3eff",
-  "byte_size": 28112,
-  "title": "Sabine County, Texas",
+  "fetched_at": "2026-12-09T22:51:18Z",
+  "html_sha256": "70fdb8d3b2c0e25731088cdd9fbefdeb35e103161875040ff075e87d2e43febe",
+  "text_sha256": "1cf7bedbb662699b68d476e44565ae4910e475e34a9d21a53a095aeb3529b4fc",
+  "byte_size": 18305,
+  "title": "Not Found 404 | Sabine County",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
