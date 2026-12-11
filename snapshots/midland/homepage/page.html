@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html class="removeSetHeights no-flexbox canvas canvastext webgl no-touch geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths wf-muli-n3-active wf-muli-n4-active wf-muli-i4-active wf-muli-n7-active has-RANDOM" lang="en">
  <head>
   <meta content="text/html; charset=utf-8" http-equiv="Content-type"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
@@ -25,10 +25,27 @@
   <meta content="Midland County, Texas official website providing access to county services, courts, public records, elections, departments, and community information." name="description"/>
   <meta content="Home" name="keywords"/>
  </head>
- <body class="wide">
+ <body class="wide withFeatureColumn cpTextResizeOn doneLoading ae-homepage" data-audioeye-device-desktop="" data-audioeye-launcher="" data-mon-page-fix="done">
+  <div aria-live="polite" class="ae-blurb-noaudio" data-nosnippet="" id="ae_enabled_site" role="status">
+   <div>
+    <p data-modulename="launcher">
+     This website is AudioEye enabled and is being optimized for accessibility. To open the AudioEye Toolbar, press "shift + =". Some assistive technologies may require the use of a passthrough function before this keystroke. For more information, activate the button labeled "Explore your accessibility options".
+    </p>
+   </div>
+  </div>
+  <div id="divAjaxProgress">
+   <div id="divAjaxShade">
+   </div>
+   <div class="loading" id="divAjaxImgProgress">
+    <img alt="" src="/Common/images/ajax-loader.gif" title="Loading"/>
+    <p>
+     Loading
+    </p>
+   </div>
+  </div>
   <div class="cp-PopOver cp-PopOver--modal cp-RANDOM" id="popoverModal">
    <div class="cp-PopOver-header">
-    <h3 class="cp-PopOver-title">
+    <h3 aria-hidden="true" class="cp-PopOver-title" role="presentation" tabindex="-1">
     </h3>
     <button class="cp-Btn cp-PopOver-close" onclick="closePopOverModal(event)">
     </button>
@@ -44,8 +61,8 @@
   </div>
   <div id="fb-root">
   </div>
-  <div id="skipToContentLinks">
-   <a class="skipToContentLink" href="#ccGUID" target="_self">
+  <div class="ae-exclude" id="skipToContentLinks">
+   <a class="skipToContentLink ae-exclude" href="#ccGUID" target="_self">
     Skip to Main Content
    </a>
   </div>
@@ -73,7 +90,7 @@
          - Manage notification subscriptions, save form progress and more.
         </span>
        </p>
-       <ul class="nav secondary">
+       <ul class="nav secondary" role="presentation">
         <li>
          <a class="button" href="/MyAccount" id="loggedOutToolbarSignInButton" onclick="popupSignIn(); return false;">
           Website Sign In
@@ -121,7 +138,7 @@
                    </div>
                    <div class="widgetBody cpGrid cpGrid1">
                     <nav class="widgetGraphicLinksNav">
-                     <ul class="semanticList">
+                     <ul class="semanticList" role="presentation">
                       <li class="widgetItem GraphicLinks">
                        <a class="widgetDesc widgetGraphicLinksLink" href="/facebook" target="_self">
                         <img alt="Facebook logo icon" class="graphicButtonLink" onblur="this.src='/ImageRepository/Document?documentID=8495'" onfocus="this.src='/ImageRepository/Document?documentID=8495'" onmouseout="this.src='/ImageRepository/Document?documentID=8495'" onmouseover="this.src='/ImageRepository/Document?documentID=8495'" src="/ImageRepository/Document?documentID=8495"/>
@@ -149,10 +166,10 @@
                <div class="row nest first last wide">
                 <div class="inner col col14 first last idGUID" data-widgetcontainerid="GUID">
                  <div data-widget-controller-path="/Layout/WidgetSearch" data-widget-id="GUID">
-                  <section aria-label="Search" class="widget widgetSearch skin67 widgetOptionSet57" id="widgetPreviewSearch">
+                  <section class="widget widgetSearch skin67 widgetOptionSet57" id="widgetPreviewSearch">
                    <div class="widgetBody buttonRightInside">
-                    <input class="widgetSearchBox widgetSearchBoxGUID" cp5ph="true" id="searchFieldGUID" name="searchField" onchange="searchBtnApplyQuery();" placeholder="I'm looking for..." type="text" value=""/>
-                    <a class="widgetSearchButton widgetSearchButtonGUID" href="/Search/Results" id="btnSearchIcon" role="button">
+                    <input aria-label="Search Site" autocomplete="off" class="widgetSearchBox widgetSearchBoxGUID ui-autocomplete-input" cp5ph="true" id="searchFieldGUID" name="searchField" onchange="searchBtnApplyQuery();" placeholder="I'm looking for..." type="text" value=""/>
+                    <a class="widgetSearchButton widgetSearchButtonGUID" href="/Search/Results" id="btnSearchIcon">
                      <img alt="Search" class="imageHover" data-hover="/ImageRepository/Document?documentID=8521" data-image="/ImageRepository/Document?documentID=8520" src="/ImageRepository/Document?documentID=8520"/>
                     </a>
                     <label aria-hidden="true" class="searchLabel" for="searchFieldGUID">
@@ -178,44 +195,36 @@
            <ol class="rootNavMenu" data-parent="1" id="mainNavMenu" role="menu">
             <li class="topMenuItem hasChildren" data-displaymegamenu="True" data-pageid="27" id="MainItem27" role="none">
              <a aria-controls="mainNavMegaMenu27" aria-expanded="false" aria-haspopup="true" class="navMainItem mainNavItem mainNavItem1" href="/27/County-RANDOM" id="mainNavCountyGovernment" role="menuitem" target="_self">
-              County Government
+              <span>
+               County Government
+              </span>
              </a>
             </li>
             <li class="topMenuItem hasChildren" data-displaymegamenu="True" data-pageid="101" id="MainItem101" role="none">
              <a aria-controls="mainNavMegaMenu101" aria-expanded="false" aria-haspopup="true" class="navMainItem mainNavItem mainNavItem2" href="/101/Departments" id="mainNavDepartments" role="menuitem" target="_self">
-              Departments
+              <span>
+               Departments
+              </span>
              </a>
             </li>
             <li class="topMenuItem hasChildren" data-displaymegamenu="True" data-pageid="31" id="MainItem31" role="none">
              <a aria-controls="mainNavMegaMenu31" aria-expanded="false" aria-haspopup="true" class="navMainItem mainNavItem mainNavItem3" href="/31/About-Us" id="mainNavAboutUs" role="menuitem" target="_self">
-              About Us
+              <span>
+               About Us
+              </span>
              </a>
             </li>
             <li class="topMenuItem hasChildren" data-displaymegamenu="True" data-pageid="9" id="MainItem9" role="none">
              <a aria-controls="mainNavMegaMenu9" aria-expanded="false" aria-haspopup="true" class="navMainItem mainNavItem mainNavItem4" href="/9/How-Do-I" id="mainNavHowDoI" role="menuitem" target="_self">
-              How Do I...
+              <span>
+               How Do I...
+              </span>
              </a>
             </li>
            </ol>
-           <aside class="megaMenu" data-cprole="megaMenu" id="megaMenu">
+           <aside class="megaMenu" data-cprole="megaMenu" id="megaMenu" role="presentation">
             <input id="megaMenuPopupDirection" type="hidden"/>
             <input id="megaMenuWidthReference" type="hidden"/>
-            <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_27 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu27" role="menu">
-             <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
-             </div>
-            </aside>
-            <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_101 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu101" role="menu">
-             <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
-             </div>
-            </aside>
-            <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_31 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu31" role="menu">
-             <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
-             </div>
-            </aside>
-            <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_9 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu9" role="menu">
-             <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
-             </div>
-            </aside>
            </aside>
           </nav>
          </div>
@@ -252,11 +261,8 @@
         </div>
         <div class="hidden" id="bannerImagesJSON112">
         </div>
-        <div class="bannerSlideshowControlsNew none" id="bannerSlideshowControls_banner1">
-         <a aria-label="Banner Arrow Previous" class="arrowNew prev" id="arrowPrev_banner1" tabindex="0">
-         </a>
-         <a aria-label="Banner Arrow Next" class="arrowNew next" id="arrowNext_banner1" tabindex="0">
-         </a>
+        <div class="bannerObject external fixedBanner" data-image-scale="true" id="bannerDivbanner1">
+         <img alt="" class="bannerObject" data-is-delayed="false" src="/ImageRepository/Document?documentID=8525" width="1280px"/>
         </div>
        </div>
       </div>
@@ -278,7 +284,7 @@
                  <nav class="widgetGraphicLinksNav">
                   <div class="row wide">
                    <div class="col col1 first">
-                    <ul class="semanticList">
+                    <ul class="semanticList" role="presentation">
                      <li class="widgetItem GraphicLinks">
                       <div>
                        <a class="fancyButton fancyButton277" href="/150/Public-RANDOM" target="_self">
@@ -297,7 +303,7 @@
                     </ul>
                    </div>
                    <div class="col col1 last">
-                    <ul class="semanticList">
+                    <ul class="semanticList" role="presentation">
                      <li class="widgetItem GraphicLinks">
                       <div>
                        <a class="fancyButton fancyButton278" href="/500/Commissioners-Court" target="_self">
@@ -338,7 +344,7 @@
                  <nav class="widgetGraphicLinksNav">
                   <div class="row wide">
                    <div class="col col1 first">
-                    <ul class="semanticList">
+                    <ul class="semanticList" role="presentation">
                      <li class="widgetItem GraphicLinks">
                       <div>
                        <a class="fancyButton fancyButton283" href="/385/Careers" target="_self">
@@ -357,7 +363,7 @@
                     </ul>
                    </div>
                    <div class="col col1 last">
-                    <ul class="semanticList">
+                    <ul class="semanticList" role="presentation">
                      <li class="widgetItem GraphicLinks">
                       <div>
                        <a class="fancyButton fancyButton284" href="/1043/TextMyGov" target="_self">
@@ -398,7 +404,7 @@
                  <nav class="widgetGraphicLinksNav">
                   <div class="row wide">
                    <div class="col col1 first">
-                    <ul class="semanticList">
+                    <ul class="semanticList" role="presentation">
                      <li class="widgetItem GraphicLinks">
                       <div>
                        <a class="fancyButton fancyButton285" href="/201/Current-RANDOM" target="_self">
@@ -417,7 +423,7 @@
                     </ul>
                    </div>
                    <div class="col col1 last">
-                    <ul class="semanticList">
+                    <ul class="semanticList" role="presentation">
                      <li class="widgetItem GraphicLinks">
                       <div>
                        <a class="fancyButton fancyButton286" href="/1002/Public-Clerk-Records" target="_self">
@@ -489,8 +495,8 @@
                <div class="row nest first last wide">
                 <div class="inner col col24 first last idGUID" data-widgetcontainerid="GUID">
                  <div data-widget-controller-path="/InfoAdvanced/Widget" data-widget-id="GUID">
-                  <section aria-label="Info Advanced" class="widget widgetInfoAdvanced skin75 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
-                   <header class="widgetHeader" id="headerGUID">
+                  <section class="widget widgetInfoAdvanced skin75 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
+                   <header class="widgetHeader" id="headerGUID" role="presentation">
                     <div class="">
                     </div>
                    </header>
@@ -499,7 +505,7 @@
                      <div class="col col1 first last">
                       <ol class="pageStyles semanticList">
                        <li class="InfoAdvanced widgetItem fr-view">
-                        <h2 class="subhead1">
+                        <h2 aria-level="1" class="subhead1" role="heading">
                          Stay Informed
                         </h2>
                        </li>
@@ -525,7 +531,7 @@
                <div class="row nest first last wide">
                 <div class="inner col col24 first last idGUID" data-widgetcontainerid="GUID">
                  <div data-widget-controller-path="/NewsFlash/Widget" data-widget-id="GUID">
-                  <section aria-label="News Flash" class="widget widgetNewsFlash skin79 widgetOptionSet60" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="newsFlash" id="widgetNewsFlashGUID">
+                  <section class="widget widgetNewsFlash skin79 widgetOptionSet60" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="newsFlash" id="widgetNewsFlashGUID">
                    <div class="widgetBody cpGrid cpGrid1">
                     <div class="cpCarousel cpCarouselGUID">
                      [rotating image slideshow removed for determinism]
@@ -553,11 +559,8 @@
          </div>
          <div class="hidden" id="bannerImagesJSON116">
          </div>
-         <div class="bannerSlideshowControlsNew none" id="bannerSlideshowControls_banner3">
-          <a aria-label="Banner Arrow Previous" class="arrowNew prev" id="arrowPrev_banner3" tabindex="0">
-          </a>
-          <a aria-label="Banner Arrow Next" class="arrowNew next" id="arrowNext_banner3" tabindex="0">
-          </a>
+         <div class="bannerObject external fixedBanner" data-image-scale="false" id="bannerDivbanner3">
+          <img alt="" class="bannerObject" data-is-delayed="false" src="/ImageRepository/Document?documentID=8643" width="2200px"/>
          </div>
         </div>
        </div>
@@ -572,8 +575,8 @@
                <div class="row nest first last wide">
                 <div class="inner col col24 first last idGUID" data-widgetcontainerid="GUID">
                  <div data-widget-controller-path="/InfoAdvanced/Widget" data-widget-id="GUID">
-                  <section aria-label="Info Advanced" class="widget widgetInfoAdvanced skin81 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
-                   <header class="widgetHeader" id="headerGUID">
+                  <section class="widget widgetInfoAdvanced skin81 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
+                   <header class="widgetHeader" id="headerGUID" role="presentation">
                     <div class="">
                     </div>
                    </header>
@@ -608,7 +611,7 @@
                <div class="row nest first last wide">
                 <div class="inner col col11 first last idGUID" data-widgetcontainerid="GUID">
                  <div data-widget-controller-path="/NewsFlash/Widget" data-widget-id="GUID">
-                  <section aria-label="News Flash" class="widget widgetNewsFlash skin82 widgetOptionSet59" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="newsFlash" id="widgetNewsFlashGUID">
+                  <section class="widget widgetNewsFlash skin82 widgetOptionSet59" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="newsFlash" id="widgetNewsFlashGUID">
                    <div class="widgetBody cpGrid cpGrid1">
                     <div class="row wide">
                      <div class="col col1 first last">
@@ -626,6 +629,9 @@
                          <div class="widgetDesc">
                           <a aria-label="Additional Info...: Report Illegal Dumping" class="readOn" href="https://www.co.midland.tx.us/254/Environmental-RANDOM" id="newsFlashReadOn482" target="_self">
                            Additional Info...
+                           <span class="ae-compliance-indent">
+                            about
+                           </span>
                           </a>
                          </div>
                         </div>
@@ -676,7 +682,7 @@
                <div class="row nest first last wide">
                 <div class="inner col col12 first last idGUID" data-widgetcontainerid="GUID">
                  <div class="widget widgetTabbed skin80" data-widgetid="GUID" id="divTabbedGUID">
-                  <ol aria-hidden=".ToString().ToLowerInvariant()" class="tabbedWidget cpTabs" role="tablist">
+                  <ol aria-hidden="true" class="tabbedWidget cpTabs" role="tablist">
                    <li class="active" role="presentation">
                     <a aria-controls="tabGUID_0" aria-selected="true" class="tabButton" href="#tabGUID_0" id="tabBtnGUID_0" role="tab" tabindex="0">
                      <span class="tabName editable" contenteditable="false" data-sequence="0" data-tabname="Court Meetings">
@@ -693,7 +699,7 @@
                    </li>
                   </ol>
                   <div class="cpTabPanels">
-                   <ol aria-hidden="True.ToString().ToLowerInvariant()" class="tabbedWidgetNarrow cpTabs" role="tablist">
+                   <ol aria-hidden="false" class="tabbedWidgetNarrow cpTabs" role="presentation">
                     <li class="active" role="presentation">
                      <a aria-controls="tabGUID_0" aria-selected="true" class="tabButton" href="#tabGUID_0" id="tabBtnNarrowGUID_0" role="tab" tabindex="0">
                       <span class="tabName editable" contenteditable="false" data-sequence="0" data-tabname="Court Meetings">
@@ -712,7 +718,7 @@
                          </div>
                          <input data-month="12" data-year="2026" name="monthToRender" type="hidden"/>
                          <h3 class="miniCalendarHeader miniCalendarHeader--RANDOM" role="presentation">
-                          <button aria-label="Previous Month, current month December 2026, go to November 2026" class="cp-RANDOM-arrow cp-RANDOM-arrow--left cp-Btn--RANDOM">
+                          <button aria-label="Previous Month, current month December 2026, go to November 2026" class="cp-RANDOM-arrow cp-RANDOM-arrow--left cp-Btn--RANDOM" disabled="">
                           </button>
                           <span aria-level="3" class="cp-RANDOM-title" id="miniCalendarHeaderGUID" role="heading">
                            December 2026
@@ -721,6 +727,9 @@
                           </button>
                          </h3>
                          <table aria-labelledby="miniCalendarHeaderGUID" role="grid" summary="This table represents a monthly calendar displaying days of the month in a grid format. Each row corresponds to a week, and each column corresponds to a day of the week, starting with Sunday. The table includes events marked on specific dates.">
+                          <caption class="ae-compliance-indent">
+                           Calendar
+                          </caption>
                           <thead>
                            <tr>
                             <th scope="col">
@@ -848,14 +857,14 @@ Saturday
                               </time>
                              </span>
                             </td>
-                            <td class="today">
+                            <td>
                              <span>
                               <time datetime="2026-12-09">
                                9
                               </time>
                              </span>
                             </td>
-                            <td>
+                            <td class="today">
                              <span>
                               <time datetime="2026-12-10">
                                10
@@ -893,7 +902,9 @@ Saturday
                              </span>
                             </td>
                             <td>
-                             <a href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=15&amp;CID=22%2C14" tabindex="0">
+                             <a aria-label="
+Tuesday
+ 15 December 2026 Click here for more information on events for this date." href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=15&amp;CID=22%2C14" tabindex="0">
                               <time datetime="2026-12-15">
                                15
                               </time>
@@ -1036,7 +1047,7 @@ Saturday
                         <div class="row narrow" data-event-list-row="true">
                          <input name="day-list" type="hidden"/>
                          <div class="col col1 first last">
-                          <ol class="semanticList">
+                          <ol class="semanticList" role="presentation">
                            <li class="widgetItem" data-event-i-d="7283">
                             <h4 class="widgetTitle">
                              Tue, Dec. 15
@@ -1048,7 +1059,7 @@ Saturday
                               </a>
                              </strong>
                             </div>
-                            <a class="readOn" href="/Calendar.aspx?EID=7283">
+                            <a aria-label="Read on... About Commissioners Court Meeting" class="readOn" href="/Calendar.aspx?EID=7283">
                              <span class="visuallyHidden">
                               Commissioners Court Meeting
                              </span>
@@ -1060,7 +1071,7 @@ Saturday
                           </ol>
                          </div>
                          <div class="col col1">
-                          <ol class="semanticList">
+                          <ol class="semanticList" role="presentation">
                           </ol>
                          </div>
                         </div>
@@ -1079,7 +1090,7 @@ Saturday
                      </div>
                     </div>
                    </div>
-                   <ol aria-hidden="True.ToString().ToLowerInvariant()" class="tabbedWidgetNarrow cpTabs" role="tablist">
+                   <ol aria-hidden="false" class="tabbedWidgetNarrow cpTabs" role="presentation">
                     <li class="" role="presentation">
                      <a aria-controls="tabGUID_1" aria-selected="false" class="tabButton" href="#tabGUID_1" id="tabBtnNarrowGUID_1" role="tab" tabindex="-1">
                       <span class="tabName editable" contenteditable="false" data-sequence="1" data-tabname="County Holidays">
@@ -1098,7 +1109,7 @@ Saturday
                          </div>
                          <input data-month="12" data-year="2026" name="monthToRender" type="hidden"/>
                          <h3 class="miniCalendarHeader miniCalendarHeader--RANDOM" role="presentation">
-                          <button aria-label="Previous Month, current month December 2026, go to November 2026" class="cp-RANDOM-arrow cp-RANDOM-arrow--left cp-Btn--RANDOM">
+                          <button aria-label="Previous Month, current month December 2026, go to November 2026" class="cp-RANDOM-arrow cp-RANDOM-arrow--left cp-Btn--RANDOM" disabled="">
                           </button>
                           <span aria-level="3" class="cp-RANDOM-title" id="miniCalendarHeaderGUID" role="heading">
                            December 2026
@@ -1107,6 +1118,9 @@ Saturday
                           </button>
                          </h3>
                          <table aria-labelledby="miniCalendarHeaderGUID" role="grid" summary="This table represents a monthly calendar displaying days of the month in a grid format. Each row corresponds to a week, and each column corresponds to a day of the week, starting with Sunday. The table includes events marked on specific dates.">
+                          <caption class="ae-compliance-indent">
+                           Calendar
+                          </caption>
                           <thead>
                            <tr>
                             <th scope="col">
@@ -1234,14 +1248,14 @@ Saturday
                               </time>
                              </span>
                             </td>
-                            <td class="today">
+                            <td>
                              <span>
                               <time datetime="2026-12-09">
                                9
                               </time>
                              </span>
                             </td>
-                            <td>
+                            <td class="today">
                              <span>
                               <time datetime="2026-12-10">
                                10
@@ -1344,14 +1358,18 @@ Saturday
                              </span>
                             </td>
                             <td>
-                             <a href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=24&amp;CID=33" tabindex="0">
+                             <a aria-label="
+Thursday
+ 24 December 2026 Click here for more information on events for this date." href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=24&amp;CID=33" tabindex="0">
                               <time datetime="2026-12-24">
                                24
                               </time>
                              </a>
                             </td>
                             <td>
-                             <a href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=25&amp;CID=33" tabindex="0">
+                             <a aria-label="
+Friday
+ 25 December 2026 Click here for more information on events for this date." href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=25&amp;CID=33" tabindex="0">
                               <time datetime="2026-12-25">
                                25
                               </time>
@@ -1402,7 +1420,9 @@ Saturday
                              </span>
                             </td>
                             <td class="not">
-                             <a href="/calendar.aspx?view=list&amp;year=2027&amp;month=1&amp;day=1&amp;CID=33" tabindex="0">
+                             <a aria-label="
+Friday
+ 1 December 2026 Click here for more information on events for this date." href="/calendar.aspx?view=list&amp;year=2027&amp;month=1&amp;day=1&amp;CID=33" tabindex="0">
                               <time datetime="2027-01-01">
                                1
                               </time>
@@ -1422,7 +1442,7 @@ Saturday
                         <div class="row narrow" data-event-list-row="true">
                          <input name="day-list" type="hidden"/>
                          <div class="col col1 first last">
-                          <ol class="semanticList">
+                          <ol class="semanticList" role="presentation">
                            <li class="widgetItem" data-event-i-d="1162">
                             <h4 class="widgetTitle">
                              Thu, Dec. 24 - Fri, Dec. 25
@@ -1435,7 +1455,7 @@ Saturday
                              </strong>
                              All Midland County Offices will be closed in observance of the Christmas Holiday.
                             </div>
-                            <a class="readOn" href="/Calendar.aspx?EID=1162">
+                            <a aria-label="Read on... About Christmas - County Holiday - Offices Closed" class="readOn" href="/Calendar.aspx?EID=1162">
                              <span class="visuallyHidden">
                               Christmas - County Holiday - Offices Closed
                              </span>
@@ -1447,7 +1467,7 @@ Saturday
                           </ol>
                          </div>
                          <div class="col col1">
-                          <ol class="semanticList">
+                          <ol class="semanticList" role="presentation">
                           </ol>
                          </div>
                         </div>
@@ -1478,11 +1498,8 @@ Saturday
          </div>
          <div class="hidden" id="bannerImagesJSON111">
          </div>
-         <div class="bannerSlideshowControlsNew none" id="bannerSlideshowControls_banner2">
-          <a aria-label="Banner Arrow Previous" class="arrowNew prev" id="arrowPrev_banner2" tabindex="0">
-          </a>
-          <a aria-label="Banner Arrow Next" class="arrowNew next" id="arrowNext_banner2" tabindex="0">
-          </a>
+         <div class="bannerObject external fixedBanner" data-image-scale="true" id="bannerDivbanner2">
+          <img alt="" class="bannerObject" data-is-delayed="false" src="/ImageRepository/Document?documentID=8528" width="1280px"/>
          </div>
         </div>
        </div>
@@ -1495,8 +1512,8 @@ Saturday
              <div class="row nest first last wide">
               <div class="inner col col24 first last idGUID" data-widgetcontainerid="GUID">
                <div data-widget-controller-path="/InfoAdvanced/Widget" data-widget-id="GUID">
-                <section aria-label="Info Advanced" class="widget widgetInfoAdvanced skin78 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
-                 <header class="widgetHeader" id="headerGUID">
+                <section class="widget widgetInfoAdvanced skin78 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
+                 <header class="widgetHeader" id="headerGUID" role="presentation">
                   <div class="">
                   </div>
                  </header>
@@ -1531,13 +1548,13 @@ Saturday
              <div class="row nest first last wide">
               <div class="inner col col24 first last idGUID" data-widgetcontainerid="GUID">
                <div data-widget-controller-path="/QuickLinks/Widget" data-widget-id="GUID">
-                <section aria-label="Quick Links" class="widget widgetQuickLinks skin74 widgetOptionSet58" data-elementqueryclasses='{"wide-narrow":"min-width:55em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="quickLinks" id="widgetQuicklinkGUID">
-                 <header class="widgetHeader" id="quickLinksHeaderGUID">
+                <section class="widget widgetQuickLinks skin74 widgetOptionSet58" data-elementqueryclasses='{"wide-narrow":"min-width:55em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="quickLinks" id="widgetQuicklinkGUID">
+                 <header class="widgetHeader" id="quickLinksHeaderGUID" role="presentation">
                   <div class="">
                   </div>
                  </header>
                  <div class="widgetBody cpGrid cpGrid3">
-                  <div class="row narrow">
+                  <div class="row wide">
                    <div class="col col1 first">
                     <ol class="semanticList">
                      <li class="widgetItem QuickLinks">
@@ -1580,7 +1597,7 @@ Saturday
                       </div>
                      </li>
                      <li class="widgetItem QuickLinks">
-                      <a aria-label="County Precinct Map - Popular Resources opens in new window" class="widgetDesc widgetQuickLinksLink" href="https://www.midlandtexas.gov/DocumentCenter/View/4102/Voting-RANDOM---County?bidId=" rel="noopener" target="_blank">
+                      <a aria-label="County Precinct Map Opens in new window" class="widgetDesc widgetQuickLinksLink docaccess-activated docaccess-status-enabled" href="https://www.midlandtexas.gov/DocumentCenter/View/4102/Voting-RANDOM---County?bidId=" rel="noopener" target="_blank">
                        County Precinct Map
                       </a>
                       <div class="widgetMeta">
@@ -1605,7 +1622,7 @@ Saturday
                       </div>
                      </li>
                      <li class="widgetItem QuickLinks">
-                      <a aria-label="County Budget - Popular Resources" class="widgetDesc widgetQuickLinksLink" href="/Archive.aspx?AMID=36" rel="" target="_self">
+                      <a aria-label="County Budget - Popular Resources" class="widgetDesc widgetQuickLinksLink docaccess-activated docaccess-status-unprocessable" href="/Archive.aspx?AMID=36" rel="" target="_self">
                        County Budget
                       </a>
                       <div class="widgetMeta">
@@ -1642,15 +1659,15 @@ Saturday
             <div class="row nest first last wide">
              <div class="inner col col24 first last idGUID" data-widgetcontainerid="GUID">
               <div data-widget-controller-path="/InfoAdvanced/Widget" data-widget-id="GUID">
-               <section aria-label="Info Advanced" class="widget widgetInfoAdvanced skin76 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
-                <header class="widgetHeader" id="headerGUID">
+               <section class="widget widgetInfoAdvanced skin76 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
+                <header class="widgetHeader" id="headerGUID" role="presentation">
                  <div class="">
                  </div>
                 </header>
                 <div class="widgetBody cpGrid cpGrid1">
                  <div class="row wide">
                   <div class="col col1 first last">
-                   <ol class="pageStyles semanticList">
+                   <ol class="pageStyles semanticList" role="presentation">
                     <li class="InfoAdvanced widgetItem fr-view">
                      <h2 class="subhead1">
                       Service with Values
@@ -1681,15 +1698,15 @@ Saturday
             <div class="row nest first last wide">
              <div class="inner col col3 first last idGUID" data-widgetcontainerid="GUID">
               <div data-widget-controller-path="/InfoAdvanced/Widget" data-widget-id="GUID">
-               <section aria-label="Info Advanced" class="widget widgetInfoAdvanced skin77 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
-                <header class="widgetHeader" id="headerGUID">
+               <section class="widget widgetInfoAdvanced skin77 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
+                <header class="widgetHeader" id="headerGUID" role="presentation">
                  <div class="">
                  </div>
                 </header>
                 <div class="widgetBody cpGrid cpGrid1">
-                 <div class="row wide">
+                 <div class="row narrow">
                   <div class="col col1 first last">
-                   <ol class="pageStyles semanticList">
+                   <ol class="pageStyles semanticList" role="presentation">
                     <li class="InfoAdvanced widgetItem fr-view">
                      <p>
                       <a href="/">
@@ -1712,15 +1729,15 @@ Saturday
             <div class="row nest first last wide">
              <div class="inner col col19 first last idGUID" data-widgetcontainerid="GUID">
               <div data-widget-controller-path="/InfoAdvanced/Widget" data-widget-id="GUID">
-               <section aria-label="Info Advanced" class="widget widgetInfoAdvanced skin71 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:45em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
-                <header class="widgetHeader" id="headerGUID">
+               <section class="widget widgetInfoAdvanced skin71 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:45em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
+                <header class="widgetHeader" id="headerGUID" role="presentation">
                  <div class="">
                  </div>
                 </header>
                 <div class="widgetBody cpGrid cpGrid4">
                  <div class="row wide">
                   <div class="col col1 first">
-                   <ol class="pageStyles semanticList">
+                   <ol class="pageStyles semanticList" role="presentation">
                     <li class="InfoAdvanced widgetItem fr-view">
                      <p>
                       Midland County Courthouse
@@ -1729,7 +1746,7 @@ Saturday
                    </ol>
                   </div>
                   <div class="col col1">
-                   <ol class="pageStyles semanticList">
+                   <ol class="pageStyles semanticList" role="presentation">
                     <li class="InfoAdvanced widgetItem fr-view">
                      <p>
                       500 N Loraine Street
@@ -1738,7 +1755,7 @@ Saturday
                    </ol>
                   </div>
                   <div class="col col1">
-                   <ol class="pageStyles semanticList">
+                   <ol class="pageStyles semanticList" role="presentation">
                     <li class="InfoAdvanced widgetItem fr-view">
                      <p>
                       Midland, TX 79701
@@ -1747,7 +1764,7 @@ Saturday
                    </ol>
                   </div>
                   <div class="col col1 last">
-                   <ol class="pageStyles semanticList">
+                   <ol class="pageStyles semanticList" role="presentation">
                     <li class="InfoAdvanced widgetItem fr-view">
                      <p>
                       Phone:
@@ -1789,15 +1806,15 @@ Saturday
             <div class="row nest first last wide">
              <div class="inner col col24 first last idGUID" data-widgetcontainerid="GUID">
               <div data-widget-controller-path="/QuickLinks/Widget" data-widget-id="GUID">
-               <section aria-label="Quick Links" class="widget widgetQuickLinks skin73 widgetOptionSet56" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="quickLinks" id="widgetQuicklinkGUID">
-                <header class="widgetHeader" id="quickLinksHeaderGUID">
+               <section class="widget widgetQuickLinks skin73 widgetOptionSet56" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="quickLinks" id="widgetQuicklinkGUID">
+                <header class="widgetHeader" id="quickLinksHeaderGUID" role="presentation">
                  <div class="">
                  </div>
                 </header>
                 <div class="widgetBody cpGrid cpGrid5">
-                 <div class="row autoWidths center narrow">
+                 <div class="row autoWidths center wide">
                   <div class="col col1 first">
-                   <ol class="semanticList">
+                   <ol class="semanticList" role="presentation">
                     <li class="widgetItem QuickLinks">
                      <a aria-label="Home - Footer Links" class="widgetDesc widgetQuickLinksLink" href="/" rel="" target="_self">
                       Home
@@ -1808,7 +1825,7 @@ Saturday
                    </ol>
                   </div>
                   <div class="col col1">
-                   <ol class="semanticList">
+                   <ol class="semanticList" role="presentation">
                     <li class="widgetItem QuickLinks">
                      <a aria-label="Contact Us - Footer Links" class="widgetDesc widgetQuickLinksLink" href="/directory" rel="" target="_self">
                       Contact Us
@@ -1819,7 +1836,7 @@ Saturday
                    </ol>
                   </div>
                   <div class="col col1">
-                   <ol class="semanticList">
+                   <ol class="semanticList" role="presentation">
                     <li class="widgetItem QuickLinks">
                      <a aria-label="Accessibility - Footer Links" class="widgetDesc widgetQuickLinksLink" href="/accessibility" rel="" target="_self">
                       Accessibility
@@ -1830,7 +1847,7 @@ Saturday
                    </ol>
                   </div>
                   <div class="col col1">
-                   <ol class="semanticList">
+                   <ol class="semanticList" role="presentation">
                     <li class="widgetItem QuickLinks">
                      <a aria-label="Site Map - Footer Links" class="widgetDesc widgetQuickLinksLink" href="/sitemap" rel="" target="_self">
                       Site Map
@@ -1841,7 +1858,7 @@ Saturday
                    </ol>
                   </div>
                   <div class="col col1 last">
-                   <ol class="semanticList">
+                   <ol class="semanticList" role="presentation">
                     <li class="widgetItem QuickLinks">
                      <a aria-label="Copyright Notices - Footer Links" class="widgetDesc widgetQuickLinksLink" href="/site/copyright" rel="" target="_self">
                       Copyright Notices
@@ -1901,12 +1918,78 @@ Saturday
   <input id="hdnLiveEditTabsModuleID" type="hidden"/>
   <div>
   </div>
-  <div class="hidden activeWidgetSkinComponentsOnPageJson">
-   []
-  </div>
   <div>
   </div>
   <div id="root-picker-outlet">
+  </div>
+  <ul class="ui-menu ui-widget ui-widget-content ui-autocomplete ui-front" id="ui-id-1" role="presentation" tabindex="0">
+  </ul>
+  <div aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible" role="status">
+  </div>
+  <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_27 moved megaMenu" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu27">
+   <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
+   </div>
+  </aside>
+  <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_101 moved megaMenu" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu101">
+   <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
+   </div>
+  </aside>
+  <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_31 moved megaMenu" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu31">
+   <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
+   </div>
+  </aside>
+  <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_9 moved megaMenu" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu9">
+   <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
+   </div>
+  </aside>
+  <div class="bannerSlideshowControlsNew none" id="bannerSlideshowControls_banner1">
+   <a aria-label="Banner Arrow Previous" class="arrowNew prev" id="arrowPrev_banner1" tabindex="0">
+   </a>
+   <a aria-label="Banner Arrow Next" class="arrowNew next" id="arrowNext_banner1" tabindex="0">
+   </a>
+  </div>
+  <div class="bannerSlideshowControlsNew none" id="bannerSlideshowControls_banner3">
+   <a aria-label="Banner Arrow Previous" class="arrowNew prev" id="arrowPrev_banner3" tabindex="0">
+   </a>
+   <a aria-label="Banner Arrow Next" class="arrowNew next" id="arrowNext_banner3" tabindex="0">
+   </a>
+  </div>
+  <div class="bannerSlideshowControlsNew none" id="bannerSlideshowControls_banner2">
+   <a aria-label="Banner Arrow Previous" class="arrowNew prev" id="arrowPrev_banner2" tabindex="0">
+   </a>
+   <a aria-label="Banner Arrow Next" class="arrowNew next" id="arrowNext_banner2" tabindex="0">
+   </a>
+  </div>
+  <div data-nosnippet="" id="ae_app">
+   <div class="ae-module" id="ae_helpers">
+   </div>
+   <div class="ae-module" id="ae_compliance">
+   </div>
+   <aside aria-label="Accessibility options" class="ae-module ae-active ae-cta-position-preset-right-lower" dir="ltr" id="ae_launcher">
+    <button aria-label="Explore your accessibility options">
+     <div class="ae-left">
+      <span>
+       Explore your accessibility options
+      </span>
+     </div>
+     <div class="ae-right">
+      <span class="icomoon-wrapper">
+       <div>
+        <span class="icomoon-cta ae-icon-launcher-universalaccess ae-initial-cta">
+         <span class="icomoon-cta path1 a11y-icon-figure-and-border">
+         </span>
+         <span class="icomoon-cta path2 a11y-icon-background">
+         </span>
+        </span>
+       </div>
+      </span>
+     </div>
+    </button>
+   </aside>
+   <span aria-hidden="true" id="ae_placeholder_toolbar">
+   </span>
+   <span aria-hidden="true" id="ae_placeholder_site-menu">
+   </span>
   </div>
  </body>
 </html>
