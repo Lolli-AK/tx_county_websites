@@ -11,10 +11,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-12T00:54:42Z",
-  "html_sha256": "419ff8848e8a9741e16b0b58f266113a0ed0e629936fd773828abc274946e1ea",
+  "fetched_at": "2026-12-12T23:27:35Z",
+  "html_sha256": "27009989ccc0eb7ef93b2e4af3ad0357dc86c3b7ad85f41fb79dff6d81b7be0f",
   "text_sha256": "2196dd7422bdacbb2f246281ce665027fd25cb29f076797aa7820ed23e5ffa05",
-  "byte_size": 32426,
+  "byte_size": 32864,
   "title": "Willacy County, Texas",
   "noncitizen_voting": {
     "present": false,

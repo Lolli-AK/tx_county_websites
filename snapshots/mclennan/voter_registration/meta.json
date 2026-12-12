@@ -6,27 +6,24 @@
   "redirect_chain": [
     "https://www.mclennan.gov/384/Voter-Registration"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-12T00:54:42Z",
-  "html_sha256": "edaee637948504481e0c4ebfab567e024be81ca10c08405fe3d1210e89e501d8",
-  "text_sha256": "5ac87e4a549940cacbe7b23bac3e7762be63e0eaf5dd9a2b7c52bf1d8d96468d",
-  "byte_size": 64855,
-  "title": "Voter Registration | McLennan County, TX",
+  "fetched_at": "2026-12-12T23:27:35Z",
+  "html_sha256": "51ff368962ec9555694ba2f7667c5c28bc44b384c5bc525f7bbeb4fd67719194",
+  "text_sha256": "b9436cea318a9bbd07cdcdb64465f0c70eb97b50bdd167a6324bfb2d068d1b8a",
+  "byte_size": 3332,
+  "title": "Attention Required! | Cloudflare",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "uocava_form",
-      "military_overseas_voter"
-    ],
-    "count": 3
+    "present": false,
+    "terms": [],
+    "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }
