@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-11T00:47:32Z",
-  "html_sha256": "cff870f2d262b98c9a74f79863e64538c24683833526e6b703539cda6654cbc5",
+  "fetched_at": "2026-12-12T00:54:42Z",
+  "html_sha256": "9924ab5854870fb71a646f69a2133ba3ed1c4ae919c500b7abe6c4c356d62ffa",
   "text_sha256": "b45f94e7c22e7feee3c374058be4adf6d6da239eee43192ae02858653604f778",
-  "byte_size": 46274,
+  "byte_size": 46279,
   "title": "Voter Registration | Burnet County, TX",
   "noncitizen_voting": {
     "present": false,

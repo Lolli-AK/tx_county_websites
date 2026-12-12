@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.calhouncotx.org/"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=UTF-8",
+  "http_status": null,
+  "content_type": null,
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-11T00:47:32Z",
-  "html_sha256": "bb41890d72f7ca221c2c1c42a10f6500099128cd1c83824037cabe58963eb0be",
-  "text_sha256": "1fc533082e5e1f642593b3277cfdb27b4de96a45207ea2ea706c3ef4150a2823",
-  "byte_size": 22692,
-  "title": "Quick Links - Calhoun County Texas",
+  "fetched_at": "2026-12-12T00:54:42Z",
+  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "byte_size": 0,
+  "title": null,
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "plain_fetch_error: ConnectTimeout: timed out"
 }

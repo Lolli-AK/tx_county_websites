@@ -6,24 +6,26 @@
   "redirect_chain": [
     "https://www.brazoriacountyclerktx.gov/departments/elections/voter-registration"
   ],
-  "http_status": 403,
-  "content_type": "text/html",
-  "render_mode": "headless",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-11T00:47:32Z",
-  "html_sha256": "1d8c7e8dea27ba1cbc32d37692e47a4bf7b33403cd7dbb71355880046a6cec06",
-  "text_sha256": "28d7e7ea02a57d754b358a4a1579e5c94778f523d7690a099a3c198ff2ebc2a1",
-  "byte_size": 361,
-  "title": "Access Denied",
+  "fetched_at": "2026-12-12T00:54:42Z",
+  "html_sha256": "f8793aed44bd8ec2efaa0edde779f77130f366eaac88dc801f8266ce64565934",
+  "text_sha256": "9061a6c1ecaa61005145bcf97d8a7290072e86e7493dc57a5d823d6770c3d584",
+  "byte_size": 68446,
+  "title": "Voter Registration | Brazoria County Clerk",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "military_overseas_voter"
+    ],
+    "count": 1
   },
   "error": null
 }

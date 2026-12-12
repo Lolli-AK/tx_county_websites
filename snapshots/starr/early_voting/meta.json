@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-11T00:47:32Z",
-  "html_sha256": "2836a9b828ee556172c4e77a71c515caa43770e969190cccda383dca61732384",
+  "fetched_at": "2026-12-12T00:54:42Z",
+  "html_sha256": "c0a99ec13c83ece51ae1e7f9dd8c06e81751fb140594190117fa91d9c06e772e",
   "text_sha256": "727cdf5d9e8945e184a371ea3b0cc307e94bff94bdaa02728153ba0707ec8ed6",
-  "byte_size": 37338,
+  "byte_size": 37258,
   "title": "View information for upcoming Elections",
   "noncitizen_voting": {
     "present": false,

@@ -6,28 +6,24 @@
   "redirect_chain": [
     "https://www.calhouncotx.org/calhoun-county-elections/"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=UTF-8",
+  "http_status": null,
+  "content_type": null,
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-11T00:47:32Z",
-  "html_sha256": "fdca5c0fa6fd8f5bbecad2c76b684982ea2dc74fbb04dbcd32c9a17f921122d1",
-  "text_sha256": "8790a87644d80770fb8f186d9c7f14fc29161dec9d1c383e491ac26fe4f6fd7e",
-  "byte_size": 31818,
-  "title": "CALHOUN COUNTY ELECTIONS - Calhoun County Texas",
+  "fetched_at": "2026-12-12T00:54:42Z",
+  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "byte_size": 0,
+  "title": null,
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "uocava_form",
-      "fvap",
-      "military_overseas_voter"
-    ],
-    "count": 3
+    "present": false,
+    "terms": [],
+    "count": 0
   },
-  "error": null
+  "error": "plain_fetch_error: ConnectTimeout: timed out"
 }

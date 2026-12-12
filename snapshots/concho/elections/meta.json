@@ -2,19 +2,21 @@
   "county": "Concho",
   "page_type": "elections",
   "requested_url": "https://www.co.concho.tx.us/page/concho.Elections",
-  "final_url": "https://www.co.concho.tx.us/page/concho.Elections",
+  "final_url": "https://www.conchocounty.gov/page/Elections",
   "redirect_chain": [
-    "https://www.co.concho.tx.us/page/concho.Elections"
+    "https://www.co.concho.tx.us/page/concho.Elections",
+    "https://www.conchocounty.gov/page/concho.Elections",
+    "https://www.conchocounty.gov/page/Elections"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-11T00:47:32Z",
-  "html_sha256": "323048bb204a8df9bb9ff2ed4e9bffaf3f621d5ba2451c408773d38d37864b2b",
-  "text_sha256": "d28d04ea1c3b19c65a6c13c276d218fee374a6107a7f5d2adeabf21c6ecade7d",
-  "byte_size": 69069,
-  "title": "Concho County, Texas",
+  "fetched_at": "2026-12-12T00:54:42Z",
+  "html_sha256": "0160de894a95bc1740c2f9bf7a374a280cea0476156dcd28dab9385c1a6ee739",
+  "text_sha256": "fc1eb472efd7f10779e76e750d84f598ee69350d8e50192be9f24cde48deef1a",
+  "byte_size": 66132,
+  "title": "Elections & Voting | Concho County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

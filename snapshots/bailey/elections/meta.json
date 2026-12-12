@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-11T00:47:32Z",
-  "html_sha256": "4aa034a5bc0e3980d3d742549f3533885cc10f934711f494df9ec4ee58748b5a",
+  "fetched_at": "2026-12-12T00:54:42Z",
+  "html_sha256": "8dd365c111b9f535c6b23a03973344ef1b5834453380e36755be19306fa86a88",
   "text_sha256": "0c861ae2445c238505f3f4ba1f659eea05f6773bff0c91f99fc6276a2d358164",
-  "byte_size": 75252,
+  "byte_size": 75360,
   "title": "Bailey County, TX",
   "noncitizen_voting": {
     "present": false,

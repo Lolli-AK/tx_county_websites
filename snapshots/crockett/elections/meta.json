@@ -2,19 +2,20 @@
   "county": "Crockett",
   "page_type": "elections",
   "requested_url": "https://www.co.crockett.tx.us/page/crockett.Elections",
-  "final_url": "https://www.co.crockett.tx.us/page/crockett.Elections",
+  "final_url": "https://www.co.crockett.tx.us/page/Elections",
   "redirect_chain": [
-    "https://www.co.crockett.tx.us/page/crockett.Elections"
+    "https://www.co.crockett.tx.us/page/crockett.Elections",
+    "https://www.co.crockett.tx.us/page/Elections"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-11T00:47:32Z",
-  "html_sha256": "b8a77111eed8e2b94436ca7f07b976b6a24e7f2e8b0acb360ce80eba87467016",
-  "text_sha256": "6983b0394c1b12646f71bb5a2375ad13014047c0ce9dd0a732447a47e77c56de",
-  "byte_size": 45857,
-  "title": "Election Notices - Crockett County",
+  "fetched_at": "2026-12-12T00:54:42Z",
+  "html_sha256": "69a303e962101fa940f82124108db5cd4cf41ff40425f286b3c65f7c16fd0cef",
+  "text_sha256": "f3abf0d0d70820c948fd7acc3528aa1baef1d563a4fbe0fa97404f2b939d8c26",
+  "byte_size": 51419,
+  "title": "Elections Current | Crockett County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

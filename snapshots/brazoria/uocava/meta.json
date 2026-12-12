@@ -6,24 +6,28 @@
   "redirect_chain": [
     "https://www.brazoriacountyclerktx.gov/departments/elections/vote-by-mail/military-and-overseas-voters"
   ],
-  "http_status": 403,
-  "content_type": "text/html",
-  "render_mode": "headless",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-11T00:47:32Z",
-  "html_sha256": "17a7904d5cd5a2f6e7339ddfd96585f5538ccffa938b1145b0b28e6500844837",
-  "text_sha256": "f086f1231b5d0a06557e15aaf08fb36755bfe5a2041d34e9c1387a31ea40b9d2",
-  "byte_size": 384,
-  "title": "Access Denied",
+  "fetched_at": "2026-12-12T00:54:42Z",
+  "html_sha256": "3ea8adc3f869d14d8707a49e81fcc0ad558e00dfb7de69fe7e7121c240246dde",
+  "text_sha256": "a627b09467d739419395c6ae1025a663d27f26813cc271f1a4baef6907280503",
+  "byte_size": 60578,
+  "title": "Military and Overseas Voters | Brazoria County Clerk",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "uocava_form",
+      "fvap",
+      "military_overseas_voter"
+    ],
+    "count": 14
   },
   "error": null
 }

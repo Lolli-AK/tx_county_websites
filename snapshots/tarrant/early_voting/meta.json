@@ -10,9 +10,9 @@
   "content_type": "text/html;charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-11T00:47:32Z",
-  "html_sha256": "71134389166da0c1ba6d237ad7aef034974a5d11193bfdf9c011c067348d3f4e",
-  "text_sha256": "997c33e446b790adc0cb51e44636c8d5583ea923506d23777b378627723cfbe1",
+  "fetched_at": "2026-12-12T00:54:42Z",
+  "html_sha256": "3e53aa7a95917aae2a58eaf7cb80e84a3efe0f3da67c1d08d8497c8ce33a1c56",
+  "text_sha256": "84796a516d3674219fd651b037f3465ebc57874e56fbdaf37062913336ecadbd",
   "byte_size": 197874,
   "title": "Current Election Information",
   "noncitizen_voting": {

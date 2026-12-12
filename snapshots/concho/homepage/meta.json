@@ -2,18 +2,19 @@
   "county": "Concho",
   "page_type": "homepage",
   "requested_url": "https://www.co.concho.tx.us/",
-  "final_url": "https://www.co.concho.tx.us/",
+  "final_url": "https://www.conchocounty.gov/",
   "redirect_chain": [
-    "https://www.co.concho.tx.us/"
+    "https://www.co.concho.tx.us/",
+    "https://www.conchocounty.gov/"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-11T00:47:32Z",
-  "html_sha256": "7d8b9658dae806e3954ebc8e3523cded09cbd874709abf26236b32691a677d77",
-  "text_sha256": "fa9b749781bee3dc52d109027b5f0beca452b4d506640f59cb4a12fa39bc0bb3",
-  "byte_size": 33411,
+  "fetched_at": "2026-12-12T00:54:42Z",
+  "html_sha256": "1bee144a753e3ce8a161911be67356b7e89c3651bdf6aa8f06becf66faae38be",
+  "text_sha256": "fa0a2f1f684e1dfbf87d0937bcef08460388f6ad55b92e3663272dbc45fc7f8b",
+  "byte_size": 42100,
   "title": "Concho County, Texas",
   "noncitizen_voting": {
     "present": false,

@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.galvestoncountytx.gov/"
   ],
-  "http_status": 403,
-  "content_type": "text/html",
-  "render_mode": "headless",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-11T00:47:32Z",
-  "html_sha256": "d31cbf749d59cf498b6f3036fbc80633cb65a6c06cf724765795263d2ef89513",
-  "text_sha256": "61c875e152875f8edf89ab6de9a179dbee111552dfa22ddd1d118b8244b9d8be",
-  "byte_size": 331,
-  "title": "Access Denied",
+  "fetched_at": "2026-12-12T00:54:42Z",
+  "html_sha256": "61cd4b29263b9941d69432181d7d07357aa886c0e79247e0c3a00bd92a9c13fd",
+  "text_sha256": "005c38b8ed673d38d8f23eb13d56e14733b7f1651b34f24835acd3e34655592a",
+  "byte_size": 51736,
+  "title": "Galveston County, TX | Home",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

@@ -2,19 +2,21 @@
   "county": "Concho",
   "page_type": "polling",
   "requested_url": "https://www.co.concho.tx.us/page/concho.CountyMaps",
-  "final_url": "https://www.co.concho.tx.us/page/concho.CountyMaps",
+  "final_url": "https://www.conchocounty.gov/page/CountyMaps",
   "redirect_chain": [
-    "https://www.co.concho.tx.us/page/concho.CountyMaps"
+    "https://www.co.concho.tx.us/page/concho.CountyMaps",
+    "https://www.conchocounty.gov/page/concho.CountyMaps",
+    "https://www.conchocounty.gov/page/CountyMaps"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-11T00:47:32Z",
-  "html_sha256": "e29594a3f2fb0a028ab5428e5e2c61a478cc4828361443a8139069c91829f789",
-  "text_sha256": "0c31534a555b05caa3da48aae6bb5d2997f861685e2f313d059068b34d9cfb93",
-  "byte_size": 20597,
-  "title": "Concho County, Texas",
+  "fetched_at": "2026-12-12T00:54:42Z",
+  "html_sha256": "a24f57517121faec984b17de46fe0c67531d4dc91b0930ead292bcc31b3e52e8",
+  "text_sha256": "bb4fbf8f65ede892edb5888769e36cd0b35d5b282d24b7a1766a65d0aac1c674",
+  "byte_size": 25581,
+  "title": "Precinct Maps | Concho County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

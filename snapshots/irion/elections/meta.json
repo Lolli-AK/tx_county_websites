@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-11T00:47:32Z",
-  "html_sha256": "65a71551b30c8777012d5e0fa5b840a667d0cebe11c169f3a7e00cd28929ba3d",
+  "fetched_at": "2026-12-12T00:54:42Z",
+  "html_sha256": "ba4a469b42a170c461d1690fe229f6264c97bb367410feeb9131a2d4401031bd",
   "text_sha256": "35b31ccde93ec74f7fda010e60eeebc62baaa918c0fb70c9790002e6dfde7d2f",
-  "byte_size": 41059,
+  "byte_size": 41061,
   "title": "Elections | Irion County, TX",
   "noncitizen_voting": {
     "present": false,
