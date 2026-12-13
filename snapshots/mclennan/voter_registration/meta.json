@@ -6,24 +6,27 @@
   "redirect_chain": [
     "https://www.mclennan.gov/384/Voter-Registration"
   ],
-  "http_status": 403,
-  "content_type": "text/html; charset=UTF-8",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-12T23:27:35Z",
-  "html_sha256": "51ff368962ec9555694ba2f7667c5c28bc44b384c5bc525f7bbeb4fd67719194",
-  "text_sha256": "b9436cea318a9bbd07cdcdb64465f0c70eb97b50bdd167a6324bfb2d068d1b8a",
-  "byte_size": 3332,
-  "title": "Attention Required! | Cloudflare",
+  "fetched_at": "2026-12-13T23:17:06Z",
+  "html_sha256": "2394a3af5dfe2438677f916c26f5ac9c6a1ac3559a65246bb352d7bda9608df2",
+  "text_sha256": "a608a2c216abd34c17bd4bfdfa1301506fae16b52fc6285aaab59098e41c31a5",
+  "byte_size": 67454,
+  "title": "Voter Registration | McLennan County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "uocava_form",
+      "military_overseas_voter"
+    ],
+    "count": 3
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content"
+  "error": null
 }

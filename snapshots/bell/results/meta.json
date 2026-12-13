@@ -6,14 +6,14 @@
   "redirect_chain": [
     "https://results.enr.clarityelections.com/TX/Bell/"
   ],
-  "http_status": 202,
-  "content_type": "text/html; charset=UTF-8",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": true,
-  "fetched_at": "2026-12-12T23:27:35Z",
-  "html_sha256": "aa192a360973f422fc785b3daca35127df91a5d0b45e144dbabd10f812341dfe",
-  "text_sha256": "e5da3a8a794646197035ece12bfd6c439f53d146641cb496bce949fc7af048ef",
-  "byte_size": 20530,
+  "fetched_at": "2026-12-13T23:17:06Z",
+  "html_sha256": "14a4ab21e47cf871c8c7212dd2fad5e4e77ef5e26311e87fb8361bb8e8decef6",
+  "text_sha256": "12d3dc809e54368cec11af7d990b0858488bfed5354f0dce089d8dfbe7391ecb",
+  "byte_size": 21015,
   "title": "List Elections",
   "noncitizen_voting": {
     "present": false,

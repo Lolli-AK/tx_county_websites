@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-12T23:27:35Z",
-  "html_sha256": "e69dea63c50aa5a5ce122cade2a86b6237df977a86f07d41a248aef37d5865b5",
+  "fetched_at": "2026-12-13T23:17:06Z",
+  "html_sha256": "f8793aed44bd8ec2efaa0edde779f77130f366eaac88dc801f8266ce64565934",
   "text_sha256": "9061a6c1ecaa61005145bcf97d8a7290072e86e7493dc57a5d823d6770c3d584",
-  "byte_size": 68816,
+  "byte_size": 68446,
   "title": "Voter Registration | Brazoria County Clerk",
   "noncitizen_voting": {
     "present": false,
