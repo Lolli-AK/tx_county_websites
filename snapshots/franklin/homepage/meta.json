@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-13T23:17:06Z",
-  "html_sha256": "c5b43ed30f0197ab34d28712c5a55b9519b37d853769bbe384aecc7806ec3c50",
+  "fetched_at": "2026-12-15T04:08:58Z",
+  "html_sha256": "701b9f8dcdd8b3ef8dbb3705c14dce751d1b9a870923eabdb2554b4b42f53135",
   "text_sha256": "b301c74c2b0aa6da7002e0647b5cb2071547c0f5ff038b9da2dde67dd89505ae",
-  "byte_size": 31347,
+  "byte_size": 31354,
   "title": "Franklin County, Texas",
   "noncitizen_voting": {
     "present": false,

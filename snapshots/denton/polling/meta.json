@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-13T23:17:06Z",
-  "html_sha256": "f78ee20fa1242492bd364dc28cae20eea6f784688014b9980715ae0e84a18f96",
+  "fetched_at": "2026-12-15T04:08:58Z",
+  "html_sha256": "7e2b59c4207206813615ec96d49498a5e64427895b5e4cff4554d6fec83c27a0",
   "text_sha256": "46b83bf13ec534e8ab91a6bd3022afc4ad8797625beb962559713ed0652d350a",
-  "byte_size": 34080,
+  "byte_size": 34122,
   "title": "Election Day Polling Sites - Denton County, TX Elections",
   "noncitizen_voting": {
     "present": false,

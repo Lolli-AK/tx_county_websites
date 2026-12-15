@@ -11,9 +11,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-13T23:17:06Z",
-  "html_sha256": "fab2a2c9782bac2a0dd42898840b8045c535612141ebff05c3c98b2ac2fb08de",
-  "text_sha256": "e1d30080722ec1ffb79cd033a329fbff190f3a95aca7c27cc1141b730f7f9564",
+  "fetched_at": "2026-12-15T04:08:58Z",
+  "html_sha256": "45fbf9d26f847d6c45e2d9686ad1c6046815760d1de9db98ec690931a1f71ef6",
+  "text_sha256": "a4d4303f4d636bee00e0c1acf674b7a5dc816a65ddf83a8ef79db112bf46b8bb",
   "byte_size": 36623,
   "title": "El Paso County, TX Elections | El Paso County Elections Department",
   "noncitizen_voting": {

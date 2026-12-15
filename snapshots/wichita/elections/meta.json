@@ -6,14 +6,14 @@
   "redirect_chain": [
     "https://wichitacountytx.com/election_info/current-election-information/"
   ],
-  "http_status": 202,
-  "content_type": "text/html",
-  "render_mode": "headless",
+  "http_status": 520,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-13T23:17:06Z",
-  "html_sha256": "e4213b71a0cdc6b939a1b57388b30272f61f42c919d8e8319f4b5ec43a7bf7cd",
-  "text_sha256": "fb4178432b4e081ca043aa39a493ea40b74e3d8aabaf7b0427be638a4e3e27d1",
-  "byte_size": 7009,
+  "fetched_at": "2026-12-15T04:08:58Z",
+  "html_sha256": "b7f4dce1bc4820d14c4eed4f5c62c20f3d79ada85a7363f2fd89d3bdb52d944a",
+  "text_sha256": "72b82aa7ff42ae8527e3b52eddec6a547f8855dc6c981146a9998cf2471cf373",
+  "byte_size": 7019,
   "title": "wichitacountytx.com | 520: Web server is returning an unknown error",
   "noncitizen_voting": {
     "present": false,

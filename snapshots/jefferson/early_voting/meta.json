@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-13T23:17:06Z",
-  "html_sha256": "f35484879d803a586952bddaf4976730e7783e12d2b885241ebcf4eb2d93e25c",
+  "fetched_at": "2026-12-15T04:08:58Z",
+  "html_sha256": "871bef52d5254ef60a27afd422ecadf17bf016eb2baee00f91bbe2a43defc926",
   "text_sha256": "ae1a694bf3d818ffea4df4e8f4c0a590bb6c7148858f6fa7976c3638050df55c",
-  "byte_size": 125645,
+  "byte_size": 125515,
   "title": "Early Voting – November Election – Jefferson County, Texas",
   "noncitizen_voting": {
     "present": false,

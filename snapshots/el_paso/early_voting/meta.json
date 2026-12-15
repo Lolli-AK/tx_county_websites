@@ -11,9 +11,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-13T23:17:06Z",
-  "html_sha256": "380cf92ac75da2934a1ecc11dc97a3eb5afa489d6e08a79a7d00181a12cb183a",
-  "text_sha256": "0cef85c12a5bc350a683f4f6c99c6e09210ed2498e80739f8d6f243569291195",
+  "fetched_at": "2026-12-15T04:08:58Z",
+  "html_sha256": "56a4d8ae8bc85ea79c1fa08b61f710e72dce1dd74201b1fe32bb5c20f67f0b1a",
+  "text_sha256": "5f29fc105e81f3bb2b418512054fc70d82c14449eebc341d4d915594908cba2a",
   "byte_size": 30057,
   "title": "Early Voting Locations - El Paso County, TX Elections | El Paso County Elections Department",
   "noncitizen_voting": {

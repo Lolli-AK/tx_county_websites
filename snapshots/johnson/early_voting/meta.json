@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-13T23:17:06Z",
-  "html_sha256": "b1ed274aa6caa09ab21df29a05f6292c0b014470b6da64a2d2da7bc016769e00",
+  "fetched_at": "2026-12-15T04:08:58Z",
+  "html_sha256": "185d66526a00e51c2a0fb4b8858e1f24d53000076579be7d63cc1f2ed90ce698",
   "text_sha256": "e4093ba5dd29d3e283bc024f2884a4b92b9f7e48126a5f0404f0880fcc7a9ee9",
-  "byte_size": 112311,
+  "byte_size": 112340,
   "title": "TBA | Johnson County, TX",
   "noncitizen_voting": {
     "present": false,

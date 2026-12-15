@@ -11,9 +11,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-13T23:17:06Z",
-  "html_sha256": "2bb098315d9454827e53af754482f7dde5d154160d23215ddd5eec323804700d",
-  "text_sha256": "656c644dd5fa8e031102288114dc082fa4ebe3c820491e9b64a18c6d92c3f0de",
+  "fetched_at": "2026-12-15T04:08:58Z",
+  "html_sha256": "052a2574402e2d2b879f644f9e96b85ae89cbadb1d2787f28fca46eb90bbfde0",
+  "text_sha256": "bf0b26b4c96b4674b05187eba6051f49b3d1137b28b577660bc895b15017a3ce",
   "byte_size": 100740,
   "title": "Bexar County Elections, TX | Official Website",
   "noncitizen_voting": {

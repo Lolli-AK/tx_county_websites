@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-13T23:17:06Z",
-  "html_sha256": "a895a2b07c4130a2ce9fd56ca0f10abf5f7c621479066a08b2f60945654ebf10",
+  "fetched_at": "2026-12-15T04:08:58Z",
+  "html_sha256": "dc3a5c15c6b13cc2e5adf5fec3bdba2cb3007618a690b83fc01e2d447dbfae92",
   "text_sha256": "c792896280cbedfccb3923942f11f3371b0c2f63973ed408a4d6b9d0a14dce27",
-  "byte_size": 133014,
+  "byte_size": 132884,
   "title": "Ways to Submit your Voter Registration Application – Jefferson County, Texas",
   "noncitizen_voting": {
     "present": false,

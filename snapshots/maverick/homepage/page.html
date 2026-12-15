@@ -80,9 +80,9 @@
       Maverick County, TX
      </span>
      <div class="flex items-center gap-2">
-      <a aria-label="Current weather: 64 degrees Fahrenheit" class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-white/10 hover:bg-white/20 ring-1 ring-white/20 text-white font-bold text-[11px] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300" href="/weather">
+      <a aria-label="Current weather: 43 degrees Fahrenheit" class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-white/10 hover:bg-white/20 ring-1 ring-white/20 text-white font-bold text-[11px] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300" href="/weather">
        <span>
-        64°F
+        43°F
        </span>
       </a>
       <div aria-label="Language selector" class="lang-pill" role="group">
@@ -370,6 +370,29 @@
         Jobs
        </a>
       </div>
+      <section aria-label="National Weather Service alerts" class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 max-w-5xl">
+       <a class="group relative overflow-hidden rounded-2xl bg-white p-4 pl-5 text-ink-900 shadow-[0_14px_34px_rgba(0,0,0,0.25)] hover:-translate-y-0.5 transition" href="/weather/alert/HEX-001-1">
+        <span aria-hidden="true" class="absolute inset-y-0 left-0 w-1.5 bg-rose-600">
+        </span>
+        <span class="flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-wider">
+         <span class="rounded-full px-2 py-0.5 bg-rose-100 text-rose-800">
+          NWS · Warning
+         </span>
+         <span class="text-ink-500 normal-case tracking-normal font-semibold">
+          until Tue 8:00 AM
+         </span>
+        </span>
+        <span class="mt-2 block text-lg font-extrabold leading-snug">
+         Freeze Warning
+        </span>
+        <span class="mt-1 block text-sm text-ink-600 line-clamp-2">
+         Williamson; Val Verde; Hays; Travis; Bastrop; Lee; Kinney; Bexar; Comal; Guadalupe; Caldwell; Fayette; Maverick; Zavala; Frio; Atascosa; Wilson; Karnes; Gonzales; De Witt; Lavaca; Dimmit
+        </span>
+        <span class="mt-2 inline-flex items-center gap-1 text-sm font-bold text-[var(--county-primary)] group-hover:underline">
+         View details
+        </span>
+       </a>
+      </section>
      </div>
     </div>
    </section>
@@ -1048,52 +1071,6 @@ Where: 2219 Eidson Rd, Precinct 4, Maverick County, Texas
     </div>
     <ul class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
      <li>
-      <a class="block h-full group rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--county-primary)] focus-visible:ring-offset-2" href="/news/dense-fog-advisory-for-maverick-county-until-1-p-m">
-       <div class="rounded-2xl border border-ink-200 bg-white text-ink-900 shadow-sm p-0 overflow-hidden h-full hover:-translate-y-0.5 hover:shadow-md hover:border-[var(--county-primary)] transition">
-        <div class="overflow-hidden">
-         <img alt="" class="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" src="https://pub-3ec9fd02caf74c549229cabadbf2564d.r2.dev/maverick/news/2026-12/fb-710131dc-0be4-4bb0-912c-cb057b1c7988.webp"/>
-        </div>
-        <div class="p-5">
-         <p class="text-xs uppercase tracking-widest text-ink-500 font-semibold">
-          December 13, 2026
-         </p>
-         <h3 class="text-lg font-bold mt-1 text-ink-900 group-hover:text-[var(--county-primary)]">
-          Dense Fog Advisory for Maverick County Until 1 p.m.
-         </h3>
-         <p class="text-sm text-ink-600 mt-2 line-clamp-3">
-          The National Weather Service reports dense fog over the southern Rio Grande Plains, including Maverick County, until 1:00 PM. Drivers should slow down and leave extra space.
-         </p>
-         <span class="inline-flex items-center gap-1 mt-2 text-sm font-semibold text-[var(--county-primary)] group-hover:underline">
-          Read more
-         </span>
-        </div>
-       </div>
-      </a>
-     </li>
-     <li>
-      <a class="block h-full group rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--county-primary)] focus-visible:ring-offset-2" href="/news/dense-fog-advisory-for-maverick-county-until-10-a-m">
-       <div class="rounded-2xl border border-ink-200 bg-white text-ink-900 shadow-sm p-0 overflow-hidden h-full hover:-translate-y-0.5 hover:shadow-md hover:border-[var(--county-primary)] transition">
-        <div class="overflow-hidden">
-         <img alt="" class="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" src="https://pub-3ec9fd02caf74c549229cabadbf2564d.r2.dev/maverick/news/2026-12/fb-3f8c0f90-6170-4e46-ac04-58a0aa3f88e3.webp"/>
-        </div>
-        <div class="p-5">
-         <p class="text-xs uppercase tracking-widest text-ink-500 font-semibold">
-          December 12, 2026
-         </p>
-         <h3 class="text-lg font-bold mt-1 text-ink-900 group-hover:text-[var(--county-primary)]">
-          Dense Fog Advisory for Maverick County Until 10 a.m.
-         </h3>
-         <p class="text-sm text-ink-600 mt-2 line-clamp-3">
-          The National Weather Service issued a dense fog advisory for Maverick County and nearby counties until 10 a.m., with visibility of a quarter mile or less.
-         </p>
-         <span class="inline-flex items-center gap-1 mt-2 text-sm font-semibold text-[var(--county-primary)] group-hover:underline">
-          Read more
-         </span>
-        </div>
-       </div>
-      </a>
-     </li>
-     <li>
       <a class="block h-full group rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--county-primary)] focus-visible:ring-offset-2" href="/news/maverick-county-tax-office-to-close-at-noon-dec-11-for-staff-training">
        <div class="rounded-2xl border border-ink-200 bg-white text-ink-900 shadow-sm p-0 overflow-hidden h-full hover:-translate-y-0.5 hover:shadow-md hover:border-[var(--county-primary)] transition">
         <div class="overflow-hidden">
@@ -1108,6 +1085,52 @@ Where: 2219 Eidson Rd, Precinct 4, Maverick County, Texas
          </h3>
          <p class="text-sm text-ink-600 mt-2 line-clamp-3">
           The Maverick County Tax Office will close at 12:00 PM on Friday, December 11, 2026, for staff training and will reopen Monday, December 14, at regular hours.
+         </p>
+         <span class="inline-flex items-center gap-1 mt-2 text-sm font-semibold text-[var(--county-primary)] group-hover:underline">
+          Read more
+         </span>
+        </div>
+       </div>
+      </a>
+     </li>
+     <li>
+      <a class="block h-full group rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--county-primary)] focus-visible:ring-offset-2" href="/news/tlc-carolers-bring-christmas-music-to-the-maverick-county-courthouse">
+       <div class="rounded-2xl border border-ink-200 bg-white text-ink-900 shadow-sm p-0 overflow-hidden h-full hover:-translate-y-0.5 hover:shadow-md hover:border-[var(--county-primary)] transition">
+        <div class="overflow-hidden">
+         <img alt="" class="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" src="https://pub-3ec9fd02caf74c549229cabadbf2564d.r2.dev/maverick/news/2026-12/fb-ae6c8eb1-77a3-442f-8fa0-b397fa920ed5.webp"/>
+        </div>
+        <div class="p-5">
+         <p class="text-xs uppercase tracking-widest text-ink-500 font-semibold">
+          December 9, 2026
+         </p>
+         <h3 class="text-lg font-bold mt-1 text-ink-900 group-hover:text-[var(--county-primary)]">
+          TLC Carolers Bring Christmas Music to the Maverick County Courthouse
+         </h3>
+         <p class="text-sm text-ink-600 mt-2 line-clamp-3">
+          The TLC Christmas carolers sang at the Maverick County Courthouse this morning, and the county invites other carolers to share Christmas songs at the courthouse this season.
+         </p>
+         <span class="inline-flex items-center gap-1 mt-2 text-sm font-semibold text-[var(--county-primary)] group-hover:underline">
+          Read more
+         </span>
+        </div>
+       </div>
+      </a>
+     </li>
+     <li>
+      <a class="block h-full group rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--county-primary)] focus-visible:ring-offset-2" href="/news/maverick-county-opens-judge-jeanie-f-smith-justice-center-in-quemado">
+       <div class="rounded-2xl border border-ink-200 bg-white text-ink-900 shadow-sm p-0 overflow-hidden h-full hover:-translate-y-0.5 hover:shadow-md hover:border-[var(--county-primary)] transition">
+        <div class="overflow-hidden">
+         <img alt="" class="w-full h-44 object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" src="https://pub-3ec9fd02caf74c549229cabadbf2564d.r2.dev/maverick/news/2026-12/fb-5aa07027-0864-4403-b996-339374286acb.webp"/>
+        </div>
+        <div class="p-5">
+         <p class="text-xs uppercase tracking-widest text-ink-500 font-semibold">
+          December 3, 2026
+         </p>
+         <h3 class="text-lg font-bold mt-1 text-ink-900 group-hover:text-[var(--county-primary)]">
+          Maverick County Opens Judge Jeanie F. Smith Justice Center in Quemado
+         </h3>
+         <p class="text-sm text-ink-600 mt-2 line-clamp-3">
+          Maverick County cut the ribbon on the Judge Jeanie F. Smith Justice Center in Quemado, bringing three county offices together under one roof.
          </p>
          <span class="inline-flex items-center gap-1 mt-2 text-sm font-semibold text-[var(--county-primary)] group-hover:underline">
           Read more
@@ -1364,7 +1387,7 @@ Where: 2219 Eidson Rd, Precinct 4, Maverick County, Texas
      </div>
      <ul class="grid grid-cols-1 md:grid-cols-3 gap-5">
       <li>
-       <a class="group relative block h-full bg-white rounded-2xl p-6 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 focus-visible:ring-offset-4 focus-visible:ring-offset-brand-900" href="https://pub-HEX.r2.dev/resources/employment-opportunities/Undated/County_Chief_Deputy_Clerk_12-10-26__DOC121026.pdf" rel="noopener" target="_blank">
+       <a class="group relative block h-full bg-white rounded-2xl p-6 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-400 focus-visible:ring-offset-4 focus-visible:ring-offset-brand-900" href="https://pub-HEX.r2.dev/resources/employment-opportunities/Undated/Deputy_Clerk_12-14-26__DOC121426.pdf" rel="noopener" target="_blank">
         <div aria-hidden="true" class="absolute -top-10 -right-10 w-32 h-32 rounded-full bg-brand-50 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
         </div>
         <div class="relative">
@@ -1376,7 +1399,7 @@ Where: 2219 Eidson Rd, Precinct 4, Maverick County, Texas
           </span>
          </div>
          <h3 class="font-extrabold text-lg text-ink-900 leading-snug group-hover:text-[var(--county-primary)] transition-colors">
-          County Chief Deputy Clerk — County Clerk (12-10-2026)
+          Deputy Clerk — County Clerk (12-14-2026)
          </h3>
          <p class="mt-1 text-sm text-ink-500">
           Maverick County · Eagle Pass, TX
@@ -1488,7 +1511,7 @@ Where: 2219 Eidson Rd, Precinct 4, Maverick County, Texas
      <div class="rounded-2xl bg-gradient-to-br from-sky-600 via-sky-700 to-sky-900 text-white p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-0.5 transition flex items-center justify-between gap-4">
       <div class="flex items-center gap-4">
        <div class="text-5xl md:text-6xl font-extrabold leading-none">
-        64°
+        43°
         <span class="text-base font-bold opacity-80">
          F
         </span>
@@ -1498,7 +1521,7 @@ Where: 2219 Eidson Rd, Precinct 4, Maverick County, Texas
          Weather · Eagle Pass
         </p>
         <p class="font-semibold mt-0.5">
-         Cloudy
+         Clear
         </p>
        </div>
       </div>

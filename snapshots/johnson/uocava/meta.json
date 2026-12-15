@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-13T23:17:06Z",
-  "html_sha256": "f3ca085fb661fcd1b97d45fe5a53b5e0b644056f2314d891e5fc00aa13e7b334",
+  "fetched_at": "2026-12-15T04:08:58Z",
+  "html_sha256": "b2d788e192a2e00232dc1cf037c9fee2c91d373bbfb03df6c0af81a556b6a97a",
   "text_sha256": "86b5dfbc337b5f0ddb1aae718630cacf26c17ba7346e118261b495f0779809f2",
-  "byte_size": 118161,
+  "byte_size": 118190,
   "title": "Federal Post Card Application (FPCA) for Military/Overseas Citizens to Vote by Mail | Johnson County, TX",
   "noncitizen_voting": {
     "present": false,

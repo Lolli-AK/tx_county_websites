@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-13T23:17:06Z",
-  "html_sha256": "5ab07415ed14bfd8833c53bb89d91a472bb328a6a774a9b35dbf04791bf849a4",
+  "fetched_at": "2026-12-15T04:08:58Z",
+  "html_sha256": "56098b53293b7e9c6002d4986133cf1d3dd69679b80867ca0945171a33678888",
   "text_sha256": "761c6005c2802aa29158c0763686a58b405ffb2cb0658bbaa4efd2e3032eb7c1",
-  "byte_size": 129807,
+  "byte_size": 129677,
   "title": "FPCA – Jefferson County, Texas",
   "noncitizen_voting": {
     "present": false,

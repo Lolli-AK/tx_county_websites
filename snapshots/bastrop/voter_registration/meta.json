@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-13T23:17:06Z",
-  "html_sha256": "b547b01ef00eb884f9a6a57041e38c942ebdf0ba22e6215302941245321b1564",
-  "text_sha256": "97ce22cfbd6092d52c860f9025ce854efc4d4cff1952f6bcd92b501fd44f062d",
+  "fetched_at": "2026-12-15T04:08:58Z",
+  "html_sha256": "8012245071852cb52fba13d70bd6dfe2a9388cd442c74f043e5bf1fa76331651",
+  "text_sha256": "8e178bfa22fbb6a0011b30b058fc48a30fbd0b7fc1f2f34123ecbd0fc9a8b40d",
   "byte_size": 37528,
   "title": "Voter Registration Information - Bastrop County, TX Elections",
   "noncitizen_voting": {
