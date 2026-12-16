@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-15T04:08:58Z",
-  "html_sha256": "1ed8cdf516ed2465ceeeb4a770c25dd01c6671b6f7d5a2f481f98a3f584b569a",
+  "fetched_at": "2026-12-16T03:16:56Z",
+  "html_sha256": "73af6d686c89cf848bccfa75d10b365abe2a64147428833defc35419566e60b4",
   "text_sha256": "5078ffe64de85bb8d2aea81c0c04c0607beab422454c1657623463f74db44de7",
-  "byte_size": 104234,
+  "byte_size": 104213,
   "title": "Register to Vote – Dallas County Elections Department",
   "noncitizen_voting": {
     "present": false,

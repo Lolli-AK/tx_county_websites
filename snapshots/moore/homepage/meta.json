@@ -7,13 +7,13 @@
     "https://www.co.moore.tx.us/"
   ],
   "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-15T04:08:58Z",
-  "html_sha256": "e226de0778dd31e85e2d871764325168eba4e191308dedb315d44816ee647402",
-  "text_sha256": "4dd483b9760ff7e592593f0c4362239c7aeba9303a26e35008094e9e7afd55f6",
-  "byte_size": 25920,
+  "fetched_at": "2026-12-16T03:16:56Z",
+  "html_sha256": "ac20655d3072674d944c8e79bcb2e60ee45ef7aaef259c3b6e518b95df6faa6c",
+  "text_sha256": "27e35bcc10f02b3790661bd23072d510642213808455db4054dedf0535481e71",
+  "byte_size": 82232,
   "title": "Moore County, Texas",
   "noncitizen_voting": {
     "present": false,

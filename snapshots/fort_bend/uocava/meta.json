@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-15T04:08:58Z",
-  "html_sha256": "172a9d793eca713baa2a609273ace6af1b3015a4388160e4125f6766a06c7f3a",
+  "fetched_at": "2026-12-16T03:16:56Z",
+  "html_sha256": "0e91c174aac9fcd207a2d18fb4b26322506b9709e166ec801624a66210e7b1a6",
   "text_sha256": "6e9c22530a308b9a0b97225e6b96cbac1c3ba5cb898612d7134f81ed33b72af5",
-  "byte_size": 162285,
+  "byte_size": 162249,
   "title": "Military and Overseas Voters | Fort Bend County",
   "noncitizen_voting": {
     "present": false,

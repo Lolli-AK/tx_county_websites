@@ -6,26 +6,24 @@
   "redirect_chain": [
     "https://www.co.moore.tx.us/page/moore.Elections"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": 404,
+  "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-15T04:08:58Z",
-  "html_sha256": "7540adacef34679593ff537cd78af447a99b5a705435f58a940a2ce4d62bdc36",
-  "text_sha256": "09cd78511a86482f39419fa9bfa021495da0e5748e7fbc0027e7fa227f0948aa",
-  "byte_size": 219498,
-  "title": "Elections - Moore County",
+  "fetched_at": "2026-12-16T03:16:56Z",
+  "html_sha256": "6a71e815cc137171debbb87ce3dc6c02072016d26ed49df9e5b89a445063821c",
+  "text_sha256": "2efdece47d61c0f2057b05694e8afbb02d5eb5c762ec9a3785e8cf104a81dcb6",
+  "byte_size": 70078,
+  "title": "Moore County, Texas",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "uocava_form"
-    ],
-    "count": 1
+    "present": false,
+    "terms": [],
+    "count": 0
   },
   "error": null
 }

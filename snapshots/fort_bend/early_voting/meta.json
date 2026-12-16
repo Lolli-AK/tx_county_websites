@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-15T04:08:58Z",
-  "html_sha256": "c252b45fbf8f91ec2f0bb18b496c0d24034b08da09e013008f1e6f112a35a497",
+  "fetched_at": "2026-12-16T03:16:56Z",
+  "html_sha256": "fccc65ddd94be5d8096161de0fd8d0966697dd35d27180c5d0d02a15f8a80c55",
   "text_sha256": "3132e30d157bc754ceb79caadb2c3ff93dc71c679efb35798169a246b4df70eb",
-  "byte_size": 155061,
+  "byte_size": 155025,
   "title": "Early Voting Statistics | Fort Bend County",
   "noncitizen_voting": {
     "present": false,

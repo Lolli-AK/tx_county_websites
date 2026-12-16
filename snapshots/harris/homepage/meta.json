@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-15T04:08:58Z",
-  "html_sha256": "314d02ec6400487b0df116d4d6af08e078d365dff3a93f196e0844f0e0a8c4b7",
+  "fetched_at": "2026-12-16T03:16:56Z",
+  "html_sha256": "0d88bcb7a24c228266071a9150169032cc2990a78c58b693a78ebc15d9457053",
   "text_sha256": "c34424cfcd8128f7ccc1c90782998ca6bb0f9cc9148c696066ed25be150849a8",
-  "byte_size": 142382,
+  "byte_size": 142429,
   "title": "Harris County | Texas",
   "noncitizen_voting": {
     "present": false,
