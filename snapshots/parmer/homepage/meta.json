@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-16T03:16:56Z",
-  "html_sha256": "f6c9cc02504da6ac4e60ba1c688af909e6ec89eaec008e1ae3eea238b4e64740",
+  "fetched_at": "2026-12-16T18:29:10Z",
+  "html_sha256": "235441b38188c7c3d47f92cb07ee26b869ae3cc97573c1f33dda1abcb03d65fe",
   "text_sha256": "7dd11d0c6c92242f67bf5893a530413867ddb87f167d6177a9995d48821ace65",
-  "byte_size": 34540,
+  "byte_size": 34535,
   "title": "Welcome to Parmer County - Parmer County",
   "noncitizen_voting": {
     "present": false,
