@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-16T18:29:10Z",
-  "html_sha256": "672b05a39ab866eb55f13c818bc8bb440c748d209a8668eb6e6b533ce164baf9",
+  "fetched_at": "2026-12-17T14:42:24Z",
+  "html_sha256": "a250ff3524a1e3a795828f53474ba5aeae40fa62e45762b8c2924af47077b54e",
   "text_sha256": "914c10e9ca2ca2cde93512c2a3b9c8bb79945dcc909a5e82ce4709a655c53bb7",
-  "byte_size": 84918,
+  "byte_size": 85288,
   "title": "Johnson County, TX | Home",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-16T18:29:10Z",
-  "html_sha256": "5678493cc14ce7edb0d63834f6a89410ae9dcfdcd770d0eb07a0d3c40d2a35ff",
+  "fetched_at": "2026-12-17T14:42:24Z",
+  "html_sha256": "c8b63e402aee4ebd8c3870cf1b3e16999e98776ad4b2b67d18f91ed1ccae77d0",
   "text_sha256": "b22eff941ddb67c5a63f4341281a2bad163c7e3c77ba41fa8923e523564bd0c9",
-  "byte_size": 70318,
+  "byte_size": 70373,
   "title": "Moore County, Texas",
   "noncitizen_voting": {
     "present": false,
