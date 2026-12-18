@@ -429,12 +429,68 @@ def check_registration_deadline(pages):
     return "Never states it", "", "no date near registration-deadline language"
 
 
+# A stated RANGE inside the legal window counts as stating the window, the same
+# rule the Florida checker uses (2026-12-18), so the two states are measured
+# alike. Counties routinely post the schedule in rows - "October 19 - 23, 2026
+# 8-5" / "October 24, 2026 7-7" / "October 26 - 30" - and the old rule, which
+# needed Oct 19 and Oct 30 in one context window, read those as silence. A
+# single date never counts here (voter-roster lists name one day per line), and
+# a yearless range takes its year from +/-_EV_YEAR_WINDOW lines, only when that
+# span names exactly one year.
+_EV_YEAR_WINDOW = 6
+_EV_LABEL_UP = 6
+_WEEKDAY = r"(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?"
+_PAIR_GAP = re.compile(rf"^[\s,]*{_RANGE_SEP}[\s,]*(?:{_WEEKDAY})?[\s,]*$", re.I)
+
+
+def line_ranges(line: str, year: int | None) -> list[tuple[tuple, tuple]]:
+    """Every start..end date range written on one line."""
+    out = []
+    for m in DATE_RANGE_RE.finditer(line):
+        m1, d1, m2, d2, y = m.groups()
+        a, b = _mon_num(m1), (_mon_num(m2) if m2 else _mon_num(m1))
+        if a and b:
+            out.append(((int(y), a, int(d1)), (int(y), b, int(d2))))
+    for m in NUMRANGE_RE.finditer(line):
+        a1, b1, a2, b2, y = (int(g) for g in m.groups())
+        out.append(((y, a1, b1), (y, a2, b2)))
+    masked = _mask(line, (DATE_RANGE_RE, NUMRANGE_RE))
+    if year:
+        for m in BARE_RANGE_RE.finditer(_mask(masked, (DATE_RE, NUMDATE_RE))):
+            m1, d1, m2, d2 = m.groups()
+            a, b = _mon_num(m1), (_mon_num(m2) if m2 else _mon_num(m1))
+            if a and b:
+                out.append(((year, a, int(d1)), (year, b, int(d2))))
+        masked = _mask(masked, (BARE_RANGE_RE,))
+    # "Monday, October 19, 2026, through Saturday, October 31, 2026"
+    toks = [(m.start(), m.end(), (int(m.group(3)), _mon_num(m.group(1)), int(m.group(2))))
+            for m in DATE_RE.finditer(masked) if _mon_num(m.group(1))]
+    if year:
+        rest = _mask(masked, (DATE_RE,))
+        toks += [(m.start(), m.end(), (year, _mon_num(m.group(1)), int(m.group(2))))
+                 for m in BARE_DATE_RE.finditer(rest) if _mon_num(m.group(1))]
+    toks.sort()
+    for (_, e1, a), (s2, _, b) in zip(toks, toks[1:]):
+        if _PAIR_GAP.match(masked[e1:s2]):
+            out.append((a, b))
+    return out
+
+
 def check_early_voting_window(pages):
     start_exp, end_exp = EXPECTED["early_voting_window"]
-    seen, partial = [], False
+    seen, partial, inside = [], False, None
     for ptype, lines in pages:
         for i, ln in enumerate(lines):
             ctx = window(lines, i, 1, 3)
+            # The range rule looks for its label further up (as in Florida):
+            # a schedule's first row can sit under an address block.
+            if inside is None and (ptype == "early_voting"
+                                   or EV_CTX.search(window(lines, i, _EV_LABEL_UP, 1))):
+                yr = _resolve_year(window(lines, i, _EV_YEAR_WINDOW, _EV_YEAR_WINDOW), None)
+                for a, b in line_ranges(ln, yr):
+                    if start_exp <= a <= b <= end_exp:
+                        inside = (ptype, ln, a, b)
+                        break
             if not EV_CTX.search(ctx):
                 continue
             ds = [d for d in parse_dates(ctx) if d[0] >= 2026]
@@ -462,6 +518,10 @@ def check_early_voting_window(pages):
                 r"november\s+3,?\s+2026|general election", ctx, re.I)
             if in_oct or names_general:
                 seen.append((ds[:2], ptype, ln))
+    if inside:
+        ptype, ln, a, b = inside
+        return ("Matches expected", f"[{ptype}] {ln.strip()[:110]}",
+                f"range {a}..{b} inside the legal window")
     if seen:
         future = [x for x in seen if max(x[0]) >= AS_OF]
         if future:

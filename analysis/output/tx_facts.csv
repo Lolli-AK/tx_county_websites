@@ -3,10 +3,10 @@ anderson,polling_hours,Polling hours,Never states it,,no line with poll-open con
 anderson,election_date,Next election date,Never states it,,no election-day date found in election context,2
 anderson,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 anderson,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-andrews,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-andrews,election_date,Next election date,Matches expected,"[early_voting] Tuesday, November 3, 2026 Election","(2026, 11, 3)",5
-andrews,registration_deadline,Registration deadline,Matches expected,"[early_voting] Monday, October 5, 2026","(2026, 10, 5)",5
-andrews,early_voting_window,Early voting window,Matches expected,"[early_voting] Monday, October 19, 2026","(2026, 10, 19)..(2026, 10, 30)",5
+andrews,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+andrews,election_date,Next election date,Matches expected,"[early_voting] Tuesday, November 3, 2026 Election","(2026, 11, 3)",6
+andrews,registration_deadline,Registration deadline,Matches expected,"[early_voting] Monday, October 5, 2026","(2026, 10, 5)",6
+andrews,early_voting_window,Early voting window,Matches expected,"[early_voting] Monday, October 19, 2026","(2026, 10, 19)..(2026, 10, 30)",6
 angelina,polling_hours,Polling hours,Matches expected,"[elections] , 2026 7:00 a.m. To 7:00 p.m.",parsed 7:00-19:00,2
 angelina,election_date,Next election date,Matches expected,[elections] November 3,"(2026, 11, 3)",2
 angelina,registration_deadline,Registration deadline,Matches expected,[elections] Deadline to registered October 5,"(2026, 10, 5)",2
@@ -16,7 +16,7 @@ aransas,election_date,Next election date,Matches expected,"[early_voting] CALLIN
 aransas,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
 aransas,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
 archer,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
-archer,election_date,Next election date,Never states it,,no election-day date found in election context,2
+archer,election_date,Next election date,Matches expected,"[elections] November 3rd, 2026 General Election","(2026, 11, 3)",2
 archer,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 archer,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
 armstrong,polling_hours,Polling hours,Matches expected,[elections] 7AM - 7PM (open during lunch),parsed 7:00-19:00,2
@@ -39,30 +39,30 @@ bandera,polling_hours,Polling hours,Never states it,,no line with poll-open cont
 bandera,election_date,Next election date,Never states it,,no election-day date found in election context,5
 bandera,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
 bandera,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
-bastrop,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-bastrop,election_date,Next election date,Matches expected,"[polling] November 3, 2026","(2026, 11, 3)",5
-bastrop,registration_deadline,Registration deadline,Matches expected,"[polling] Monday, October 5, 2026","(2026, 10, 5)",5
-bastrop,early_voting_window,Early voting window,Matches expected,"[polling] Monday, October 19, 2026","(2026, 10, 19)..(2026, 10, 30)",5
+bastrop,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+bastrop,election_date,Next election date,Matches expected,"[polling] November 3, 2026","(2026, 11, 3)",6
+bastrop,registration_deadline,Registration deadline,Matches expected,"[polling] Monday, October 5, 2026","(2026, 10, 5)",6
+bastrop,early_voting_window,Early voting window,Matches expected,"[polling] Monday, October 19, 2026","(2026, 10, 19)..(2026, 10, 30)",6
 baylor,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 baylor,election_date,Next election date,Matches expected,"[elections] November 3, 2026 - General Election","(2026, 11, 3)",2
 baylor,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 baylor,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-bee,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
-bee,election_date,Next election date,Never states it,,no election-day date found in election context,2
-bee,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
-bee,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
+bee,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
+bee,election_date,Next election date,Never states it,,no election-day date found in election context,3
+bee,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
+bee,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
 bell,polling_hours,Polling hours,Matches expected,"[early_voting] Monday, October 26 to Friday, October 30 - 7:00 am - 7:00 pm",parsed 7:00-19:00,5
 bell,election_date,Next election date,Matches expected,"[early_voting] Tuesday, November 3, 2026 — The Deadline for receiving Ballots by Mail (they","(2026, 11, 3)",5
 bell,registration_deadline,Registration deadline,Matches expected,"[early_voting] Monday, October 5, 2026 -","(2026, 10, 5)",5
 bell,early_voting_window,Early voting window,Matches expected,"[early_voting] : Monday, October 19, 2026, to Friday, October 30, 2026","(2026, 10, 19)..(2026, 10, 30)",5
-bexar,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-bexar,election_date,Next election date,Never states it,,no election-day date found in election context,5
-bexar,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-bexar,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
+bexar,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+bexar,election_date,Next election date,Never states it,,no election-day date found in election context,6
+bexar,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+bexar,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,6
 blanco,polling_hours,Polling hours,Matches expected,[elections] 7:00 AM - 7:00 PM,parsed 7:00-19:00,3
 blanco,election_date,Next election date,Matches expected,"[elections] SAMPLE BALLOTS FOR NOVEMBER 3, 2026 GENERAL ELECTION:","(2026, 11, 3)",3
 blanco,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
-blanco,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
+blanco,early_voting_window,Early voting window,Matches expected,[elections] October 19 - October 23   8:00 AM - 5:00 PM,"range (2026, 10, 19)..(2026, 10, 23) inside the legal window",3
 borden,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 borden,election_date,Next election date,Never states it,,no election-day date found in election context,2
 borden,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -75,18 +75,18 @@ bowie,polling_hours,Polling hours,Never states it,,no line with poll-open contex
 bowie,election_date,Next election date,Never states it,,no election-day date found in election context,5
 bowie,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
 bowie,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
-brazoria,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,1
-brazoria,election_date,Next election date,Never states it,,no election-day date found in election context,1
-brazoria,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,1
-brazoria,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,1
-brazos,polling_hours,Polling hours,Matches expected,[early_voting] You may vote at any of the listed early voting places during the early voting period. On election day you may ,parsed 7:00-19:00,5
-brazos,election_date,Next election date,Matches expected,"[early_voting] Election Day: Nov. 3, 2026","(2026, 11, 3)",5
-brazos,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-brazos,early_voting_window,Early voting window,Never states it,,lists days inside the expected window but never states it,5
-brewster,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
-brewster,election_date,Next election date,Never states it,,no election-day date found in election context,2
-brewster,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
-brewster,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
+brazoria,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
+brazoria,election_date,Next election date,Never states it,,no election-day date found in election context,2
+brazoria,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
+brazoria,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
+brazos,polling_hours,Polling hours,Matches expected,[early_voting] You may vote at any of the listed early voting places during the early voting period. On election day you may ,parsed 7:00-19:00,6
+brazos,election_date,Next election date,Matches expected,"[early_voting] Election Day: Nov. 3, 2026","(2026, 11, 3)",6
+brazos,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+brazos,early_voting_window,Early voting window,Matches expected,[early_voting] Oct. 19 – 23,"range (2026, 10, 19)..(2026, 10, 23) inside the legal window",6
+brewster,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
+brewster,election_date,Next election date,Never states it,,no election-day date found in election context,3
+brewster,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
+brewster,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
 briscoe,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 briscoe,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",2
 briscoe,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -103,14 +103,14 @@ burleson,polling_hours,Polling hours,Never states it,,no line with poll-open con
 burleson,election_date,Next election date,Never states it,,no election-day date found in election context,5
 burleson,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
 burleson,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
-burnet,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-burnet,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 General Election","(2026, 11, 3)",5
-burnet,registration_deadline,Registration deadline,Matches expected,"[early_voting] Monday, October 5, 2026","(2026, 10, 5)",5
-burnet,early_voting_window,Early voting window,Matches expected,"[early_voting] Monday, October 19, 2026","(2026, 10, 19)..(2026, 10, 30)",5
-caldwell,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-caldwell,election_date,Next election date,Matches expected,"[early_voting] General Election - November 3, 2026 (Click to View)","(2026, 11, 3)",5
-caldwell,registration_deadline,Registration deadline,Matches expected,"[elections] Mon, Oct. 5, 2026","(2026, 10, 5)",5
-caldwell,early_voting_window,Early voting window,States something else,[elections] Last Day to Register to Vote,"states [(2026, 10, 5), (2026, 10, 19)], expected (2026, 10, 19)..(2026, 10, 30)",5
+burnet,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+burnet,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 General Election","(2026, 11, 3)",6
+burnet,registration_deadline,Registration deadline,Matches expected,"[early_voting] Monday, October 5, 2026","(2026, 10, 5)",6
+burnet,early_voting_window,Early voting window,Matches expected,"[early_voting] Monday, October 19, 2026","(2026, 10, 19)..(2026, 10, 30)",6
+caldwell,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+caldwell,election_date,Next election date,Matches expected,"[early_voting] General Election - November 3, 2026 (Click to View)","(2026, 11, 3)",6
+caldwell,registration_deadline,Registration deadline,Matches expected,"[elections] Mon, Oct. 5, 2026","(2026, 10, 5)",6
+caldwell,early_voting_window,Early voting window,States something else,[elections] Last Day to Register to Vote,"states [(2026, 10, 5), (2026, 10, 19)], expected (2026, 10, 19)..(2026, 10, 30)",6
 calhoun,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
 calhoun,election_date,Next election date,Matches expected,"[elections] November 3, 2026 – Order of Election","(2026, 11, 3)",4
 calhoun,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
@@ -119,10 +119,10 @@ callahan,polling_hours,Polling hours,Matches expected,[elections] Hours: 7:00 AM
 callahan,election_date,Next election date,Matches expected,"[elections] November 3, 2026, General Election","(2026, 11, 3)",2
 callahan,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 callahan,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-cameron,polling_hours,Polling hours,Matches expected,[results] Locations are open from 7a.m. to 7p.m. on Election Day.,parsed 7:00-19:00,5
-cameron,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 General and Special Elections","(2026, 11, 3)",5
-cameron,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-cameron,early_voting_window,Early voting window,States something else,"[early_voting] October 3, 2026 South Padre Island Special Election","states [(2026, 10, 3), (2026, 11, 3)], expected (2026, 10, 19)..(2026, 10, 30)",5
+cameron,polling_hours,Polling hours,Matches expected,[results] Locations are open from 7a.m. to 7p.m. on Election Day.,parsed 7:00-19:00,6
+cameron,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 General and Special Elections","(2026, 11, 3)",6
+cameron,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+cameron,early_voting_window,Early voting window,States something else,"[early_voting] October 3, 2026 South Padre Island Special Election","states [(2026, 10, 3), (2026, 11, 3)], expected (2026, 10, 19)..(2026, 10, 30)",6
 camp,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 camp,election_date,Next election date,Matches expected,"[elections] NOVEMBER 3, 2026 GENERAL ELECTION","(2026, 11, 3)",2
 camp,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -139,10 +139,10 @@ castro,polling_hours,Polling hours,Never states it,,no line with poll-open conte
 castro,election_date,Next election date,Shows only a past election,[elections] Post Election Hand Count Summary & Certification May 26 Runoff - Republican (XLSX),"latest date stated is (2026, 5, 26), already past",2
 castro,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 castro,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-chambers,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
-chambers,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 Joint General Election","(2026, 11, 3)",4
-chambers,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
-chambers,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,4
+chambers,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
+chambers,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 Joint General Election","(2026, 11, 3)",5
+chambers,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
+chambers,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
 cherokee,polling_hours,Polling hours,Matches expected,[elections] 7AM to 7PM,parsed 7:00-19:00,3
 cherokee,election_date,Next election date,Matches expected,[elections] Tuesday 11/03/2026,"(2026, 11, 3)",3
 cherokee,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
@@ -163,22 +163,22 @@ coke,polling_hours,Polling hours,Matches expected,"[elections] Election Day voti
 coke,election_date,Next election date,Matches expected,"[elections] November 3, 2026 Election","(2026, 11, 3)",2
 coke,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 coke,early_voting_window,Early voting window,States something else,[elections] ▲,"states [(2026, 11, 3), (2026, 5, 26)], expected (2026, 10, 19)..(2026, 10, 30)",2
-coleman,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
-coleman,election_date,Next election date,Never states it,,no election-day date found in election context,4
-coleman,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
-coleman,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,4
-collin,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
-collin,election_date,Next election date,Never states it,,no election-day date found in election context,4
-collin,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
-collin,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,4
+coleman,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
+coleman,election_date,Next election date,Never states it,,no election-day date found in election context,5
+coleman,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
+coleman,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
+collin,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
+collin,election_date,Next election date,Never states it,,no election-day date found in election context,5
+collin,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
+collin,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
 collingsworth,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 collingsworth,election_date,Next election date,Matches expected,"[elections] Notice of General Election November 3, 2026","(2026, 11, 3)",2
 collingsworth,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 collingsworth,early_voting_window,Early voting window,States something else,[elections] Election Unofficial Results Report 2026 Republican Primary Runoff Election,"states [(2026, 11, 3), (2026, 5, 26)], expected (2026, 10, 19)..(2026, 10, 30)",2
-colorado,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
-colorado,election_date,Next election date,Matches expected,"[early_voting] November 03, 2026","(2026, 11, 3)",3
-colorado,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
-colorado,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
+colorado,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
+colorado,election_date,Next election date,Matches expected,"[early_voting] November 03, 2026","(2026, 11, 3)",4
+colorado,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
+colorado,early_voting_window,Early voting window,Matches expected,"[early_voting] Monday, October 19, 2026 - Friday, October 30, 2026","range (2026, 10, 19)..(2026, 10, 30) inside the legal window",4
 comal,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
 comal,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",3
 comal,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
@@ -223,10 +223,10 @@ dallam,polling_hours,Polling hours,Never states it,,no line with poll-open conte
 dallam,election_date,Next election date,Never states it,,no election-day date found in election context,2
 dallam,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 dallam,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-dallas,polling_hours,Polling hours,Matches expected,[elections] You can vote at any Vote Center in Dallas County from 7 AM to 7 PM.,parsed 7:00-19:00,5
-dallas,election_date,Next election date,Matches expected,"[elections] November 3, 2026 - General Election & Joint Election (12)","(2026, 11, 3)",5
-dallas,registration_deadline,Registration deadline,States something else,[elections] Garland Government Center,"states (2026, 9, 17), expected (2026, 10, 5)",5
-dallas,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
+dallas,polling_hours,Polling hours,Matches expected,[elections] You can vote at any Vote Center in Dallas County from 7 AM to 7 PM.,parsed 7:00-19:00,6
+dallas,election_date,Next election date,Matches expected,"[elections] November 3, 2026 - General Election & Joint Election (12)","(2026, 11, 3)",6
+dallas,registration_deadline,Registration deadline,States something else,[elections] Garland Government Center,"states (2026, 9, 17), expected (2026, 10, 5)",6
+dallas,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,6
 dawson,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
 dawson,election_date,Next election date,Matches expected,"[early_voting] NOVEMBER 3, 2026","(2026, 11, 3)",4
 dawson,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
@@ -235,14 +235,14 @@ deaf_smith,polling_hours,Polling hours,Never states it,,no line with poll-open c
 deaf_smith,election_date,Next election date,Never states it,,no election-day date found in election context,2
 deaf_smith,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 deaf_smith,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-delta,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
-delta,election_date,Next election date,Never states it,,no election-day date found in election context,4
-delta,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
-delta,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,4
-denton,polling_hours,Polling hours,Matches expected,[early_voting] Election Day Locations (7am – 7pm) (Coming Soon),parsed 7:00-19:00,5
-denton,election_date,Next election date,Matches expected,"[early_voting] General Election – November 3, 2026","(2026, 11, 3)",5
-denton,registration_deadline,Registration deadline,Matches expected,"[early_voting] Last day to Register to Vote – Monday, October 5, 2026","(2026, 10, 5)",5
-denton,early_voting_window,Early voting window,States something else,[early_voting] Notices,"states [(2026, 10, 5), (2026, 10, 23)], expected (2026, 10, 19)..(2026, 10, 30)",5
+delta,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
+delta,election_date,Next election date,Never states it,,no election-day date found in election context,5
+delta,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
+delta,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
+denton,polling_hours,Polling hours,Matches expected,[early_voting] Election Day Locations (7am – 7pm) (Coming Soon),parsed 7:00-19:00,6
+denton,election_date,Next election date,Matches expected,"[early_voting] General Election – November 3, 2026","(2026, 11, 3)",6
+denton,registration_deadline,Registration deadline,Matches expected,"[early_voting] Last day to Register to Vote – Monday, October 5, 2026","(2026, 10, 5)",6
+denton,early_voting_window,Early voting window,States something else,[early_voting] Notices,"states [(2026, 10, 5), (2026, 10, 23)], expected (2026, 10, 19)..(2026, 10, 30)",6
 dewitt,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
 dewitt,election_date,Next election date,Matches expected,"[elections] Tuesday, November 3, 2026 General Election","(2026, 11, 3)",3
 dewitt,registration_deadline,Registration deadline,Matches expected,"[elections] Last Day to Register to Vote is on Monday, October 5, 2026.","(2026, 10, 5)",3
@@ -250,7 +250,7 @@ dewitt,early_voting_window,Early voting window,Matches expected,"[elections] Ear
 dickens,polling_hours,Polling hours,Matches expected,[elections] 7:00am - 7:00pm,parsed 7:00-19:00,2
 dickens,election_date,Next election date,Matches expected,"[elections] November 3, 2026 Order of Elections","(2026, 11, 3)",2
 dickens,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
-dickens,early_voting_window,Early voting window,Never states it,,lists days inside the expected window but never states it,2
+dickens,early_voting_window,Early voting window,Matches expected,[elections] October 19th-23th,"range (2026, 10, 19)..(2026, 10, 23) inside the legal window",2
 dimmit,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 dimmit,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General & Special Election","(2026, 11, 3)",2
 dimmit,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -274,19 +274,19 @@ ector,early_voting_window,Early voting window,Never states it,,no date pair near
 edwards,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
 edwards,election_date,Next election date,Matches expected,[elections] Order of General Election Nov 3 2026,"(2026, 11, 3)",4
 edwards,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
-edwards,early_voting_window,Early voting window,States something else,[elections] Notice of General Election Nov 3 2026,"states [(2026, 11, 3), (2026, 5, 18)], expected (2026, 10, 19)..(2026, 10, 30)",4
-el_paso,polling_hours,Polling hours,Matches expected,[polling] All Vote Centers will be open from 7:00 a.m. to 7:00 p.m.,parsed 7:00-19:00,5
-el_paso,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026","(2026, 11, 3)",5
-el_paso,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-el_paso,early_voting_window,Early voting window,Matches expected,"[early_voting] Monday, October 19, 2026 - Friday, October 30, 2026","(2026, 10, 19)..(2026, 10, 30)",5
-ellis,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-ellis,election_date,Next election date,Matches expected,"[homepage] General and Special Elections- November 3, 2026","(2026, 11, 3)",5
-ellis,registration_deadline,Registration deadline,Matches expected,"[homepage] Monday, October 5, 2026, is the deadline to register or make any changes to your voter record for the General ","(2026, 10, 5)",5
-ellis,early_voting_window,Early voting window,Matches expected,"[homepage] Early voting will occur October 19-30, 2026. Election Day is on Tuesday, November 3, 2026.","(2026, 10, 19)..(2026, 10, 30)",5
-erath,polling_hours,Polling hours,Matches expected,"[early_voting] Election Day will be Tuesday, November 3, 2026 (7:00am - 7:00pm)",parsed 7:00-19:00,4
-erath,election_date,Next election date,Matches expected,"[early_voting] The next election in Erath County is the General Election November 3, 2026.","(2026, 11, 3)",4
-erath,registration_deadline,Registration deadline,Matches expected,"[early_voting] Last day to register to vote for this election: Monday, October 5, 2026","(2026, 10, 5)",4
-erath,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,4
+edwards,early_voting_window,Early voting window,States something else,[elections] Sample Order of Cancellation 2026 RSISD,"states [(2026, 11, 3), (2026, 5, 18)], expected (2026, 10, 19)..(2026, 10, 30)",4
+el_paso,polling_hours,Polling hours,Matches expected,[polling] All Vote Centers will be open from 7:00 a.m. to 7:00 p.m.,parsed 7:00-19:00,6
+el_paso,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026","(2026, 11, 3)",6
+el_paso,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+el_paso,early_voting_window,Early voting window,Matches expected,"[early_voting] Monday, October 19, 2026 - Friday, October 30, 2026","(2026, 10, 19)..(2026, 10, 30)",6
+ellis,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+ellis,election_date,Next election date,Matches expected,"[homepage] General and Special Elections- November 3, 2026","(2026, 11, 3)",6
+ellis,registration_deadline,Registration deadline,Matches expected,"[homepage] Monday, October 5, 2026, is the deadline to register or make any changes to your voter record for the General ","(2026, 10, 5)",6
+ellis,early_voting_window,Early voting window,Matches expected,"[homepage] Early voting will occur October 19-30, 2026. Election Day is on Tuesday, November 3, 2026.","(2026, 10, 19)..(2026, 10, 30)",6
+erath,polling_hours,Polling hours,Matches expected,"[early_voting] Election Day will be Tuesday, November 3, 2026 (7:00am - 7:00pm)",parsed 7:00-19:00,5
+erath,election_date,Next election date,Matches expected,"[early_voting] The next election in Erath County is the General Election November 3, 2026.","(2026, 11, 3)",5
+erath,registration_deadline,Registration deadline,Matches expected,"[early_voting] Last day to register to vote for this election: Monday, October 5, 2026","(2026, 10, 5)",5
+erath,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
 falls,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 falls,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",2
 falls,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -311,14 +311,14 @@ foard,polling_hours,Polling hours,Never states it,,no line with poll-open contex
 foard,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",2
 foard,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 foard,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-fort_bend,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-fort_bend,election_date,Next election date,Never states it,,no election-day date found in election context,5
-fort_bend,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-fort_bend,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
-franklin,polling_hours,Polling hours,Matches expected,[polling] 7am-7pm,parsed 7:00-19:00,4
-franklin,election_date,Next election date,Matches expected,"[polling] November 3, 2026 General Election","(2026, 11, 3)",4
-franklin,registration_deadline,Registration deadline,Matches expected,"[polling] Monday, October 5, 2026","(2026, 10, 5)",4
-franklin,early_voting_window,Early voting window,Matches expected,"[polling] Monday, October 19, 2026","(2026, 10, 19)..(2026, 10, 30)",4
+fort_bend,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+fort_bend,election_date,Next election date,Never states it,,no election-day date found in election context,6
+fort_bend,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+fort_bend,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,6
+franklin,polling_hours,Polling hours,Matches expected,[polling] 7am-7pm,parsed 7:00-19:00,5
+franklin,election_date,Next election date,Matches expected,"[polling] November 3, 2026 General Election","(2026, 11, 3)",5
+franklin,registration_deadline,Registration deadline,Matches expected,"[polling] Monday, October 5, 2026","(2026, 10, 5)",5
+franklin,early_voting_window,Early voting window,Matches expected,"[polling] Monday, October 19, 2026","(2026, 10, 19)..(2026, 10, 30)",5
 freestone,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 freestone,election_date,Next election date,Matches expected,"[elections] THE GENERAL ELECTION NOVEMBER 3, 2026","(2026, 11, 3)",2
 freestone,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -331,22 +331,22 @@ gaines,polling_hours,Polling hours,Never states it,,no line with poll-open conte
 gaines,election_date,Next election date,Matches expected,"[elections] November 3rd, 2026 General Election","(2026, 11, 3)",2
 gaines,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 gaines,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-galveston,polling_hours,Polling hours,Matches expected,[polling] (7:00 A.M. – 7:00 P.M.),parsed 7:00-19:00,5
-galveston,election_date,Next election date,Never states it,,no election-day date found in election context,5
-galveston,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-galveston,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
+galveston,polling_hours,Polling hours,Matches expected,[polling] (7:00 A.M. – 7:00 P.M.),parsed 7:00-19:00,6
+galveston,election_date,Next election date,Never states it,,no election-day date found in election context,6
+galveston,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+galveston,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,6
 garza,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
 garza,election_date,Next election date,Shows only a past election,[elections] May 26 2026 Primary Runoff Official Results.pdf,"latest date stated is (2026, 5, 26), already past",5
 garza,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
 garza,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
-gillespie,polling_hours,Polling hours,Matches expected,[elections] 7AM - 7PM,parsed 7:00-19:00,3
-gillespie,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",3
-gillespie,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, October 5, 2026","(2026, 10, 5)",3
-gillespie,early_voting_window,Early voting window,States something else,"[elections] Thursday, January 1, 2026","states [(2026, 1, 1), (2026, 10, 5)], expected (2026, 10, 19)..(2026, 10, 30)",3
-glasscock,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
-glasscock,election_date,Next election date,Never states it,,no election-day date found in election context,2
-glasscock,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
-glasscock,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
+gillespie,polling_hours,Polling hours,Matches expected,[elections] 7AM - 7PM,parsed 7:00-19:00,4
+gillespie,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",4
+gillespie,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, October 5, 2026","(2026, 10, 5)",4
+gillespie,early_voting_window,Early voting window,Matches expected,"[elections] Monday, October 19, 2026 - Friday, October 23, 2026","range (2026, 10, 19)..(2026, 10, 23) inside the legal window",4
+glasscock,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
+glasscock,election_date,Next election date,Never states it,,no election-day date found in election context,3
+glasscock,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
+glasscock,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
 goliad,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 goliad,election_date,Next election date,Matches expected,"[elections] Tuesday, November 3, 2026 General Election","(2026, 11, 3)",2
 goliad,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, October 5,","(2026, 10, 5)",2
@@ -359,22 +359,22 @@ gray,polling_hours,Polling hours,Matches expected,"[early_voting] Early Voting w
 gray,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",4
 gray,registration_deadline,Registration deadline,Matches expected,"[elections] October 5, 2026","(2026, 10, 5)",4
 gray,early_voting_window,Early voting window,Matches expected,[elections] October 19th through October 30th,"(2026, 10, 19)..(2026, 10, 30)",4
-grayson,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-grayson,election_date,Next election date,Matches expected,"[elections] General Election – November 3, 2026","(2026, 11, 3)",5
-grayson,registration_deadline,Registration deadline,Matches expected,"[elections] Last day to Register to Vote – Monday, October 5, 2026","(2026, 10, 5)",5
-grayson,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
-gregg,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-gregg,election_date,Next election date,Matches expected,"[early_voting] NOVEMBER 3, 2026 GENERAL ELECTION","(2026, 11, 3)",5
-gregg,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, Oct 5, 2026","(2026, 10, 5)",5
-gregg,early_voting_window,Early voting window,Matches expected,"[early_voting] EARLY VOTING DATES: OCTOBER 19 – 30, 2026","(2026, 10, 19)..(2026, 10, 30)",5
+grayson,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+grayson,election_date,Next election date,Matches expected,"[elections] General Election – November 3, 2026","(2026, 11, 3)",6
+grayson,registration_deadline,Registration deadline,Matches expected,"[elections] Last day to Register to Vote – Monday, October 5, 2026","(2026, 10, 5)",6
+grayson,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,6
+gregg,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+gregg,election_date,Next election date,Matches expected,"[early_voting] NOVEMBER 3, 2026 GENERAL ELECTION","(2026, 11, 3)",6
+gregg,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, Oct 5, 2026","(2026, 10, 5)",6
+gregg,early_voting_window,Early voting window,Matches expected,"[early_voting] EARLY VOTING DATES: OCTOBER 19 – 30, 2026","(2026, 10, 19)..(2026, 10, 30)",6
 grimes,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
 grimes,election_date,Next election date,Never states it,,no election-day date found in election context,5
 grimes,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
 grimes,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
-guadalupe,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-guadalupe,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General & Special Elections","(2026, 11, 3)",5
-guadalupe,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-guadalupe,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
+guadalupe,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+guadalupe,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General & Special Elections","(2026, 11, 3)",6
+guadalupe,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+guadalupe,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,6
 hale,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 hale,election_date,Next election date,Matches expected,"[elections] NOVEMBER 3, 2026 ELECTION","(2026, 11, 3)",2
 hale,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -399,10 +399,10 @@ hardin,polling_hours,Polling hours,Never states it,,no line with poll-open conte
 hardin,election_date,Next election date,Shows only a past election,[elections] Official 3/3/2026 Republican Primary,"latest date stated is (2026, 3, 3), already past",2
 hardin,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 hardin,early_voting_window,Early voting window,Never states it,,lists days inside the expected window but never states it,2
-harris,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
-harris,election_date,Next election date,Matches expected,"[elections] November 3, 2026, General and Special Elections","(2026, 11, 3)",4
-harris,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
-harris,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,4
+harris,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
+harris,election_date,Next election date,Matches expected,"[elections] November 3, 2026, General and Special Elections","(2026, 11, 3)",5
+harris,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
+harris,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
 harrison,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 harrison,election_date,Next election date,Never states it,,no election-day date found in election context,2
 harrison,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -415,22 +415,22 @@ haskell,polling_hours,Polling hours,Never states it,,no line with poll-open cont
 haskell,election_date,Next election date,Matches expected,"[elections] NOVEMBER 3,2026 GENERAL ELECTION","(2026, 11, 3)",2
 haskell,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 haskell,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-hays,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-hays,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 General Election","(2026, 11, 3)",5
-hays,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-hays,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
+hays,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+hays,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 General Election","(2026, 11, 3)",6
+hays,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+hays,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,6
 hemphill,polling_hours,Polling hours,Matches expected,"[early_voting] Tuesday, March 5                                   7:00 am to 7:00 pm",parsed 7:00-19:00,4
 hemphill,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 Uniform Election","(2026, 11, 3)",4
 hemphill,registration_deadline,Registration deadline,Matches expected,"[early_voting] Monday, October 5, 2026","(2026, 10, 5)",4
 hemphill,early_voting_window,Early voting window,Matches expected,"[early_voting] Monday, October 19, 2026","(2026, 10, 19)..(2026, 10, 30)",4
-henderson,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,1
-henderson,election_date,Next election date,Never states it,,no election-day date found in election context,1
-henderson,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,1
-henderson,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,1
-hidalgo,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-hidalgo,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Elections","(2026, 11, 3)",5
-hidalgo,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-hidalgo,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
+henderson,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
+henderson,election_date,Next election date,Matches expected,"[voter_registration] November 3, 2026","(2026, 11, 3)",2
+henderson,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
+henderson,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
+hidalgo,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+hidalgo,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Elections","(2026, 11, 3)",6
+hidalgo,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+hidalgo,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,6
 hill,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 hill,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",2
 hill,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -439,10 +439,10 @@ hockley,polling_hours,Polling hours,Never states it,,no line with poll-open cont
 hockley,election_date,Next election date,Matches expected,"[elections] November 3, 2026","(2026, 11, 3)",2
 hockley,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 hockley,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-hood,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
-hood,election_date,Next election date,Matches expected,"[elections] November 3, 2026- General Election","(2026, 11, 3)",3
-hood,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, October 5, 2026","(2026, 10, 5)",3
-hood,early_voting_window,Early voting window,Matches expected,"[elections] Monday, October 19, 2026","(2026, 10, 19)..(2026, 10, 30)",3
+hood,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
+hood,election_date,Next election date,Matches expected,"[elections] November 3, 2026- General Election","(2026, 11, 3)",4
+hood,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, October 5, 2026","(2026, 10, 5)",4
+hood,early_voting_window,Early voting window,Matches expected,"[elections] Monday, October 19, 2026","(2026, 10, 19)..(2026, 10, 30)",4
 hopkins,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
 hopkins,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 General Election","(2026, 11, 3)",5
 hopkins,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
@@ -451,18 +451,18 @@ houston,polling_hours,Polling hours,Never states it,,no line with poll-open cont
 houston,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Mid-Term / Special Election","(2026, 11, 3)",2
 houston,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 houston,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-howard,polling_hours,Polling hours,Matches expected,"[polling] only on November 3, 2026, from 7:00 a.m. to 7:00 p.m.",parsed 7:00-19:00,4
-howard,election_date,Next election date,Matches expected,"[elections] Gubernatorial General Election November 3, 2026","(2026, 11, 3)",4
-howard,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
-howard,early_voting_window,Early voting window,States something else,[polling] 2026 Gubernatorial November General and Special Election,"states [(2026, 11, 3), (2026, 10, 19)], expected (2026, 10, 19)..(2026, 10, 30)",4
+howard,polling_hours,Polling hours,Matches expected,"[polling] only on November 3, 2026, from 7:00 a.m. to 7:00 p.m.",parsed 7:00-19:00,5
+howard,election_date,Next election date,Matches expected,"[elections] Gubernatorial General Election November 3, 2026","(2026, 11, 3)",5
+howard,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
+howard,early_voting_window,Early voting window,Matches expected,[polling] October 19 – 23   8am to 5pm,"range (2026, 10, 19)..(2026, 10, 23) inside the legal window",5
 hudspeth,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
 hudspeth,election_date,Next election date,Never states it,,no election-day date found in election context,3
 hudspeth,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
 hudspeth,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
-hunt,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
-hunt,election_date,Next election date,Matches expected,"[results] November 3, 2026","(2026, 11, 3)",3
-hunt,registration_deadline,Registration deadline,Shows only a past election,[results] - Last day to Receive an application for a ballot by Mail,"latest date stated is (2026, 5, 18), already past",3
-hunt,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
+hunt,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
+hunt,election_date,Next election date,Matches expected,"[results] November 3, 2026","(2026, 11, 3)",4
+hunt,registration_deadline,Registration deadline,Shows only a past election,[results] - Last day to Receive an application for a ballot by Mail,"latest date stated is (2026, 5, 18), already past",4
+hunt,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,4
 hutchinson,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 hutchinson,election_date,Next election date,Shows only a past election,[elections] 05/22/2026,"latest date stated is (2026, 5, 22), already past",2
 hutchinson,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -474,7 +474,7 @@ irion,early_voting_window,Early voting window,Never states it,,no date pair near
 jack,polling_hours,Polling hours,Matches expected,[elections] 7 AM - 7 PM,parsed 7:00-19:00,4
 jack,election_date,Next election date,Matches expected,"[elections] Election Day -Tuesday, November 3, 2026","(2026, 11, 3)",4
 jack,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
-jack,early_voting_window,Early voting window,Never states it,,lists days inside the expected window but never states it,4
+jack,early_voting_window,Early voting window,Matches expected,"[early_voting] October 19 - 23, 2026     8 AM - 5 PM","range (2026, 10, 19)..(2026, 10, 23) inside the legal window",4
 jackson,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
 jackson,election_date,Next election date,Never states it,,no election-day date found in election context,3
 jackson,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
@@ -487,10 +487,10 @@ jeff_davis,polling_hours,Polling hours,Never states it,,no line with poll-open c
 jeff_davis,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",2
 jeff_davis,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 jeff_davis,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-jefferson,polling_hours,Polling hours,Matches expected,[polling] Election Day – 7 AM to 7 PM,parsed 7:00-19:00,5
-jefferson,election_date,Next election date,Never states it,,no election-day date found in election context,5
-jefferson,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-jefferson,early_voting_window,Early voting window,States something else,[elections] 7:00 AM - 7:00 PM,"states [(2026, 6, 8), (2026, 10, 26)], expected (2026, 10, 19)..(2026, 10, 30)",5
+jefferson,polling_hours,Polling hours,Matches expected,[polling] Election Day – 7 AM to 7 PM,parsed 7:00-19:00,6
+jefferson,election_date,Next election date,Never states it,,no election-day date found in election context,6
+jefferson,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+jefferson,early_voting_window,Early voting window,States something else,[elections] 7:00 AM - 7:00 PM,"states [(2026, 6, 8), (2026, 10, 26)], expected (2026, 10, 19)..(2026, 10, 30)",6
 jim_hogg,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 jim_hogg,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General and JHC ISD Election","(2026, 11, 3)",2
 jim_hogg,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -499,10 +499,10 @@ jim_wells,polling_hours,Polling hours,Never states it,,no line with poll-open co
 jim_wells,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",2
 jim_wells,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 jim_wells,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-johnson,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-johnson,election_date,Next election date,Never states it,,no election-day date found in election context,5
-johnson,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-johnson,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
+johnson,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+johnson,election_date,Next election date,Never states it,,no election-day date found in election context,6
+johnson,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+johnson,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,6
 jones,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 jones,election_date,Next election date,Matches expected,"[elections] NOVEMBER 3, 2026 GENERAL ELECTION INFORMATION","(2026, 11, 3)",2
 jones,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -511,26 +511,26 @@ karnes,polling_hours,Polling hours,Never states it,,no line with poll-open conte
 karnes,election_date,Next election date,Matches expected,[elections] NOVEMBER 3 2026 GENERAL ELECTION,"(2026, 11, 3)",2
 karnes,registration_deadline,Registration deadline,Matches expected,[elections] 10/05/2026,"(2026, 10, 5)",2
 karnes,early_voting_window,Early voting window,States something else,[elections] 10/30/2026,"states [(2026, 10, 30), (2026, 11, 3)], expected (2026, 10, 19)..(2026, 10, 30)",2
-kaufman,polling_hours,Polling hours,Matches expected,[early_voting] Polls are open from 7 a.m. to 7 p.m. CST,parsed 7:00-19:00,5
-kaufman,election_date,Next election date,Matches expected,"[early_voting] TUESDAY, NOVEMBER 3, 2026 for the","(2026, 11, 3)",5
-kaufman,registration_deadline,Registration deadline,Matches expected,"[early_voting] YOU MUST BE REGISTERED TO VOTE IN THE ELECTION. REGISTRATION DEADLINE FOR THE NOVEMBER ELECTION IS OCTOBER 5 ,","(2026, 10, 5)",5
-kaufman,early_voting_window,Early voting window,Matches expected,"[early_voting] October 19, 2026 - First Day of Early Voting by personal appearance","(2026, 10, 19)..(2026, 10, 30)",5
-kendall,polling_hours,Polling hours,Matches expected,[early_voting] 7:00 am - 7:00 pm,parsed 7:00-19:00,5
-kendall,election_date,Next election date,Matches expected,"[early_voting] November 3rd, 2026 General Elections","(2026, 11, 3)",5
-kendall,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-kendall,early_voting_window,Early voting window,Never states it,,lists days inside the expected window but never states it,5
-kenedy,polling_hours,Polling hours,Matches expected,"[early_voting] Monday, February 26th through Friday, March 1st – 7:00 am – 7:00 pm",parsed 7:00-19:00,5
-kenedy,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 General Election","(2026, 11, 3)",5
-kenedy,registration_deadline,Registration deadline,Matches expected,[early_voting] October 5th – Last day to Register to Vote or make change of address,"(2026, 10, 5)",5
-kenedy,early_voting_window,Early voting window,Matches expected,[early_voting] October 19th – First day of Early Voting,"(2026, 10, 19)..(2026, 10, 30)",5
+kaufman,polling_hours,Polling hours,Matches expected,[early_voting] Polls are open from 7 a.m. to 7 p.m. CST,parsed 7:00-19:00,6
+kaufman,election_date,Next election date,Matches expected,"[early_voting] TUESDAY, NOVEMBER 3, 2026 for the","(2026, 11, 3)",6
+kaufman,registration_deadline,Registration deadline,Matches expected,"[early_voting] YOU MUST BE REGISTERED TO VOTE IN THE ELECTION. REGISTRATION DEADLINE FOR THE NOVEMBER ELECTION IS OCTOBER 5 ,","(2026, 10, 5)",6
+kaufman,early_voting_window,Early voting window,Matches expected,"[early_voting] October 19, 2026 - First Day of Early Voting by personal appearance","(2026, 10, 19)..(2026, 10, 30)",6
+kendall,polling_hours,Polling hours,Matches expected,[early_voting] 7:00 am - 7:00 pm,parsed 7:00-19:00,6
+kendall,election_date,Next election date,Matches expected,"[early_voting] November 3rd, 2026 General Elections","(2026, 11, 3)",6
+kendall,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+kendall,early_voting_window,Early voting window,Never states it,,lists days inside the expected window but never states it,6
+kenedy,polling_hours,Polling hours,Matches expected,"[early_voting] Monday, February 26th through Friday, March 1st – 7:00 am – 7:00 pm",parsed 7:00-19:00,6
+kenedy,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 General Election","(2026, 11, 3)",6
+kenedy,registration_deadline,Registration deadline,Matches expected,[early_voting] October 5th – Last day to Register to Vote or make change of address,"(2026, 10, 5)",6
+kenedy,early_voting_window,Early voting window,Matches expected,[early_voting] October 19th – First day of Early Voting,"(2026, 10, 19)..(2026, 10, 30)",6
 kent,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 kent,election_date,Next election date,Never states it,,no election-day date found in election context,2
 kent,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 kent,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-kerr,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
-kerr,election_date,Next election date,Matches expected,"[polling] NOVEMBER 3, 2026 - GENERAL ELECTION","(2026, 11, 3)",3
-kerr,registration_deadline,Registration deadline,Matches expected,"[polling] Monday, October 5, 2026 at 5:00 p.m.","(2026, 10, 5)",3
-kerr,early_voting_window,Early voting window,States something else,"[polling] Friday, August 21, 2026","states [(2026, 8, 21), (2026, 10, 5)], expected (2026, 10, 19)..(2026, 10, 30)",3
+kerr,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
+kerr,election_date,Next election date,Matches expected,"[polling] NOVEMBER 3, 2026 - GENERAL ELECTION","(2026, 11, 3)",4
+kerr,registration_deadline,Registration deadline,Matches expected,"[polling] Monday, October 5, 2026 at 5:00 p.m.","(2026, 10, 5)",4
+kerr,early_voting_window,Early voting window,States something else,"[polling] Friday, August 21, 2026","states [(2026, 8, 21), (2026, 10, 5)], expected (2026, 10, 19)..(2026, 10, 30)",4
 kimble,polling_hours,Polling hours,Matches expected,[elections] open 7am to 7pm),parsed 7:00-19:00,2
 kimble,election_date,Next election date,Matches expected,"[elections] General Election – November 3, 2026","(2026, 11, 3)",2
 kimble,registration_deadline,Registration deadline,Matches expected,"[elections] October 5, 2026 (always 30 days before the election)","(2026, 10, 5)",2
@@ -552,21 +552,21 @@ knox,election_date,Next election date,Matches expected,"[elections] TUESDAY, NOV
 knox,registration_deadline,Registration deadline,Matches expected,"[elections] MONDAY, OCTOBER 5TH, 2026 - LAST DAY TO REGISTER TO VOTE","(2026, 10, 5)",2
 knox,early_voting_window,Early voting window,Matches expected,"[elections] MONDAY, OCTOBER 19TH, 2026 - FIRST DAY OF EARLY VOTING BY PERSONAL APPEARANCE","(2026, 10, 19)..(2026, 10, 30)",2
 la_salle,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-la_salle,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 Polling Places","(2026, 11, 3)",5
+la_salle,election_date,Next election date,Never states it,,no election-day date found in election context,5
 la_salle,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
 la_salle,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
 lamar,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
 lamar,election_date,Next election date,Never states it,,no election-day date found in election context,3
 lamar,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
 lamar,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
-lamb,polling_hours,Polling hours,Matches expected,"[elections] Tuesday, May 26th, 7:00 AM - 7:00 PM",parsed 7:00-19:00,2
-lamb,election_date,Next election date,Matches expected,"[elections] General Election November 3, 2026","(2026, 11, 3)",2
-lamb,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
-lamb,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-lampasas,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
-lampasas,election_date,Next election date,Matches expected,"[elections] November 3, 2026","(2026, 11, 3)",2
-lampasas,registration_deadline,Registration deadline,Shows only a past election,[elections] Last Day to Register to Vote,"latest date stated is (2026, 2, 2), already past",2
-lampasas,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
+lamb,polling_hours,Polling hours,Matches expected,"[elections] Tuesday, May 26th, 7:00 AM - 7:00 PM",parsed 7:00-19:00,3
+lamb,election_date,Next election date,Matches expected,"[elections] General Election November 3, 2026","(2026, 11, 3)",3
+lamb,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
+lamb,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
+lampasas,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
+lampasas,election_date,Next election date,Matches expected,"[elections] November 3, 2026","(2026, 11, 3)",3
+lampasas,registration_deadline,Registration deadline,Shows only a past election,[elections] Last Day to Register to Vote,"latest date stated is (2026, 2, 2), already past",3
+lampasas,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
 lavaca,polling_hours,Polling hours,Matches expected,"[elections] Monday, October 26th through Friday, October 30th 7 AM - 7 PM",parsed 7:00-19:00,3
 lavaca,election_date,Next election date,Matches expected,"[elections] November 3, 2026","(2026, 11, 3)",3
 lavaca,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, October 5, 2026","(2026, 10, 5)",3
@@ -578,11 +578,11 @@ lee,early_voting_window,Early voting window,Never states it,,no date pair near e
 leon,polling_hours,Polling hours,Matches expected,"[elections] Monday, Oct 26 - Friday Oct 30, 2026, are 7am to 7pm",parsed 7:00-19:00,2
 leon,election_date,Next election date,Matches expected,"[elections] Nov 3, 2026, are 7am to 7pm","(2026, 11, 3)",2
 leon,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
-leon,early_voting_window,Early voting window,Never states it,,lists days inside the expected window but never states it,2
-liberty,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-liberty,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026","(2026, 11, 3)",5
-liberty,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-liberty,early_voting_window,Early voting window,States something else,[early_voting] ELECTION DAY:,"states [(2026, 11, 3), (2026, 10, 19)], expected (2026, 10, 19)..(2026, 10, 30)",5
+leon,early_voting_window,Early voting window,Matches expected,"[elections] Monday, Oct 19 - Friday, Oct 23, 2026, 8am to 6pm","range (2026, 10, 19)..(2026, 10, 23) inside the legal window",2
+liberty,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+liberty,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026","(2026, 11, 3)",6
+liberty,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+liberty,early_voting_window,Early voting window,States something else,[early_voting] ELECTION DAY:,"states [(2026, 11, 3), (2026, 10, 19)], expected (2026, 10, 19)..(2026, 10, 30)",6
 limestone,polling_hours,Polling hours,Matches expected,[elections] ELECTION DAY VOTE CENTERS ~ Open 7am-7pm ELECTION DAY ONLY,parsed 7:00-19:00,2
 limestone,election_date,Next election date,Matches expected,"[elections] NOVEMBER 3, 2026 GENERAL ELECTION","(2026, 11, 3)",2
 limestone,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, October 5, 2026","(2026, 10, 5)",2
@@ -591,10 +591,10 @@ lipscomb,polling_hours,Polling hours,Never states it,,no line with poll-open con
 lipscomb,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",2
 lipscomb,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 lipscomb,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-live_oak,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
-live_oak,election_date,Next election date,Never states it,,no election-day date found in election context,2
-live_oak,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
-live_oak,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
+live_oak,polling_hours,Polling hours,Matches expected,"[voter_registration] NOVEMBER 3, 2026- 7AM-7PM",parsed 7:00-19:00,3
+live_oak,election_date,Next election date,Matches expected,"[voter_registration] NOVEMBER 3, 2026- 7AM-7PM","(2026, 11, 3)",3
+live_oak,registration_deadline,Registration deadline,Matches expected,"[voter_registration] OCTOBER 5, 2026","(2026, 10, 5)",3
+live_oak,early_voting_window,Early voting window,Matches expected,"[voter_registration] OCTOBER 19-23, 2026- 8AM-5PM","range (2026, 10, 19)..(2026, 10, 23) inside the legal window",3
 llano,polling_hours,Polling hours,Matches expected,[elections] Polls will be open 7:00am until 7:00 pm at each location,parsed 7:00-19:00,3
 llano,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",3
 llano,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, October 5, 2026","(2026, 10, 5)",3
@@ -603,10 +603,10 @@ loving,polling_hours,Polling hours,Never states it,,no line with poll-open conte
 loving,election_date,Next election date,Matches expected,"[elections] NOV. 3RD, 2026, GENERAL ELECTION","(2026, 11, 3)",2
 loving,registration_deadline,Registration deadline,Matches expected,"[elections] Last day to register to vote: Monday, October 5, 2026","(2026, 10, 5)",2
 loving,early_voting_window,Early voting window,Matches expected,"[elections] First day for Early Voting in person: Oct. 19th - 23rd, 8:00 A.M. - 5:00 P.M. Oct. 24th, 7:00 A.M. - 7:00 P.M.","(2026, 10, 19)..(2026, 10, 30)",2
-lubbock,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-lubbock,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 General and Special Elections","(2026, 11, 3)",5
-lubbock,registration_deadline,Registration deadline,Matches expected,"[elections] Last Day to Register to Vote for Election: Monday, October 5, 2026","(2026, 10, 5)",5
-lubbock,early_voting_window,Early voting window,Matches expected,"[elections] Early Voting: Monday, October 19, 2026 through Friday, October 30, 2026","(2026, 10, 19)..(2026, 10, 30)",5
+lubbock,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+lubbock,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 General and Special Elections","(2026, 11, 3)",6
+lubbock,registration_deadline,Registration deadline,Matches expected,"[elections] Last Day to Register to Vote for Election: Monday, October 5, 2026","(2026, 10, 5)",6
+lubbock,early_voting_window,Early voting window,Matches expected,"[elections] Early Voting: Monday, October 19, 2026 through Friday, October 30, 2026","(2026, 10, 19)..(2026, 10, 30)",6
 lynn,polling_hours,Polling hours,Matches expected,[elections] 7:00 AM to 7:00 PM,parsed 7:00-19:00,2
 lynn,election_date,Next election date,Matches expected,"[elections] November 3, 2026","(2026, 11, 3)",2
 lynn,registration_deadline,Registration deadline,Shows only a past election,[elections] -Last Day to Apply for Ballot by Mail,"latest date stated is (2026, 5, 18), already past",2
@@ -631,18 +631,18 @@ matagorda,polling_hours,Polling hours,Never states it,,no line with poll-open co
 matagorda,election_date,Next election date,Never states it,,no election-day date found in election context,2
 matagorda,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 matagorda,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-maverick,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
+maverick,polling_hours,Polling hours,Matches expected,[homepage] 7:00 AM – 7:00 PM,parsed 7:00-19:00,2
 maverick,election_date,Next election date,Matches expected,[elections] Nov 3,"(2026, 11, 3)",2
-maverick,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
+maverick,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, October 5, 2026 for the November 3 General Election","(2026, 10, 5)",2
 maverick,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
 mcculloch,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
 mcculloch,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",4
 mcculloch,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
 mcculloch,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,4
-mclennan,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-mclennan,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 Joint General Election","(2026, 11, 3)",5
-mclennan,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-mclennan,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
+mclennan,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+mclennan,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 Joint General Election","(2026, 11, 3)",6
+mclennan,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+mclennan,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,6
 mcmullen,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 mcmullen,election_date,Next election date,Matches expected,"[elections] General Election, November 3, 2026","(2026, 11, 3)",2
 mcmullen,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -652,17 +652,17 @@ medina,election_date,Next election date,Matches expected,"[elections] The last d
 medina,registration_deadline,Registration deadline,Matches expected,"[elections] The last day to register to vote for the November 3, 2026 Joint General Election is Monday, October 5, 2026. C","(2026, 10, 5)",2
 medina,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
 menard,polling_hours,Polling hours,Matches expected,"[elections] Tuesday May 26, 7:00 am - 7:00 pm",parsed 7:00-19:00,2
-menard,election_date,Next election date,Shows only a past election,"[elections] Tuesday May 26, 7:00 am - 7:00 pm","latest date stated is (2026, 5, 26), already past",2
+menard,election_date,Next election date,Shows only a past election,[elections] 2026 May 26 Joint Primary Runoff / 26 de mayo de 2026: Segunda vuelta de las elecciones primarias conjuntas,"latest date stated is (2026, 5, 26), already past",2
 menard,registration_deadline,Registration deadline,Matches expected,"[elections] Voter registration, Monday April 27, 2026 is the last day to register to vote for the Tuesday, May 26, 2026 el","(2026, 10, 5)",2
 menard,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-midland,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-midland,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 Joint General Election","(2026, 11, 3)",5
-midland,registration_deadline,Registration deadline,Matches expected,"[early_voting] Monday, October 5, 2026.","(2026, 10, 5)",5
-midland,early_voting_window,Early voting window,Matches expected,"[early_voting] Monday, October 19 through Friday, October 30, 2026.","(2026, 10, 19)..(2026, 10, 30)",5
-milam,polling_hours,Polling hours,Matches expected,"[elections] You may hand-deliver your own individual mailed ballot to the Milam County Elections Office, 107 West Main St.",parsed 7:00-19:00,4
-milam,election_date,Next election date,Matches expected,[elections] NOVEMBER 3 2026 GENERAL ELECTION,"(2026, 11, 3)",4
-milam,registration_deadline,Registration deadline,Shows only a past election,[elections] EARLY VOTING ROSTERS,"latest date stated is (2026, 5, 2), already past",4
-milam,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,4
+midland,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+midland,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 Joint General Election","(2026, 11, 3)",6
+midland,registration_deadline,Registration deadline,Matches expected,"[early_voting] Monday, October 5, 2026.","(2026, 10, 5)",6
+midland,early_voting_window,Early voting window,Matches expected,"[early_voting] Monday, October 19 through Friday, October 30, 2026.","(2026, 10, 19)..(2026, 10, 30)",6
+milam,polling_hours,Polling hours,Matches expected,"[elections] You may hand-deliver your own individual mailed ballot to the Milam County Elections Office, 107 West Main St.",parsed 7:00-19:00,5
+milam,election_date,Next election date,Matches expected,[elections] NOVEMBER 3 2026 GENERAL ELECTION,"(2026, 11, 3)",5
+milam,registration_deadline,Registration deadline,Shows only a past election,[elections] EARLY VOTING ROSTERS,"latest date stated is (2026, 5, 2), already past",5
+milam,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
 mills,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 mills,election_date,Next election date,Never states it,,no election-day date found in election context,2
 mills,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -671,14 +671,14 @@ mitchell,polling_hours,Polling hours,Never states it,,no line with poll-open con
 mitchell,election_date,Next election date,Never states it,,no election-day date found in election context,2
 mitchell,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 mitchell,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-montague,polling_hours,Polling hours,Matches expected,[polling] 7:00 AM - 7:00 PM,parsed 7:00-19:00,5
-montague,election_date,Next election date,Matches expected,"[results] November 3, 2026","(2026, 11, 3)",5
-montague,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-montague,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
-montgomery,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
-montgomery,election_date,Next election date,Matches expected,"[elections] November 3, 2026 Joint Election","(2026, 11, 3)",4
-montgomery,registration_deadline,Registration deadline,Matches expected,"[elections] October 5, 2026","(2026, 10, 5)",4
-montgomery,early_voting_window,Early voting window,States something else,"[elections] NOVEMBER 3, 2026 JOINT ELECTION IS","states [(2026, 11, 3), (2026, 10, 5)], expected (2026, 10, 19)..(2026, 10, 30)",4
+montague,polling_hours,Polling hours,Matches expected,[polling] 7:00 AM - 7:00 PM,parsed 7:00-19:00,6
+montague,election_date,Next election date,Matches expected,"[results] November 3, 2026","(2026, 11, 3)",6
+montague,registration_deadline,Registration deadline,Matches expected,"[voter_registration] The deadline to Register to Vote or make an address change is Monday, October 5, 2026.","(2026, 10, 5)",6
+montague,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,6
+montgomery,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
+montgomery,election_date,Next election date,Matches expected,"[elections] November 3, 2026 Joint Election","(2026, 11, 3)",5
+montgomery,registration_deadline,Registration deadline,Matches expected,"[elections] October 5, 2026","(2026, 10, 5)",5
+montgomery,early_voting_window,Early voting window,States something else,"[elections] NOVEMBER 3, 2026 JOINT ELECTION IS","states [(2026, 11, 3), (2026, 10, 5)], expected (2026, 10, 19)..(2026, 10, 30)",5
 moore,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 moore,election_date,Next election date,Matches expected,"[elections] NOVEMBER 3, 2026 GENERAL ELECTION","(2026, 11, 3)",2
 moore,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -707,10 +707,10 @@ nolan,polling_hours,Polling hours,Never states it,,no line with poll-open contex
 nolan,election_date,Next election date,Matches expected,"[elections] NOVEMBER 3, 2026","(2026, 11, 3)",2
 nolan,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, October 5, 2026","(2026, 10, 5)",2
 nolan,early_voting_window,Early voting window,States something else,[elections] Last Day to Register to Vote,"states [(2026, 10, 5), (2026, 10, 19)], expected (2026, 10, 19)..(2026, 10, 30)",2
-nueces,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
-nueces,election_date,Next election date,Never states it,,no election-day date found in election context,3
-nueces,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, October 5th:","(2026, 10, 5)",3
-nueces,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
+nueces,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
+nueces,election_date,Next election date,Never states it,,no election-day date found in election context,4
+nueces,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, October 5th:","(2026, 10, 5)",4
+nueces,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,4
 ochiltree,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 ochiltree,election_date,Next election date,Matches expected,"[elections] November 3, 2026 - General Election","(2026, 11, 3)",2
 ochiltree,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, October 5, 2026","(2026, 10, 5)",2
@@ -743,14 +743,14 @@ pecos,polling_hours,Polling hours,Never states it,,no line with poll-open contex
 pecos,election_date,Next election date,Matches expected,"[elections] November 3, 2026 Regular Election","(2026, 11, 3)",4
 pecos,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
 pecos,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,4
-polk,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
-polk,election_date,Next election date,Shows only a past election,[elections] May 26 2026 Primary Partial Manual Count,"latest date stated is (2026, 5, 26), already past",3
-polk,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
-polk,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
-potter,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-potter,election_date,Next election date,Matches expected,"[elections] November 3, 2026","(2026, 11, 3)",5
-potter,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-potter,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
+polk,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
+polk,election_date,Next election date,Shows only a past election,[elections] May 26 2026 Primary Partial Manual Count,"latest date stated is (2026, 5, 26), already past",4
+polk,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
+polk,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,4
+potter,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+potter,election_date,Next election date,Matches expected,"[elections] November 3, 2026","(2026, 11, 3)",6
+potter,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+potter,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,6
 presidio,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 presidio,election_date,Next election date,Matches expected,"[elections] (November 3rd, 2026)","(2026, 11, 3)",2
 presidio,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -759,10 +759,10 @@ rains,polling_hours,Polling hours,Matches expected,[elections] 7:00 a.m. to 7:00
 rains,election_date,Next election date,Matches expected,"[elections] NOVEMBER 3, 2026: GENERAL (GOVERNOR) ELECTION","(2026, 11, 3)",2
 rains,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, October 5, 2026","(2026, 10, 5)",2
 rains,early_voting_window,Early voting window,Never states it,,lists days inside the expected window but never states it,2
-randall,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
-randall,election_date,Next election date,Never states it,,no election-day date found in election context,2
-randall,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
-randall,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
+randall,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
+randall,election_date,Next election date,Never states it,,no election-day date found in election context,3
+randall,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
+randall,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
 reagan,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 reagan,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",2
 reagan,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -775,14 +775,14 @@ red_river,polling_hours,Polling hours,Never states it,,no line with poll-open co
 red_river,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election Information","(2026, 11, 3)",2
 red_river,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 red_river,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-reeves,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
-reeves,election_date,Next election date,Never states it,,no election-day date found in election context,4
-reeves,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
-reeves,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,4
-refugio,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-refugio,election_date,Next election date,Matches expected,[early_voting] 2026 - NOVEMBER 3 - GENERAL ELECTION,"(2026, 11, 3)",5
-refugio,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-refugio,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
+reeves,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
+reeves,election_date,Next election date,Never states it,,no election-day date found in election context,5
+reeves,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
+reeves,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
+refugio,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+refugio,election_date,Next election date,Matches expected,[early_voting] 2026 - NOVEMBER 3 - GENERAL ELECTION,"(2026, 11, 3)",6
+refugio,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+refugio,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,6
 roberts,polling_hours,Polling hours,Matches expected,[elections] 7:00am-7:00pm Election Day.,parsed 7:00-19:00,2
 roberts,election_date,Next election date,Shows only a past election,"[elections] Tuesday, March 3, 2026","latest date stated is (2026, 3, 3), already past",2
 roberts,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -791,22 +791,22 @@ robertson,polling_hours,Polling hours,Never states it,,no line with poll-open co
 robertson,election_date,Next election date,Matches expected,"[elections] NOVEMBER 3, 2026","(2026, 11, 3)",3
 robertson,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
 robertson,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
-rockwall,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-rockwall,election_date,Next election date,Matches expected,"[elections] The General Election takes place on November 3, 2026","(2026, 11, 3)",5
-rockwall,registration_deadline,Registration deadline,Matches expected,"[elections] October 5, 2026 – Last Day to","(2026, 10, 5)",5
-rockwall,early_voting_window,Early voting window,Matches expected,"[elections] October 19, 2026 – First Day of Early Voting by Personal Appearance","(2026, 10, 19)..(2026, 10, 30)",5
-runnels,polling_hours,Polling hours,Matches expected,"[elections] Election Day May 26, 2026  Hours  7:00am- 7:00pm  Location 600 strong Ave",parsed 7:00-19:00,2
-runnels,election_date,Next election date,Shows only a past election,"[elections] Election Day May 26, 2026  Hours  7:00am- 7:00pm  Location 600 strong Ave","latest date stated is (2026, 5, 26), already past",2
+rockwall,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+rockwall,election_date,Next election date,Matches expected,"[elections] The General Election takes place on November 3, 2026","(2026, 11, 3)",6
+rockwall,registration_deadline,Registration deadline,Matches expected,"[elections] October 5, 2026 – Last Day to","(2026, 10, 5)",6
+rockwall,early_voting_window,Early voting window,Matches expected,"[elections] October 19, 2026 – First Day of Early Voting by Personal Appearance","(2026, 10, 19)..(2026, 10, 30)",6
+runnels,polling_hours,Polling hours,Matches expected,"[elections] October 26-30, 2026  7:00am-7:00pm",parsed 7:00-19:00,2
+runnels,election_date,Next election date,Matches expected,"[elections] Last day to request mail in ballot for the November 3, 2026 General Election is October 23, 2026","(2026, 11, 3)",2
 runnels,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
-runnels,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-rusk,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
-rusk,election_date,Next election date,Shows only a past election,[results] 3/3/2026,"latest date stated is (2026, 3, 3), already past",3
-rusk,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
-rusk,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
-sabine,polling_hours,Polling hours,Matches expected,[early_voting] Election Day: 7AM-7PM,parsed 7:00-19:00,5
-sabine,election_date,Next election date,Shows only a past election,"[elections] MAY 26, 2026 PRIMARY RUNOFF ELECTION","latest date stated is (2026, 5, 26), already past",5
-sabine,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-sabine,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
+runnels,early_voting_window,Early voting window,Matches expected,"[elections] October 19-23, 2026    9:00am-6:00pm","(2026, 10, 19)..(2026, 10, 30)",2
+rusk,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
+rusk,election_date,Next election date,Matches expected,"[voter_registration] November 3, 2026 (General Election)","(2026, 11, 3)",4
+rusk,registration_deadline,Registration deadline,Matches expected,"[voter_registration] Monday, October 5, 2026:  Last Day to Register to Vote","(2026, 10, 5)",4
+rusk,early_voting_window,Early voting window,Matches expected,"[voter_registration] Monday, October 19, 2026:First Day of Early Voting by Personal Appearance","(2026, 10, 19)..(2026, 10, 30)",4
+sabine,polling_hours,Polling hours,Matches expected,[early_voting] Election Day: 7AM-7PM,parsed 7:00-19:00,6
+sabine,election_date,Next election date,Shows only a past election,"[elections] MAY 26, 2026 PRIMARY RUNOFF ELECTION","latest date stated is (2026, 5, 26), already past",6
+sabine,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+sabine,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,6
 san_augustine,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 san_augustine,election_date,Next election date,Matches expected,[elections] Polling Locations for November 3 2026 General Election,"(2026, 11, 3)",2
 san_augustine,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -827,14 +827,14 @@ schleicher,polling_hours,Polling hours,Matches expected,[elections] 7:00 AM to 7
 schleicher,election_date,Next election date,Shows only a past election,"[elections] Election Day: Tuesday, May 26, 2026","latest date stated is (2026, 5, 26), already past",2
 schleicher,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 schleicher,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-scurry,polling_hours,Polling hours,Matches expected,[early_voting] Election Day locations are open 7:00 am to 7:00 pm.,parsed 7:00-19:00,4
-scurry,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 General Election","(2026, 11, 3)",4
-scurry,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
-scurry,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,4
-shackelford,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
-shackelford,election_date,Next election date,Matches expected,"[elections] ELECTIONS TAB NOVEMBER 3, 2026 GENERAL ELECTION","(2026, 11, 3)",2
-shackelford,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
-shackelford,early_voting_window,Early voting window,States something else,"[elections] Write-In sign up information for the General Election November 3, 2026 (PDF)","states [(2026, 11, 3), (2026, 5, 26)], expected (2026, 10, 19)..(2026, 10, 30)",2
+scurry,polling_hours,Polling hours,Matches expected,[early_voting] Election Day locations are open 7:00 am to 7:00 pm.,parsed 7:00-19:00,5
+scurry,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026 General Election","(2026, 11, 3)",5
+scurry,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
+scurry,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
+shackelford,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
+shackelford,election_date,Next election date,Matches expected,"[elections] ELECTIONS TAB NOVEMBER 3, 2026 GENERAL ELECTION","(2026, 11, 3)",3
+shackelford,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
+shackelford,early_voting_window,Early voting window,States something else,"[elections] Write-In sign up information for the General Election November 3, 2026 (PDF)","states [(2026, 11, 3), (2026, 5, 26)], expected (2026, 10, 19)..(2026, 10, 30)",3
 shelby,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 shelby,election_date,Next election date,Never states it,,no election-day date found in election context,2
 shelby,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -858,7 +858,7 @@ starr,early_voting_window,Early voting window,Matches expected,"[early_voting] M
 stephens,polling_hours,Polling hours,Matches expected,"[elections] OCT. 26-30, 2026 (M-F) 7:00AM - 7:00PM",parsed 7:00-19:00,2
 stephens,election_date,Next election date,Matches expected,"[elections] November 3, 2026 (Tuesday) 7:00AM-7:00PM","(2026, 11, 3)",2
 stephens,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
-stephens,early_voting_window,Early voting window,Never states it,,lists days inside the expected window but never states it,2
+stephens,early_voting_window,Early voting window,Matches expected,"[elections] OCT. 19, 2026 - OCT. 23, 2026 (M-F) 8:00AM-5:00PM","range (2026, 10, 19)..(2026, 10, 23) inside the legal window",2
 sterling,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 sterling,election_date,Next election date,Matches expected,"[elections] General Election November 3, 2026","(2026, 11, 3)",2
 sterling,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -868,21 +868,21 @@ stonewall,election_date,Next election date,Matches expected,"[elections] Novembe
 stonewall,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 stonewall,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
 sutton,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
-sutton,election_date,Next election date,Never states it,,no election-day date found in election context,2
+sutton,election_date,Next election date,Matches expected,"[elections] General November 3, 2026","(2026, 11, 3)",2
 sutton,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 sutton,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
 swisher,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 swisher,election_date,Next election date,Never states it,,no election-day date found in election context,2
 swisher,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 swisher,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-tarrant,polling_hours,Polling hours,Matches expected,[early_voting] Tarrant County registered voters on Election Day can vote at any Vote Center location from 7 a.m. to 7 p.m.,parsed 7:00-19:00,5
-tarrant,election_date,Next election date,Matches expected,"[early_voting] General Uniform Election Date - November 3, 2026","(2026, 11, 3)",5
-tarrant,registration_deadline,Registration deadline,Matches expected,"[early_voting] Monday, October 5, 2026","(2026, 10, 5)",5
-tarrant,early_voting_window,Early voting window,Matches expected,"[early_voting] Monday, October 19, 2026 - Friday, October 30, 2026","(2026, 10, 19)..(2026, 10, 30)",5
-taylor,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-taylor,election_date,Next election date,Matches expected,"[early_voting] NOVEMBER 3, 2026 - JOINT GENERAL AND SPECIAL ELECTIONS","(2026, 11, 3)",5
-taylor,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-taylor,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
+tarrant,polling_hours,Polling hours,Matches expected,[early_voting] Tarrant County registered voters on Election Day can vote at any Vote Center location from 7 a.m. to 7 p.m.,parsed 7:00-19:00,6
+tarrant,election_date,Next election date,Matches expected,"[early_voting] General Uniform Election Date - November 3, 2026","(2026, 11, 3)",6
+tarrant,registration_deadline,Registration deadline,Matches expected,"[early_voting] Monday, October 5, 2026","(2026, 10, 5)",6
+tarrant,early_voting_window,Early voting window,Matches expected,"[early_voting] Monday, October 19, 2026 - Friday, October 30, 2026","(2026, 10, 19)..(2026, 10, 30)",6
+taylor,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+taylor,election_date,Next election date,Matches expected,"[early_voting] NOVEMBER 3, 2026 - JOINT GENERAL AND SPECIAL ELECTIONS","(2026, 11, 3)",6
+taylor,registration_deadline,Registration deadline,States something else,[voter_registration] TO REGISTER TO VOTE OR UPDATE YOUR RESIDENCE ADDRESS FOR THE:,"states (2026, 11, 3), expected (2026, 10, 5)",6
+taylor,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,6
 terrell,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 terrell,election_date,Next election date,Never states it,,no election-day date found in election context,2
 terrell,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -895,18 +895,18 @@ throckmorton,polling_hours,Polling hours,Never states it,,no line with poll-open
 throckmorton,election_date,Next election date,Matches expected,"[elections] November 3, 2026","(2026, 11, 3)",3
 throckmorton,registration_deadline,Registration deadline,Matches expected,"[elections] Last day to register to vote: October 5, 2026","(2026, 10, 5)",3
 throckmorton,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
-titus,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
-titus,election_date,Next election date,Never states it,,no election-day date found in election context,2
-titus,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
-titus,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-tom_green,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-tom_green,election_date,Next election date,Matches expected,"[early_voting] November 03, 2026 Voting Hours and Polling Places (PDF)","(2026, 11, 3)",5
-tom_green,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-tom_green,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
-travis,polling_hours,Polling hours,Matches expected,"[polling] Tuesday, May 26, 2026 (7am-7pm)",parsed 7:00-19:00,4
-travis,election_date,Next election date,Matches expected,"[polling] Tuesday, November 3, 2026","(2026, 11, 3)",4
-travis,registration_deadline,Registration deadline,Matches expected,"[polling] Last Day to Register to Vote: Monday, October 5, 2026","(2026, 10, 5)",4
-travis,early_voting_window,Early voting window,Matches expected,"[polling] Early Voting Starts: Monday, October 19, 2026","(2026, 10, 19)..(2026, 10, 30)",4
+titus,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
+titus,election_date,Next election date,Never states it,,no election-day date found in election context,3
+titus,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
+titus,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
+tom_green,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+tom_green,election_date,Next election date,Matches expected,"[early_voting] November 03, 2026 Voting Hours and Polling Places (PDF)","(2026, 11, 3)",6
+tom_green,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+tom_green,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,6
+travis,polling_hours,Polling hours,Matches expected,"[polling] Tuesday, May 26, 2026 (7am-7pm)",parsed 7:00-19:00,5
+travis,election_date,Next election date,Matches expected,"[polling] Tuesday, November 3, 2026","(2026, 11, 3)",5
+travis,registration_deadline,Registration deadline,Matches expected,"[polling] Last Day to Register to Vote: Monday, October 5, 2026","(2026, 10, 5)",5
+travis,early_voting_window,Early voting window,Matches expected,"[polling] Early Voting Starts: Monday, October 19, 2026","(2026, 10, 19)..(2026, 10, 30)",5
 trinity,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
 trinity,election_date,Next election date,Never states it,,no election-day date found in election context,3
 trinity,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
@@ -915,10 +915,10 @@ tyler,polling_hours,Polling hours,Matches expected,[early_voting] 7:00AM to 7:00
 tyler,election_date,Next election date,Matches expected,"[early_voting] NOVEMBER 3, 2026","(2026, 11, 3)",4
 tyler,registration_deadline,Registration deadline,Matches expected,"[early_voting] Monday, October 5, 2026","(2026, 10, 5)",4
 tyler,early_voting_window,Early voting window,Matches expected,"[early_voting] Monday, October 19, 2026","(2026, 10, 19)..(2026, 10, 30)",4
-upshur,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
-upshur,election_date,Next election date,Shows only a past election,[elections] May 26 2026 Republican Primary Runoff Sample Ballot.pdf,"latest date stated is (2026, 5, 26), already past",3
-upshur,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
-upshur,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
+upshur,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
+upshur,election_date,Next election date,Shows only a past election,[elections] May 26 2026 Republican Primary Runoff Sample Ballot.pdf,"latest date stated is (2026, 5, 26), already past",4
+upshur,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
+upshur,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,4
 upton,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 upton,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",2
 upton,registration_deadline,Registration deadline,Matches expected,"[elections] Last Day to Register to Vote – Monday, October 5, 2026","(2026, 10, 5)",2
@@ -935,18 +935,18 @@ van_zandt,polling_hours,Polling hours,Never states it,,no line with poll-open co
 van_zandt,election_date,Next election date,Shows only a past election,[elections] May 26 2026 Runoff Elections,"latest date stated is (2026, 5, 26), already past",2
 van_zandt,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 van_zandt,early_voting_window,Early voting window,Matches expected,"[elections] Voting will take place October 19th – October 30th.  For voting times, please see the information below in the","(2026, 10, 19)..(2026, 10, 30)",2
-victoria,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-victoria,election_date,Next election date,Matches expected,"[early_voting] Tuesday, November 3, 2026 - General Election","(2026, 11, 3)",5
-victoria,registration_deadline,Registration deadline,Matches expected,"[early_voting] Monday, October 5, 2026","(2026, 10, 5)",5
-victoria,early_voting_window,Early voting window,Matches expected,"[early_voting] Monday, October 19, 2026","(2026, 10, 19)..(2026, 10, 30)",5
-walker,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
-walker,election_date,Next election date,Never states it,,no election-day date found in election context,2
-walker,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
-walker,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-waller,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
-waller,election_date,Next election date,Never states it,,no election-day date found in election context,3
-waller,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
-waller,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
+victoria,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+victoria,election_date,Next election date,Matches expected,"[early_voting] Tuesday, November 3, 2026 - General Election","(2026, 11, 3)",6
+victoria,registration_deadline,Registration deadline,Matches expected,"[early_voting] Monday, October 5, 2026","(2026, 10, 5)",6
+victoria,early_voting_window,Early voting window,Matches expected,"[early_voting] Monday, October 19, 2026","(2026, 10, 19)..(2026, 10, 30)",6
+walker,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
+walker,election_date,Next election date,Never states it,,no election-day date found in election context,3
+walker,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
+walker,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
+waller,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
+waller,election_date,Next election date,Never states it,,no election-day date found in election context,4
+waller,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
+waller,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,4
 ward,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 ward,election_date,Next election date,Matches expected,"[elections] ORDER OF ELECTION NOVEMBER 3, 2026","(2026, 11, 3)",2
 ward,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -955,10 +955,10 @@ washington,polling_hours,Polling hours,Matches expected,[early_voting] 7:00 a.m.
 washington,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026","(2026, 11, 3)",4
 washington,registration_deadline,Registration deadline,Shows only a past election,[early_voting] First day to apply for a ballot by mail using Application for a Ballot by Mail (ABBM) or Federal Postcard Appl,"latest date stated is (2026, 5, 26), already past",4
 washington,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,4
-webb,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
-webb,election_date,Next election date,Never states it,,no election-day date found in election context,5
-webb,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-webb,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,5
+webb,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,6
+webb,election_date,Next election date,Never states it,,no election-day date found in election context,6
+webb,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,6
+webb,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,6
 wharton,polling_hours,Polling hours,Matches expected,[polling] 7:00 a.m. to 7:00 p.m.,parsed 7:00-19:00,4
 wharton,election_date,Next election date,Shows only a past election,"[results] May 26, 2026  Joint Primary Runoff","latest date stated is (2026, 5, 26), already past",4
 wharton,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,4
@@ -967,26 +967,26 @@ wheeler,polling_hours,Polling hours,Never states it,,no line with poll-open cont
 wheeler,election_date,Next election date,Never states it,,no election-day date found in election context,2
 wheeler,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 wheeler,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-wichita,polling_hours,Polling hours,Matches expected,"[elections] November 3, 2026, 7:00am-7:00pm",parsed 7:00-19:00,3
-wichita,election_date,Next election date,Matches expected,"[elections] November 3, 2026, 7:00am-7:00pm","(2026, 11, 3)",3
-wichita,registration_deadline,Registration deadline,Matches expected,"[elections] October 5, 2026","(2026, 10, 5)",3
-wichita,early_voting_window,Early voting window,Matches expected,[elections] October 19th-October 30th (Times Vary),"(2026, 10, 19)..(2026, 10, 30)",3
+wichita,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
+wichita,election_date,Next election date,Never states it,,no election-day date found in election context,3
+wichita,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
+wichita,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
 wilbarger,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 wilbarger,election_date,Next election date,Never states it,,no election-day date found in election context,2
 wilbarger,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 wilbarger,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
 willacy,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
-willacy,election_date,Next election date,Shows only a past election,"[elections] Early Voting Friday May 22, 2026 People Who Voted Democrat","latest date stated is (2026, 5, 22), already past",2
+willacy,election_date,Next election date,Matches expected,[elections] Notice of General Election 11/03/2026,"(2026, 11, 3)",2
 willacy,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
 willacy,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,2
-williamson,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,4
-williamson,election_date,Next election date,Matches expected,"[elections] November 3, 2026 - Joint General & Special Elections","(2026, 11, 3)",4
-williamson,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, October 5, 2026","(2026, 10, 5)",4
-williamson,early_voting_window,Early voting window,Matches expected,"[elections] Monday, October 19, 2026 - Friday, October 30, 2026","(2026, 10, 19)..(2026, 10, 30)",4
-wilson,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
-wilson,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",2
-wilson,registration_deadline,Registration deadline,Matches expected,[elections] 10/05/2026,"(2026, 10, 5)",2
-wilson,early_voting_window,Early voting window,Matches expected,[elections] 10/19/2026:,"(2026, 10, 19)..(2026, 10, 30)",2
+williamson,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,5
+williamson,election_date,Next election date,Matches expected,"[elections] November 3, 2026 - Joint General & Special Elections","(2026, 11, 3)",5
+williamson,registration_deadline,Registration deadline,Matches expected,"[elections] Monday, October 5, 2026","(2026, 10, 5)",5
+williamson,early_voting_window,Early voting window,Matches expected,"[elections] Monday, October 19, 2026 - Friday, October 30, 2026","(2026, 10, 19)..(2026, 10, 30)",5
+wilson,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,3
+wilson,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",3
+wilson,registration_deadline,Registration deadline,Matches expected,[elections] 10/05/2026,"(2026, 10, 5)",3
+wilson,early_voting_window,Early voting window,Matches expected,[elections] 10/19/2026:,"(2026, 10, 19)..(2026, 10, 30)",3
 winkler,polling_hours,Polling hours,Never states it,,no line with poll-open context and a time range,2
 winkler,election_date,Next election date,Never states it,,no election-day date found in election context,2
 winkler,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
@@ -998,7 +998,7 @@ wise,early_voting_window,Early voting window,Matches expected,"[elections] Early
 wood,polling_hours,Polling hours,Matches expected,[polling] ELECTION DAY HOURS – 7:00 AM – 7:00 PM,parsed 7:00-19:00,5
 wood,election_date,Next election date,Matches expected,"[early_voting] Early Voting for the November 03, 2026, General Elections","(2026, 11, 3)",5
 wood,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-wood,early_voting_window,Early voting window,States something else,[early_voting] Public Notice 9.9.26,"states [(2026, 10, 19), (2026, 10, 23)], expected (2026, 10, 19)..(2026, 10, 30)",5
+wood,early_voting_window,Early voting window,Matches expected,"[early_voting] October 19-23, 2026 8am – 5pm","range (2026, 10, 19)..(2026, 10, 23) inside the legal window",5
 yoakum,polling_hours,Polling hours,Matches expected,"[elections] Monday, May 18, 2026- Friday, May 22, 2026     7am-7pm",parsed 7:00-19:00,2
 yoakum,election_date,Next election date,Matches expected,"[elections] November 3, 2026 General Election","(2026, 11, 3)",2
 yoakum,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2
