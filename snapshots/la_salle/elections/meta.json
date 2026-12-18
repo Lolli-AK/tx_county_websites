@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.co.la-salle.tx.us/index.php/offices/election-board"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-17T14:42:24Z",
-  "html_sha256": "e277986af5bd60b0662f91e088ac2f87e79daee8f9753215daabde11b895d191",
-  "text_sha256": "6023759760aa44f44d5dc22d878e73580ae5ddd9f999065495e67b27cd93732e",
-  "byte_size": 90365,
-  "title": "ELECTIONS DEPARTMENT",
+  "fetched_at": "2026-12-18T14:28:39Z",
+  "html_sha256": "ad321de923ee30025ecb5d83ae3029cc6f624ade643aa61441981efb338fa986",
+  "text_sha256": "8d76716d24a6eb9f400a4f6402da76a4a922e7a6bdae10b50145d73f5e0639ac",
+  "byte_size": 388,
+  "title": "403: Access Forbidden",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

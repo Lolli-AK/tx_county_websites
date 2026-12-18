@@ -2,19 +2,19 @@
   "county": "Dallas",
   "page_type": "polling",
   "requested_url": "https://www.dallascountyvotes.org/vote-centers/",
-  "final_url": "https://www.arcgis.com/sharing/rest/oauth2/authorize?client_id=experienceBuilder&response_type=code&expiration=20160&redirect_uri=https%3A%2F%2Fexperience.arcgis.com%2Fcdn%2F3955%2Fjimu-core%2Foauth-callback.html&state=%7B%22id%22%3A%221a3e91a0-fa28-11f1-a08b-b96703165723%22%7D&locale=en-us&style=&code_challenge_method=S256&code_challenge=7Y7dmFCRYO0Pr2ZiM4zoLn3s9vkdgaLen3yJlV_g154&showSignupOption=true&signupType=esri&hideCancel=false&force_login=false",
+  "final_url": "https://www.arcgis.com/sharing/rest/oauth2/authorize?client_id=experienceBuilder&response_type=code&expiration=20160&redirect_uri=https%3A%2F%2Fexperience.arcgis.com%2Fcdn%2F3955%2Fjimu-core%2Foauth-callback.html&state=%7B%22id%22%3A%2258ead9f0-faef-11f1-b6b0-e3d8f92b2436%22%7D&locale=en-us&style=&code_challenge_method=S256&code_challenge=jAqStQBvN4YbzJPeS13kJGcKmYDjv2MM5zXH39dClu8&showSignupOption=true&signupType=esri&hideCancel=false&force_login=false",
   "redirect_chain": [
     "https://www.dallascountyvotes.org/vote-centers/",
-    "https://www.arcgis.com/sharing/rest/oauth2/authorize?client_id=experienceBuilder&response_type=code&expiration=20160&redirect_uri=https%3A%2F%2Fexperience.arcgis.com%2Fcdn%2F3955%2Fjimu-core%2Foauth-callback.html&state=%7B%22id%22%3A%221a3e91a0-fa28-11f1-a08b-b96703165723%22%7D&locale=en-us&style=&code_challenge_method=S256&code_challenge=7Y7dmFCRYO0Pr2ZiM4zoLn3s9vkdgaLen3yJlV_g154&showSignupOption=true&signupType=esri&hideCancel=false&force_login=false"
+    "https://www.arcgis.com/sharing/rest/oauth2/authorize?client_id=experienceBuilder&response_type=code&expiration=20160&redirect_uri=https%3A%2F%2Fexperience.arcgis.com%2Fcdn%2F3955%2Fjimu-core%2Foauth-callback.html&state=%7B%22id%22%3A%2258ead9f0-faef-11f1-b6b0-e3d8f92b2436%22%7D&locale=en-us&style=&code_challenge_method=S256&code_challenge=jAqStQBvN4YbzJPeS13kJGcKmYDjv2MM5zXH39dClu8&showSignupOption=true&signupType=esri&hideCancel=false&force_login=false"
   ],
   "http_status": 200,
   "content_type": "text/html",
   "render_mode": "headless",
   "external": true,
-  "fetched_at": "2026-12-17T14:42:24Z",
-  "html_sha256": "47e622ec7ae08bf9ee90922581c89d0f6b1c61f59f48eb6aabad2a6b1e034323",
+  "fetched_at": "2026-12-18T14:28:39Z",
+  "html_sha256": "8ccee06d0b0619823e7d0196ae369dc640541996498a056a9e205c43a2979a8b",
   "text_sha256": "5acf6aa263e3f2d6b7c7c45fcc2164d90e37d110997acf8bc1fd18e959a18b33",
-  "byte_size": 11348,
+  "byte_size": 12416,
   "title": "Sign In",
   "noncitizen_voting": {
     "present": false,

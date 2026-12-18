@@ -10,9 +10,9 @@
   "content_type": "text/html",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-17T14:42:24Z",
-  "html_sha256": "0c9eb53ffed4be17eee478179c5fb73db8e19ff928380029d1dc1f2d0392a08a",
-  "text_sha256": "1a10aa1c20195ff413292f4c3a06f2c6a70b7caa51dc957aeb8ab1a612aafadd",
+  "fetched_at": "2026-12-18T14:28:39Z",
+  "html_sha256": "51f2288c9b92dd9313bd8ca4a835469da1fb5b88e5295a28f9286e674f6dadf8",
+  "text_sha256": "e9b434269d22ce3208308b8ac03fb10f5f37c954ec84cbf02ef846dcb7b827b9",
   "byte_size": 22304,
   "title": null,
   "noncitizen_voting": {

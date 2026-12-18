@@ -2,20 +2,20 @@
   "county": "Brazos",
   "page_type": "homepage",
   "requested_url": "https://www.brazoscountytx.gov/",
-  "final_url": "https://brazoscountytx.gov/",
+  "final_url": "https://www.brazoscountytx.gov/?ki-cf-botcl=1",
   "redirect_chain": [
     "https://www.brazoscountytx.gov/",
-    "https://brazoscountytx.gov/"
+    "https://www.brazoscountytx.gov/?ki-cf-botcl=1"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=UTF-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=utf-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-17T14:42:24Z",
-  "html_sha256": "4b3168bb62dbe8fc1180aae9e3251c30d4a13149c19433d28ecc412b63c72cc7",
-  "text_sha256": "023540491f980f101b3f6572c257d16aad9a1325aa0a2d513b91ac1e7fd4666d",
-  "byte_size": 65805,
-  "title": "Brazos County, TX – Official Website – Official Website of Brazos County, Texas",
+  "fetched_at": "2026-12-18T14:28:39Z",
+  "html_sha256": "6719adea67fc50983021490f773fd88fcb646a3a91d3eba2e98a41d0caa58df2",
+  "text_sha256": "8cce849994c96562e57ba8daabd0bee9e832a407a29b96048d404bf931175925",
+  "byte_size": 3219,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -26,5 +26,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

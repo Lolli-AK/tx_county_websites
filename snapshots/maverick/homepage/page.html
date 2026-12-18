@@ -80,9 +80,9 @@
       Maverick County, TX
      </span>
      <div class="flex items-center gap-2">
-      <a aria-label="Current weather: 35 degrees Fahrenheit" class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-white/10 hover:bg-white/20 ring-1 ring-white/20 text-white font-bold text-[11px] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300" href="/weather">
+      <a aria-label="Current weather: 41 degrees Fahrenheit" class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-white/10 hover:bg-white/20 ring-1 ring-white/20 text-white font-bold text-[11px] transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-300" href="/weather">
        <span>
-        35°F
+        41°F
        </span>
       </a>
       <div aria-label="Language selector" class="lang-pill" role="group">
@@ -258,28 +258,34 @@
     </div>
    </div>
   </header>
-  <aside aria-label="Latest agenda" class="bg-gradient-to-r from-amber-500 via-amber-400 to-amber-500 text-amber-950 border-y border-amber-600/50 shadow-sm" role="region">
-   <div class="container mx-auto px-3 sm:px-4 py-1.5 flex items-center justify-between gap-3 min-w-0">
-    <div class="flex items-center gap-2 min-w-0">
-     <span class="shrink-0 inline-flex w-6 h-6 rounded-md bg-amber-900/15 ring-1 ring-amber-900/20 items-center justify-center">
+  <div class="relative overflow-hidden border-b border-amber-700/40">
+   <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-r from-amber-700 via-amber-600 to-amber-700">
+   </div>
+   <div aria-hidden="true" class="absolute inset-0 bg-grid opacity-[0.08]">
+   </div>
+   <div class="relative container mx-auto px-3 sm:px-4 py-1.5">
+    <div class="flex flex-wrap md:flex-nowrap items-center justify-center md:justify-between gap-x-3 gap-y-1 md:gap-x-5 text-white min-w-0">
+     <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-amber-200 text-amber-950 text-[10px] font-extrabold uppercase tracking-widest shadow-sm shrink-0">
+      Holiday
      </span>
-     <span class="hidden sm:inline text-[10px] uppercase tracking-widest font-extrabold shrink-0">
-      Agenda
+     <span class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-white min-w-0 md:truncate leading-snug text-center md:text-left">
+      <span class="hidden md:inline text-amber-100 text-[11px] uppercase tracking-widest font-extrabold shrink-0">
+       Offices Closed
+      </span>
+      <span aria-hidden="true" class="hidden md:inline-block w-px h-4 bg-white/30 shrink-0">
+      </span>
+      <span class="font-extrabold md:truncate leading-snug">
+       Christmas Eve
+      </span>
      </span>
-     <span aria-hidden="true" class="hidden sm:inline-block w-px h-4 bg-amber-900/30 shrink-0">
-     </span>
-     <span class="text-xs sm:text-sm font-bold md:truncate leading-snug">
-      Commissioners Court Special Meeting ·
-      <span class="font-bold">
-       Thursday, December 17, 2026 at 2:00 PM
+     <span class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-100 shrink-0">
+      <span>
+       Thursday, December 24
       </span>
      </span>
     </div>
-    <a class="shrink-0 inline-flex items-center justify-center gap-1 bg-amber-900 hover:bg-amber-950 text-white px-2.5 py-1 rounded-md font-bold text-[11px] sm:text-xs transition shadow-sm" href="/agendas/139">
-     View
-    </a>
    </div>
-  </aside>
+  </div>
   <main class="flex-1 focus:outline-none" id="main" tabindex="-1">
    <section class="relative hero-mesh text-white overflow-hidden">
     <video aria-hidden="true" autoplay="" class="absolute inset-0 w-full h-full object-cover object-top z-0" loop="" muted="" playsinline="" poster="/tenant-assets/maverick/hero-poster.jpg" preload="auto">
@@ -497,45 +503,6 @@ Where: Precinct 3, Maverick County
     </div>
     <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
      <li class="min-w-0">
-      <a class="block h-full rounded-2xl group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--county-primary)] focus-visible:ring-offset-2" href="/agendas/139">
-       <div class="rounded-2xl border border-ink-200 bg-white text-ink-900 shadow-sm p-0 overflow-hidden h-full hover:-translate-y-0.5 hover:shadow-md transition flex flex-col hover:border-[var(--county-primary)]">
-        <div class="bg-gradient-to-br from-violet-600 to-violet-900 text-white p-5 flex items-start justify-between gap-3 relative overflow-hidden">
-         <div class="relative leading-none">
-          <p class="text-3xl md:text-4xl font-extrabold">
-           17
-          </p>
-          <p class="text-xs font-bold tracking-widest mt-1 text-white/85">
-           DEC
-          </p>
-         </div>
-         <div class="relative flex flex-col items-end gap-1.5">
-          <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-widest bg-violet-100 text-violet-800">
-           meeting
-          </span>
-         </div>
-        </div>
-        <div class="p-5 flex-1 flex flex-col">
-         <p class="text-[10px] uppercase tracking-widest font-extrabold text-ink-500 mb-1">
-          Commissioners Court
-         </p>
-         <h3 class="font-bold text-base text-ink-900 leading-tight">
-          Commissioners Court Special Meeting
-         </h3>
-         <div class="mt-3 space-y-1.5 text-xs text-ink-600">
-          <p class="flex items-center gap-1.5">
-           Thursday, December 17, 2026 · 2:00 PM
-          </p>
-          <p class="flex items-start gap-1.5">
-           <span>
-            Maverick County Courthouse
-           </span>
-          </p>
-         </div>
-        </div>
-       </div>
-      </a>
-     </li>
-     <li class="min-w-0">
       <a class="block h-full rounded-2xl group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--county-primary)] focus-visible:ring-offset-2" href="/events/HEX">
        <div class="rounded-2xl border border-ink-200 bg-white text-ink-900 shadow-sm p-0 overflow-hidden h-full hover:-translate-y-0.5 hover:shadow-md transition flex flex-col hover:border-[var(--county-primary)]">
         <div class="bg-gradient-to-br from-[var(--county-primary)] to-brand-900 text-white p-5 flex items-start justify-between gap-3 relative overflow-hidden">
@@ -648,6 +615,46 @@ Where: 2219 Eidson Rd, Precinct 4, Maverick County, Texas
         <div class="mt-3 space-y-1.5 text-xs text-ink-600">
          <p class="flex items-center gap-1.5">
           Friday, December 25, 2026
+         </p>
+         <p class="flex items-start gap-1.5">
+          <span>
+           All county offices closed
+          </span>
+         </p>
+        </div>
+        <p class="text-xs text-ink-600 mt-3 line-clamp-3 break-words [overflow-wrap:anywhere]">
+         All Maverick County offices will be closed in observance of this county holiday.
+        </p>
+       </div>
+      </div>
+     </li>
+     <li class="min-w-0">
+      <div class="rounded-2xl border border-ink-200 bg-white text-ink-900 shadow-sm p-0 overflow-hidden h-full hover:-translate-y-0.5 hover:shadow-md transition flex flex-col hover:border-[var(--county-primary)]">
+       <div class="bg-gradient-to-br from-rose-600 to-rose-800 text-white p-5 flex items-start justify-between gap-3 relative overflow-hidden">
+        <div class="relative leading-none">
+         <p class="text-3xl md:text-4xl font-extrabold">
+          31
+         </p>
+         <p class="text-xs font-bold tracking-widest mt-1 text-white/85">
+          DEC
+         </p>
+        </div>
+        <div class="relative flex flex-col items-end gap-1.5">
+         <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-widest bg-rose-100 text-rose-800">
+          holiday
+         </span>
+        </div>
+       </div>
+       <div class="p-5 flex-1 flex flex-col">
+        <p class="text-[10px] uppercase tracking-widest font-extrabold text-ink-500 mb-1">
+         Holiday
+        </p>
+        <h3 class="font-bold text-base text-ink-900 leading-tight">
+         New Year's Eve
+        </h3>
+        <div class="mt-3 space-y-1.5 text-xs text-ink-600">
+         <p class="flex items-center gap-1.5">
+          Thursday, December 31, 2026
          </p>
          <p class="flex items-start gap-1.5">
           <span>
@@ -1514,7 +1521,7 @@ Where: 2219 Eidson Rd, Precinct 4, Maverick County, Texas
      <div class="rounded-2xl bg-gradient-to-br from-sky-600 via-sky-700 to-sky-900 text-white p-5 md:p-6 shadow-md hover:shadow-lg hover:-translate-y-0.5 transition flex items-center justify-between gap-4">
       <div class="flex items-center gap-4">
        <div class="text-5xl md:text-6xl font-extrabold leading-none">
-        35°
+        41°
         <span class="text-base font-bold opacity-80">
          F
         </span>
@@ -1524,7 +1531,7 @@ Where: 2219 Eidson Rd, Precinct 4, Maverick County, Texas
          Weather · Eagle Pass
         </p>
         <p class="font-semibold mt-0.5">
-         View forecast
+         Clear
         </p>
        </div>
       </div>

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-17T14:42:24Z",
-  "html_sha256": "35eccdce4178065215e4350eb59deed88a565bbee72cbcc8a07387295a8ec28e",
+  "fetched_at": "2026-12-18T14:28:39Z",
+  "html_sha256": "13d9a17415afc4201e1ba7cdd1b2460001e3ccd2529b391dd14e5dbd857f88c6",
   "text_sha256": "82ecc1298e76059a0a8c302cf262574c7518cade8ef285c2acdde7ac0f43551b",
-  "byte_size": 59780,
+  "byte_size": 59794,
   "title": "Zavala County",
   "noncitizen_voting": {
     "present": false,
