@@ -6,26 +6,24 @@
   "redirect_chain": [
     "https://www.kendallcountytx.gov/262/Current-Election-Information"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": null,
+  "content_type": null,
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-18T14:28:39Z",
-  "html_sha256": "fd0fc59e735b1f63f2830f3bc9f19c48afaf4c819c5ae110e7fb037c1e597d6e",
-  "text_sha256": "0c2a17af32136b346d92590a3a5da51c5da44e8f4e37d64e63f293829802bae1",
-  "byte_size": 181992,
-  "title": "Current Election Information | Kendall County, TX",
+  "fetched_at": "2026-12-19T13:40:20Z",
+  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "byte_size": 0,
+  "title": null,
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "military_overseas_voter"
-    ],
-    "count": 1
+    "present": false,
+    "terms": [],
+    "count": 0
   },
-  "error": null
+  "error": "plain_fetch_error: ConnectTimeout: timed out"
 }

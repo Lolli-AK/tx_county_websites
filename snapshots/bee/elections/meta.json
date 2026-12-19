@@ -6,26 +6,24 @@
   "redirect_chain": [
     "https://www.beecounty.gov/162/Elections-Administration"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": null,
+  "content_type": null,
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-18T14:28:39Z",
-  "html_sha256": "9729104bd4aa76e6eff32033a883b94bde30ee3fa5f28ce236ddb450718f8dcc",
-  "text_sha256": "327a2b95e7764372b23d2a0406ff58c5c9b9a1b229ec7da5d584d6635de9db15",
-  "byte_size": 60859,
-  "title": "Elections Administration | Bee County, TX",
+  "fetched_at": "2026-12-19T13:40:20Z",
+  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "byte_size": 0,
+  "title": null,
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "uocava_form"
-    ],
-    "count": 1
+    "present": false,
+    "terms": [],
+    "count": 0
   },
-  "error": null
+  "error": "plain_fetch_error: ConnectTimeout: timed out"
 }

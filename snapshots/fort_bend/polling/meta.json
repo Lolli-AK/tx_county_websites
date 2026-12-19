@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-18T14:28:39Z",
-  "html_sha256": "cffc5f938da6604080ba075ca94fe9142f9362601a4021dcfdfc8a44c79fc37a",
+  "fetched_at": "2026-12-19T13:40:20Z",
+  "html_sha256": "7a1b28a10c1da22a8ec6eb995774dce3c57a41c391ef090ce9375398f0a3062f",
   "text_sha256": "5fb19ce32f1a01d837417e78a1e2f83cb7e2997e4fda7d479dc9267fd61228ea",
-  "byte_size": 150420,
+  "byte_size": 150402,
   "title": "Voter Precinct Maps | Fort Bend County",
   "noncitizen_voting": {
     "present": false,

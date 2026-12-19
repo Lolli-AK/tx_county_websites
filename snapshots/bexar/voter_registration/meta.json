@@ -6,26 +6,24 @@
   "redirect_chain": [
     "https://elections.bexar.gov/180/Register-to-Vote-Registration-Changes"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": null,
+  "content_type": null,
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-18T14:28:39Z",
-  "html_sha256": "77231a1c846f7da295233722a64b48e2a4505efa467070dc3c3dc7a3ee1d9077",
-  "text_sha256": "04a90a007a9e90d88c735181c3fd3281f02a4f9d6259c1cb7685ba2cabdcb475",
-  "byte_size": 49803,
-  "title": "Register to Vote & Registration Changes | Bexar County Elections, TX",
+  "fetched_at": "2026-12-19T13:40:20Z",
+  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "byte_size": 0,
+  "title": null,
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "military_overseas_voter"
-    ],
-    "count": 1
+    "present": false,
+    "terms": [],
+    "count": 0
   },
-  "error": null
+  "error": "plain_fetch_error: ConnectTimeout: timed out"
 }

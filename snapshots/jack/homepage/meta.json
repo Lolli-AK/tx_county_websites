@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.jackcounty.texas.gov/"
   ],
-  "http_status": 200,
+  "http_status": 403,
   "content_type": "text/html; charset=UTF-8",
-  "render_mode": "plain",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-18T14:28:39Z",
-  "html_sha256": "d0b880578d8b97899659690847cb325288aecf83ca0c17ba03c88d1cca058c65",
-  "text_sha256": "f3d9ed0aff824c2894e0bb6dcf1f84b637d58d523d2a7a1a2ba30ab1743ed5e9",
-  "byte_size": 37050,
-  "title": "Home Page | Jack County TX",
+  "fetched_at": "2026-12-19T13:40:20Z",
+  "html_sha256": "2670b39deaefc33d1e45695dcf9882f38ac93e1f3b2507e4e9ddb96e6991ec11",
+  "text_sha256": "f8dc043366523c9312174a1e0795b26d76f2fb9d6b63ff0543697079851a6c19",
+  "byte_size": 3225,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }
