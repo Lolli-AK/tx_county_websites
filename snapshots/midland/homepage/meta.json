@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.co.midland.tx.us/"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": null,
+  "content_type": null,
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-18T14:28:39Z",
-  "html_sha256": "990e29d0706d317c75f55227ee07a412a2d9d278478d00dbd1f31b2762962c53",
-  "text_sha256": "894397533ee8da0a3c2d2c2dbe21c1c3bbbbdc37577cd5f9eed9131a075b1a8c",
-  "byte_size": 87635,
-  "title": "Midland County, TX | Official Website",
+  "fetched_at": "2026-12-19T14:31:02Z",
+  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "byte_size": 0,
+  "title": null,
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "plain_fetch_error: ConnectTimeout: timed out"
 }

@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.martincountytx.com/m/faq?cat=15#question-65"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": null,
+  "content_type": null,
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-18T14:28:39Z",
-  "html_sha256": "747d675f05d4d6d6caaaa367049c3c14df1826ebeebbcda46c7b494f7991cee1",
-  "text_sha256": "17f9d5b36a8dd8579c1c91e2364865c788938e617a0493f5b298a2e898a7196e",
-  "byte_size": 57935,
-  "title": "FAQs - CivicPlus.CMS.FAQ",
+  "fetched_at": "2026-12-19T14:31:02Z",
+  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "byte_size": 0,
+  "title": null,
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "plain_fetch_error: ConnectTimeout: timed out"
 }

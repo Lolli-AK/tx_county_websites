@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.parkercountytx.gov/"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": null,
+  "content_type": null,
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-18T14:28:39Z",
-  "html_sha256": "7702e50acca9d295afc90700241217bc1d57824aa6e9550124d9e99c018d0406",
-  "text_sha256": "1a350ccaddc7c2f85c5a4b75f3f77e468aa9553e6d114aa2fd0d5cfadfc0fa5d",
-  "byte_size": 56312,
-  "title": "Parker County, TX - Official Website | Official Website",
+  "fetched_at": "2026-12-19T14:31:02Z",
+  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "byte_size": 0,
+  "title": null,
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "plain_fetch_error: ConnectTimeout: timed out"
 }

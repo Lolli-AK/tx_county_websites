@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.rockwallcountytexas.com/"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": null,
+  "content_type": null,
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-18T14:28:39Z",
-  "html_sha256": "5b41867ad0368b391bd1887eb54759ce1d35d71e73eecd289a6f94721d9530a6",
-  "text_sha256": "578f89723e247ed4bceb2e0bce3627ad7d52f2be090840f2c98d7c73fbe2bb96",
-  "byte_size": 61080,
-  "title": "Rockwall County-Official Website | Official Website",
+  "fetched_at": "2026-12-19T14:31:02Z",
+  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "byte_size": 0,
+  "title": null,
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "plain_fetch_error: ConnectTimeout: timed out"
 }

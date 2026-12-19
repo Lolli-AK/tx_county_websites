@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.randallcounty.gov/171/Voter-Registration"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": null,
+  "content_type": null,
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-18T14:28:39Z",
-  "html_sha256": "692b7157f16da71a6d0f6c8a7a64e9873428a870a98ff82625f372e05e0f9c36",
-  "text_sha256": "9afa6e824fbffd86e1bb2aaa7188f8f9ffba60333a01adcadea6ab3d64af1635",
-  "byte_size": 45943,
-  "title": "Voter Registration | Randall County, TX",
+  "fetched_at": "2026-12-19T14:31:02Z",
+  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "byte_size": 0,
+  "title": null,
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "plain_fetch_error: ConnectTimeout: timed out"
 }
