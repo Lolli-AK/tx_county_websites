@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:40:20Z",
-  "html_sha256": "dbd5d4d31b2159e7a898366f3641b1a4d161fe84d5c41858102860e92767ed7f",
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "76b9be9ddb74d51d7af182d2f576bf78d9229aab932168dd595a8cdcff20162b",
   "text_sha256": "6c91d5bf7e097f1b0a2376f0a454a577ec0bd3297c34bd6f3673a650e07393f8",
-  "byte_size": 30212,
+  "byte_size": 30452,
   "title": "Custom404 • Hamilton County, TX • CivicEngage",
   "noncitizen_voting": {
     "present": false,

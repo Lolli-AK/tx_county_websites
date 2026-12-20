@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T14:31:02Z",
-  "html_sha256": "1c25fad342cfd3d6fe7ba0ae1bf7d7a54d2cc0badf73fbdd90d4b06aab09bac8",
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "2c63bc12c5fa835c8ff1ea23d270efe8bba5408f52e1c5309632cf15bc1f8e9b",
   "text_sha256": "43303b2dd4cb2f12033d7d4049bf2f369b0368b40b589a9c09391464484bad61",
-  "byte_size": 57328,
+  "byte_size": 57523,
   "title": "Smith County, TX | Official Website",
   "noncitizen_voting": {
     "present": false,

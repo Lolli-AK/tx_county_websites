@@ -6,24 +6,29 @@
   "redirect_chain": [
     "http://www.elliscountytx.gov/739/Early-Voting-Information-Ballot-by-Mail"
   ],
-  "http_status": null,
-  "content_type": null,
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:40:20Z",
-  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "byte_size": 0,
-  "title": null,
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "adfec72e37565b836fb11570d5aa07196a2c9ce9348fcf4517685e9d084df1ae",
+  "text_sha256": "e07ab88b8e821045be2d32fd8cea4b30741f27596567d5581b715b5a4b84f9cd",
+  "byte_size": 81769,
+  "title": "Early Voting Information | Ellis County, TX Official Website",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "uocava_form",
+      "fvap",
+      "military_overseas_voter",
+      "citizen_abroad"
+    ],
+    "count": 27
   },
-  "error": "plain_fetch_error: ConnectTimeout: timed out"
+  "error": null
 }

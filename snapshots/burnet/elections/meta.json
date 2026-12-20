@@ -11,10 +11,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-19T13:40:20Z",
-  "html_sha256": "c586c248540da18f841d632e90a9f762ec86d316d05b805888ea6830ac8753e8",
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "83b10d5893c0a00bce51bbe35e5830bcc91f1260fa6a6ab49a1590c0d31108ba",
   "text_sha256": "dc3fecef79f4d2ee5111d4127268220450e8e3f0e049fb5178f0f2d4020561be",
-  "byte_size": 47632,
+  "byte_size": 47775,
   "title": "Elections | Burnet County, TX",
   "noncitizen_voting": {
     "present": false,

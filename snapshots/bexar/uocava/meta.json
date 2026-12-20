@@ -6,24 +6,31 @@
   "redirect_chain": [
     "https://elections.bexar.gov/167/Military-Overseas-Voters"
   ],
-  "http_status": null,
-  "content_type": null,
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-19T13:40:20Z",
-  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "byte_size": 0,
-  "title": null,
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "a3943ffb0d6ea9bb90f20d31aaabf8c4473086528abcf74f6de75036d7fabf12",
+  "text_sha256": "fefe5f014fc7fbe2e006408b9b0e04a8d04a51f02828b8ea8c92acc8658b6e21",
+  "byte_size": 56352,
+  "title": "Military / Overseas Voters | Bexar County Elections, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "uocava",
+      "uocava_form",
+      "fvap",
+      "move_act",
+      "military_overseas_voter",
+      "citizen_abroad"
+    ],
+    "count": 32
   },
-  "error": "plain_fetch_error: ConnectTimeout: timed out"
+  "error": null
 }

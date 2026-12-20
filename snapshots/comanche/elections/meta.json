@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:40:20Z",
-  "html_sha256": "67e9ad4c777b109b66f288678a1c7f102cb762afe9595f81470467b77c33b04b",
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "f3a39fac34ce4337a5e239c500438902d659fcbef634c28bdf0f04a453d1efbd",
   "text_sha256": "4abaa22a2312434fe27bb22391b872e396f4834ec6ba4325c08ef82a6c8cf031",
-  "byte_size": 46338,
+  "byte_size": 46454,
   "title": "Elections | Comanche County, TX",
   "noncitizen_voting": {
     "present": false,

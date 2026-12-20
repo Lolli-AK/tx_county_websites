@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T14:31:02Z",
-  "html_sha256": "7cff2d41c701791191dd23fde7451d381f29cc6c4a6bc6db4201631c11dd67f3",
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "7def51e8561b4b1c50170e79e52fef2f3ebb59892018cdda0cc5b5bf49ee6bd4",
   "text_sha256": "845107eb67de66374426035cda7dfa6aa2b73c448e7433028c9fd43c8bc4f583",
-  "byte_size": 72847,
+  "byte_size": 73043,
   "title": "Elections | Polk County, TX",
   "noncitizen_voting": {
     "present": false,

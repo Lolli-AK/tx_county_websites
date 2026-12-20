@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.kaufmancounty.net/434/CURRENT-ELECTION-INFORMATION"
   ],
-  "http_status": null,
-  "content_type": null,
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:40:20Z",
-  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "byte_size": 0,
-  "title": null,
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "58ac4b120ec78050eb905fb76304b96a90fe082bc6f2c86712e790f5fdc172e1",
+  "text_sha256": "060df30ee92bfab146c9f5318838f95f9473ff22a439ac5f1dc056e460d0031b",
+  "byte_size": 2228,
+  "title": "Making sure you're not a bot!",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "plain_fetch_error: ConnectTimeout: timed out"
+  "error": null
 }

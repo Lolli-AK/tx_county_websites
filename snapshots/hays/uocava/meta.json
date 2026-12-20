@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:40:20Z",
-  "html_sha256": "6f1070fb30ebfbde3e30a702c94e2779f6cc1323e1b5b69e9ae450abaec9ef1e",
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "5cd96dceafa57c42244108b22318cba909cba11d1cf17db979d0c1aca44144be",
   "text_sha256": "64b6c939a1d188b1641cf79d6e8c12303d596dfc06dac7c3f89c32f76817d5f4",
-  "byte_size": 63084,
+  "byte_size": 63240,
   "title": "Ballot by Mail, Absentee, Military, and Overseas Voters | Hays County, TX",
   "noncitizen_voting": {
     "present": false,

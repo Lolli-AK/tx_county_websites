@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.kendallcountytx.gov/219/Election-Results-Maps"
   ],
-  "http_status": null,
-  "content_type": null,
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T14:31:02Z",
-  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "byte_size": 0,
-  "title": null,
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "2accc22aab65f9c6a183d7520b28a6e0caadc4e0852d0d446fc0bfbffb5fe3cc",
+  "text_sha256": "742e673e4e72e42d5eae7bf4cfbdec61cae79784cdbe900d4b27cc7989f8eb59",
+  "byte_size": 41272,
+  "title": "Election Results & Maps | Kendall County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "plain_fetch_error: ConnectTimeout: timed out"
+  "error": null
 }

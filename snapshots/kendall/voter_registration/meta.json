@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.kendallcountytx.gov/232/Voter-Registration"
   ],
-  "http_status": null,
-  "content_type": null,
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:40:20Z",
-  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "byte_size": 0,
-  "title": null,
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "9744c087d01f91208e28ea567f9f29893fd7a7da3f0e233b32bf534b63b22935",
+  "text_sha256": "c80cc62d6f16230e108fdbc40e571fc23b791790b9acb7a0abcb4d13256b74a0",
+  "byte_size": 65797,
+  "title": "Voter Registration | Kendall County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "plain_fetch_error: ConnectTimeout: timed out"
+  "error": null
 }

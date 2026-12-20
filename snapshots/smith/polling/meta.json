@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T14:31:02Z",
-  "html_sha256": "c78af61fc28d1d54d70615cbfd770a07e165d8298b3d0dfeb90ca10072c42703",
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "52a1fcdfd58d57051b849cdecc99b0f42ab9c0db7ab074e985475b52b9531a0b",
   "text_sha256": "2bec92e97bd684c9464d5c109db7a3973b7a65303f1829bdc730e32587b7824e",
-  "byte_size": 93312,
+  "byte_size": 93507,
   "title": "Precinct Maps | Smith County, TX",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:40:20Z",
-  "html_sha256": "5c61dfdbeb9e9ec10797c169b077f9866361e72f1d27656ba2bd20df358fef7f",
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "f300c0156324192c915c655e0544cf9e9022a78e3f687a47015785289868aa81",
   "text_sha256": "16f911379c98e2d0cab558301b694344bf4b0346762762bcf2d4d1402a485583",
-  "byte_size": 39139,
+  "byte_size": 39262,
   "title": "Military / Overseas Voters | Burnet County, TX",
   "noncitizen_voting": {
     "present": false,

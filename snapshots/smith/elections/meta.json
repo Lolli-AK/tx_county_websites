@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T14:31:02Z",
-  "html_sha256": "06dc210ae6b64ffa2c184b065b1247876d95e2ab4c5d1e531f0256a9f7498a8a",
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "102989963da8318e90eb4c0f005a63e3cf252aa98c81e6e8af3c1dee0086b84e",
   "text_sha256": "dcb3468f57167981bf63c12f89a1ac4defe1c5361d7bd85f21234f93945de2a0",
-  "byte_size": 64601,
+  "byte_size": 64796,
   "title": "Voter Registration | Smith County, TX",
   "noncitizen_voting": {
     "present": false,

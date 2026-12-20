@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:40:20Z",
-  "html_sha256": "09f98d07b65bb2cb67e823ae319926d2de46e070d76aa4fdaa54ffbd988e55c3",
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "a84f6efc558e9a8f7445f101a4e5abfef11aa91da00ecc98151a22e977b014e0",
   "text_sha256": "153d381937198ae5f3d9b25f42d503cbe7f532f7e40223917455f484310295b1",
-  "byte_size": 38935,
+  "byte_size": 39140,
   "title": "Voter Registration | Howard County, TX",
   "noncitizen_voting": {
     "present": false,

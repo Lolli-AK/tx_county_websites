@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T14:31:02Z",
-  "html_sha256": "d6eb512a754a39c0b2ba5105c4686397acd1e5da2d9869a35de96b4925b20ea6",
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "feec1385ef3f8d27b71816d59b15834e5ce3788bd392e11c6402ec5c9fe45a19",
   "text_sha256": "031c67894cb9483188d8ed1b0f682180b82501ff64256b1b120067881480ee75",
-  "byte_size": 31453,
+  "byte_size": 31611,
   "title": "Custom404 • Nacogdoches County, TX • CivicEngage",
   "noncitizen_voting": {
     "present": false,

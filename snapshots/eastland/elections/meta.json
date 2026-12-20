@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:40:20Z",
-  "html_sha256": "0ec2ce6fc5acadf371dfdc5c3bbbd4f9a084bba0792fb05d7b2f14bd7de3cc54",
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "d6c43d642e65bcbbdc0c6aef14e3578b579e735e570f2ab4dcdb2752811ce0f8",
   "text_sha256": "9ed3320934b2923f06681a1f6b0a87afa0edf4247adfb40cd0c4f3cf54cb2230",
-  "byte_size": 226007,
+  "byte_size": 226203,
   "title": "Eastland County Elections | Eastland County, TX",
   "noncitizen_voting": {
     "present": false,

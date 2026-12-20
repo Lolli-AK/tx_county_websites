@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T14:31:02Z",
-  "html_sha256": "8ea3e47264009fb8414be6341924e8583d8c00892d5c4c507b406280e82d18cc",
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "f6c1fd8faa6ab9b7ac365d365f1ad327eb0c723e978eb3d7900eb460bdcc1105",
   "text_sha256": "a360c7240e9d73d546d6bf360ffbb7d6766b9487e8b29e1bb4ca25b1722d99c4",
-  "byte_size": 73930,
+  "byte_size": 74086,
   "title": "Elections | McLennan County, TX",
   "noncitizen_voting": {
     "present": false,

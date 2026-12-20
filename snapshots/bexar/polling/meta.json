@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-19T13:40:20Z",
-  "html_sha256": "6bd889786866830b644ae1e58f54c883269eaaa7bd308ac8321592294d33ab2e",
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "dd8197c33b9dfaa86c9a91d52768726665d67e3a065531eeea19b41b26550f60",
   "text_sha256": "c0afec7cd90d5eb37604a7601b1fc1c918482980e1165a987d4f2886a3ba6d61",
-  "byte_size": 52635,
+  "byte_size": 52833,
   "title": "Custom404 • Bexar County, TX • CivicEngage",
   "noncitizen_voting": {
     "present": false,

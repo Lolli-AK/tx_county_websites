@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:40:20Z",
-  "html_sha256": "adc8fb143d9e83b0785d153b72da6d95f6c78671feabfe4dd0e6d761cdbfb651",
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "d0eb73bbc5b3bd3f2cebf6d2080e2c939f6b3d5e449767e8d3775d34f46a78ca",
   "text_sha256": "d35558d679b89b1fc655ab89ce01054530f4af0f9533d958318783af124f6874",
-  "byte_size": 99693,
+  "byte_size": 99809,
   "title": "2026 November 3rd General Election | Comanche County, TX",
   "noncitizen_voting": {
     "present": false,

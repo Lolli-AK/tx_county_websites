@@ -11,10 +11,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T14:31:02Z",
-  "html_sha256": "70ba47664d5518e1017688bfc8ae7c2511f86422458a22ae96be9f90260066ea",
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "4dea16f8c1069a43b8576297415e5cbbd2b3ee54c0cb109a837327a66154acf0",
   "text_sha256": "8dc4094ad2aeaa1424e79559bdb4ec7f45a691b4a99643ba75c6fca52d4c817e",
-  "byte_size": 40724,
+  "byte_size": 40919,
   "title": "Custom404 • Victoria County, TX • CivicEngage",
   "noncitizen_voting": {
     "present": false,

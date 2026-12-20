@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:40:20Z",
-  "html_sha256": "08a2a9b624a890357c75ab148516e2ea18c232292aa63642d5694731ff0d2ed6",
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "20f2d2a83e11945bafcd79c471f6db296186a23fe8cb465b51895a4a5afe0095",
   "text_sha256": "91594855fbeaef8ac587ada2daeed28f7b8659e4069e8689872d1ee09fa7988e",
-  "byte_size": 59900,
+  "byte_size": 60105,
   "title": "Election Information | Howard County, TX",
   "noncitizen_voting": {
     "present": false,

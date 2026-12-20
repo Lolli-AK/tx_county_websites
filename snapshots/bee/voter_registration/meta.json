@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.beecounty.gov/274/Voter-Registration"
   ],
-  "http_status": null,
-  "content_type": null,
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:40:20Z",
-  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "byte_size": 0,
-  "title": null,
+  "fetched_at": "2026-12-20T13:52:39Z",
+  "html_sha256": "4c5e68ebaf7b72cce55bd7d39b87b7c45def2b8c5259735f8762b188a2ce0e10",
+  "text_sha256": "85fe87e33cc4daa7e3088e2c5f6a4f532abe4922d3e80b344eca9087108b7f93",
+  "byte_size": 40425,
+  "title": "Voter Registration | Bee County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "plain_fetch_error: ConnectTimeout: timed out"
+  "error": null
 }
