@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-20T13:52:39Z",
-  "html_sha256": "697b336da4e8a91eb0567009e4bf2a01b6e9a95eeeafb1f3b638b2efeed7021a",
-  "text_sha256": "dad8e8126683c8e5c7fecceb5f7cedcb5eaf7de20ed0a9f7628b20f274c39db4",
-  "byte_size": 101196,
+  "fetched_at": "2026-12-21T17:20:09Z",
+  "html_sha256": "b0c93af91da631bc5bdf4ef1a0f218d4bca8c471978db38d68cac9013a49cc2c",
+  "text_sha256": "d1dbfb2b536c46402541445cf93a56d2d0eb5d8f711e3b82f8a9ef4c75df5550",
+  "byte_size": 122172,
   "title": "Bandera County, Texas",
   "noncitizen_voting": {
     "present": false,
@@ -21,9 +21,11 @@
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "uocava_form"
+    ],
+    "count": 1
   },
   "error": null
 }

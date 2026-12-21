@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-20T13:52:39Z",
-  "html_sha256": "7cc7f21e45b6734bd70fbdad1b23a5220631a00041d8e36f2a822f3cfdf5f331",
+  "fetched_at": "2026-12-21T17:20:09Z",
+  "html_sha256": "b09e5bc366c03fc275d0cba4e5e3925513ad4e5a9f65978d044b13c5eed7a986",
   "text_sha256": "0c9451aede966ccb11f29eaf7aceee07b232db1a6f72d5c83722cc35153e2e77",
-  "byte_size": 43261,
+  "byte_size": 43260,
   "title": "Home | Sabine County",
   "noncitizen_voting": {
     "present": false,

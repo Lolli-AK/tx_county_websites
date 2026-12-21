@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-20T13:52:39Z",
-  "html_sha256": "c423c5613c2bc19e9f979e733fd67e7c51222d4fc6677a8f3bc1edd51a8de54d",
+  "fetched_at": "2026-12-21T17:20:09Z",
+  "html_sha256": "d503b5cbfe12ce6142be1af310e23aedc177aa960f6c720d72ffe024e3001a42",
   "text_sha256": "76cd00834ab51f38b182fc5070507ed544b5917267e62a45949014734a32328f",
-  "byte_size": 93792,
+  "byte_size": 93903,
   "title": "FAQs - CivicPlus.CMS.FAQ",
   "noncitizen_voting": {
     "present": false,
