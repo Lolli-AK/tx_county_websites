@@ -188,7 +188,7 @@ was written.
 ## State notes: Texas
 
 **Scope.** All 254 counties. `targets.csv` has 1,778 rows (254 × 7 page types):
-859 captured pages and 919 gaps, as of December 2026.
+857 captured pages and 921 gaps, as of December 2026.
 
 **Where the pages live.** Texas election pages sit on the county government's
 own website, under the county clerk or an elections administrator. So

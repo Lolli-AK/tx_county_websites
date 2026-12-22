@@ -851,10 +851,10 @@ somervell,polling_hours,Polling hours,Never states it,,no line with poll-open co
 somervell,election_date,Next election date,Matches expected,"[elections] NOVEMBER 3, 2026 GENERAL ELECTION INFORMATION","(2026, 11, 3)",3
 somervell,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,3
 somervell,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language,3
-starr,polling_hours,Polling hours,Matches expected,[early_voting] Vote Centers will accept voters from 7 a.m. to 7 p.m. on,parsed 7:00-19:00,5
-starr,election_date,Next election date,Matches expected,"[early_voting] November 3, 2026, General and Special Elections","(2026, 11, 3)",5
-starr,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,5
-starr,early_voting_window,Early voting window,Matches expected,"[early_voting] Monday, October 19 – Friday, October 30","(2026, 10, 19)..(2026, 10, 30)",5
+starr,polling_hours,Polling hours,Matches expected,[elections] In-person drop off at Elections Office on Election Day ONLY from 7 AM – 7 PM.,parsed 7:00-19:00; from Internet Archive copies of the Starr pages (Sep 16 and Oct 20),3
+starr,election_date,Next election date,Matches expected,"[results] General Election - November 3,2026","(2026, 11, 3); from Internet Archive copies of the Starr pages (Sep 16 and Oct 20)",3
+starr,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language; from Internet Archive copies of the Starr pages (Sep 16 and Oct 20),3
+starr,early_voting_window,Early voting window,Never states it,,no date pair near early-voting language; from Internet Archive copies of the Starr pages (Sep 16 and Oct 20),3
 stephens,polling_hours,Polling hours,Matches expected,"[elections] OCT. 26-30, 2026 (M-F) 7:00AM - 7:00PM",parsed 7:00-19:00,2
 stephens,election_date,Next election date,Matches expected,"[elections] November 3, 2026 (Tuesday) 7:00AM-7:00PM","(2026, 11, 3)",2
 stephens,registration_deadline,Registration deadline,Never states it,,no date near registration-deadline language,2

@@ -1,6 +1,6 @@
 # targets.csv audit report
 
-**254 counties | 1270 rows | 756 live | 0 broken | 514 gaps | 23 flagged**
+**254 counties | 1778 rows | 857 live | 0 broken | 921 gaps | 19 flagged**
 
 ## Coverage by page type
 
@@ -8,34 +8,34 @@
 |---|---|---|---|---|
 | `homepage` | 24/24 | 100/100 | 130/130 | 254/254 |
 | `elections` | 23/24 | 98/100 | 129/130 | 250/254 |
-| `polling` | 15/24 | 33/100 | 36/130 | 84/254 |
-| `early_voting` | 10/24 | 32/100 | 33/130 | 75/254 |
+| `polling` | 15/24 | 33/100 | 35/130 | 83/254 |
+| `early_voting` | 10/24 | 32/100 | 32/130 | 74/254 |
 | `results` | 16/24 | 30/100 | 47/130 | 93/254 |
 
 ## Health by batch
 
 | batch | counties | live | broken | gaps | flagged |
 |---|---|---|---|---|---|
-| 1 | 24 | 88 | 0 | 32 | 2 |
-| 2 | 100 | 293 | 0 | 207 | 8 |
-| 3 | 130 | 375 | 0 | 275 | 13 |
+| 1 | 24 | 113 | 0 | 55 | 2 |
+| 2 | 100 | 328 | 0 | 372 | 8 |
+| 3 | 130 | 416 | 0 | 494 | 9 |
 
 ## Why rows are gaps
 
 | reason | rows |
 |---|---|
 | no distinct page found | 350 |
+| no distinct UOCAVA page found | 206 |
+| no distinct voter-registration page found | 154 |
 | candidate is non-HTML | 94 |
+| no reachable HTML registration page | 22 |
+| no reachable HTML UOCAVA page | 18 |
 | candidate unreachable | 15 |
-| could not crawl — homepage blocked/unreachable | 8 |
+| could not crawl — homepage blocked/unreachable | 10 |
 | no county-specific page found | 7 |
-| EV published only as PDF | 1 |
-| EV shares the current-election page; no distinct URL | 1 |
-| vote centers cover EV; no distinct EV page | 1 |
-| same VoterLookup tool; EV per-election PDFs in Docum | 1 |
-| same kerr-county-elections page; EV as per-election  | 1 |
+| folded into the elections page | 2 |
 
-## Flagged for review (23)
+## Flagged for review (19)
 
 Grouped by page type — a whole type flagging together usually means one systematic discovery problem rather than many unrelated ones.
 
@@ -46,15 +46,14 @@ Grouped by page type — a whole type flagging together usually means one system
 | 3 | Newton | uncertain | [plain] POSSIBLE ERROR PAGE (temporarily unavailable); county name 'Newton' in page; seat 'Newton' in page \| homepage keywords: county \| title="Newton County, Texas" | https://www.co.newton.tx.us/ |
 | 3 | Shackelford | uncertain | [plain] POSSIBLE ERROR PAGE (under construction); county name 'Shackelford' in page; seat 'Albany' in page \| homepage keywords: county \| title="Shackelford County, Texas" | https://www.shackelfordcounty.org/ |
 
-### `elections` (3)
+### `elections` (2)
 
 | batch | county | confidence | reason | url |
 |---|---|---|---|---|
 | 2 | Aransas | uncertain | [headless] thin content (0 chars); only partial match — 'Aransas' in domain | https://www.aransascountytx.gov/electionadmin/ |
 | 3 | Refugio | uncertain | [plain] POSSIBLE ERROR PAGE (under construction); county name 'Refugio' in page; seat 'Refugio' in page \| elections keywords: election, voter, voting, ballot \| title="Refugio County, Texas" | https://www.co.refugio.tx.us/page/refugio.Elections |
-| 3 | Starr | uncertain | [plain] only partial match — elections keywords: election, voter, voting, ballot \| title="Voter ID Information" | https://www.harrisvotes.com/Voter/ID |
 
-### `polling` (6)
+### `polling` (5)
 
 | batch | county | confidence | reason | url |
 |---|---|---|---|---|
@@ -63,9 +62,8 @@ Grouped by page type — a whole type flagging together usually means one system
 | 2 | Calhoun | uncertain | [plain] only partial match — county name 'Calhoun' in page \| title="March 5, 2026 Primary Election Information - Calhoun County Texas" | https://www.calhouncotx.org/march-5-2026-primary-election-information/ |
 | 2 | Culberson | uncertain | [plain] only partial match — county name 'Culberson' in page; seat 'Van Horn' in page \| title="Culberson County, Texas" | https://www.co.culberson.tx.us/page/Elections.information |
 | 3 | Refugio | uncertain | [plain] only partial match — county name 'Refugio' in page; seat 'Refugio' in page \| title="Refugio County, Texas" | https://www.co.refugio.tx.us/page/refugio.Elections.CurrentElections |
-| 3 | Starr | uncertain | [headless] thin content (76 chars); only partial match — polling keywords: vote center \| title="Vote Centers" | https://www.harrisvotes.com/Vote-Centers |
 
-### `early_voting` (10)
+### `early_voting` (9)
 
 | batch | county | confidence | reason | url |
 |---|---|---|---|---|
@@ -77,13 +75,11 @@ Grouped by page type — a whole type flagging together usually means one system
 | 3 | Pecos | uncertain | [plain] only partial match — county name 'Pecos' in page; seat 'Fort Stockton' in page \| title="General Voter & Election Information – Pecos County" | https://www.co.pecos.tx.us/general-voter-election-information/ |
 | 3 | Refugio | uncertain | [plain] only partial match — county name 'Refugio' in page; seat 'Refugio' in page \| title="Refugio County, Texas" | https://www.co.refugio.tx.us/page/refugio.Elections.CurrentElections |
 | 3 | Rockwall | uncertain | [plain] only partial match — county name 'Rockwall' in page; seat 'Rockwall' in page \| title="Election Information - Rockwall County, TX Elections" | https://www.rockwallvotes.com/election-information/ |
-| 3 | Starr | uncertain | [plain] only partial match — early_voting keywords: early voting, early vote \| title="View information for upcoming Elections" | https://www.harrisvotes.com/Voter/View-information-for-upcoming-Elections |
 | 3 | Uvalde | uncertain | [plain] only partial match — county name 'Uvalde' in page; seat 'Uvalde' in page \| title="Election Information \| Uvalde County Elections" | https://www.uvaldecountyelections.com/election-information |
 
-### `results` (2)
+### `results` (1)
 
 | batch | county | confidence | reason | url |
 |---|---|---|---|---|
 | 2 | Aransas | uncertain | [headless] thin content (0 chars); only partial match — 'Aransas' in domain | https://www.aransascountytx.gov/main/elecres.php |
-| 3 | Starr | uncertain | [plain] only partial match — results keywords: election result, results \| title="Election Results" | https://www.harrisvotes.com/Election-Results |
 

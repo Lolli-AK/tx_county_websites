@@ -1,20 +1,20 @@
 {
   "county": "Starr",
   "page_type": "results",
-  "requested_url": "https://www.harrisvotes.com/Election-Results",
-  "final_url": "https://www.harrisvotes.com/Election-Results",
+  "requested_url": "https://www.co.starr.tx.us/page/Elections.2026",
+  "final_url": "https://www.co.starr.tx.us/page/Elections.2026",
   "redirect_chain": [
-    "https://www.harrisvotes.com/Election-Results"
+    "https://www.co.starr.tx.us/page/Elections.2026"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
-  "external": true,
-  "fetched_at": "2026-12-22T15:22:14Z",
-  "html_sha256": "70f8a834b442dff1fcb7a930cbb508116eab6976798b1f0a7029ac5f8a713d30",
-  "text_sha256": "bfd79347ac4bce2892630656487cd4649e491f8295829fd3a05b91921f4f6de7",
-  "byte_size": 37497,
-  "title": "Election Results",
+  "external": false,
+  "fetched_at": "2026-12-22T17:59:29Z",
+  "html_sha256": "3fd4574bae4ba60658fbe6c1091d282df40403bf4ea3341258523cd0528e243e",
+  "text_sha256": "01329efd6e0430d127a0e42427a2ad19c2b00800e28d94495dfe781700984fec",
+  "byte_size": 70757,
+  "title": "Elections 2026 | Starr County, Texas",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

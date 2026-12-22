@@ -1,29 +1,31 @@
 {
   "county": "Starr",
   "page_type": "elections",
-  "requested_url": "https://www.harrisvotes.com/Voter/ID",
-  "final_url": "https://www.harrisvotes.com/Voter/ID",
+  "requested_url": "https://www.co.starr.tx.us/page/Elections",
+  "final_url": "https://www.co.starr.tx.us/page/Elections",
   "redirect_chain": [
-    "https://www.harrisvotes.com/Voter/ID"
+    "https://www.co.starr.tx.us/page/Elections"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
-  "external": true,
-  "fetched_at": "2026-12-22T15:22:14Z",
-  "html_sha256": "f01c97946ebe4c0670a2652068d92495a8f2d738b8e2a3b2562dac1757108fd8",
-  "text_sha256": "f3918ae6ab03ba142f255a1765ec54a4267e04109afc7fc93aeb554224e67132",
-  "byte_size": 50790,
-  "title": "Voter ID Information",
+  "external": false,
+  "fetched_at": "2026-12-22T17:59:29Z",
+  "html_sha256": "b286be10f1ad16db78e768a2db451aab916cbd2bf425c190d48fcbf550e4dd05",
+  "text_sha256": "499a25b1d96111423b6a2f3bbc002672748719f82de9fad88e6e10086c995bd7",
+  "byte_size": 43467,
+  "title": "Elections Home | Starr County, Texas",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "military_overseas_voter"
+    ],
+    "count": 2
   },
   "error": null
 }

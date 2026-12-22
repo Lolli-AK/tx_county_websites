@@ -37,6 +37,7 @@ Output: analysis/output/tx_facts.csv
 from __future__ import annotations
 
 import csv
+import json
 import re
 from pathlib import Path
 
@@ -245,13 +246,24 @@ def parse_time_ranges(text: str) -> list[tuple[int, int, str]]:
     return out
 
 
+# Until 2026-12-22 four of Starr County's addresses pointed to Harris County's
+# election site. Those captures stay in the git history but say nothing about Starr.
+WRONG_SITE = {("starr", "harrisvotes.com")}
+
+
+def wrong_site(county: str, url: str) -> bool:
+    return any(county == c and host in url for c, host in WRONG_SITE)
+
+
 def load_pages(county: str) -> list[tuple[str, list[str]]]:
     pages = []
     d = SNAP / county
     if not d.is_dir():
         return pages
     for sub in sorted(p for p in d.iterdir() if p.is_dir()):
-        f = sub / "page.txt"
+        f, meta = sub / "page.txt", sub / "meta.json"
+        if meta.exists() and wrong_site(county, json.loads(meta.read_text(encoding="utf-8"))["requested_url"]):
+            continue
         if f.exists():
             txt = f.read_text(encoding="utf-8", errors="replace")
             pages.append((sub.name, [l.strip() for l in txt.split("\n")]))
