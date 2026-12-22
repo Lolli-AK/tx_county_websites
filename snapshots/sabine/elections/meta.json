@@ -1,29 +1,32 @@
 {
   "county": "Sabine",
   "page_type": "elections",
-  "requested_url": "https://www.co.sabine.tx.us/page/sabine.Elections",
-  "final_url": "https://www.co.sabine.tx.us/page/sabine.Elections",
+  "requested_url": "https://www.co.sabine.tx.us/departments/elections/",
+  "final_url": "https://www.co.sabine.tx.us/departments/elections/",
   "redirect_chain": [
-    "https://www.co.sabine.tx.us/page/sabine.Elections"
+    "https://www.co.sabine.tx.us/departments/elections/"
   ],
-  "http_status": 404,
+  "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "70fdb8d3b2c0e25731088cdd9fbefdeb35e103161875040ff075e87d2e43febe",
-  "text_sha256": "1cf7bedbb662699b68d476e44565ae4910e475e34a9d21a53a095aeb3529b4fc",
-  "byte_size": 18305,
-  "title": "Not Found 404 | Sabine County",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "50816911b92c235cac697440706c5a95aa6c5f37dbab9fe776a4bc7dc4cad151",
+  "text_sha256": "a4ee79151afc8b3a67b4a9ee258cfd29fd978975f76f7b6e69215c3679c18dcc",
+  "byte_size": 47680,
+  "title": "Elections | Sabine County",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "uocava_form",
+      "military_overseas_voter"
+    ],
+    "count": 2
   },
   "error": null
 }

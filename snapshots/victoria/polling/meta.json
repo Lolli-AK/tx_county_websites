@@ -1,30 +1,31 @@
 {
   "county": "Victoria",
   "page_type": "polling",
-  "requested_url": "https://www.vctx.org/page/elections.upcoming",
-  "final_url": "https://www.victoriacountytx.gov/page/elections.upcoming",
+  "requested_url": "https://www.victoriacountytx.gov/611/May-1-2027-City-School-Election",
+  "final_url": "https://www.victoriacountytx.gov/611/May-1-2027-City-School-Election",
   "redirect_chain": [
-    "https://www.vctx.org/page/elections.upcoming",
-    "https://www.victoriacountytx.gov/page/elections.upcoming"
+    "https://www.victoriacountytx.gov/611/May-1-2027-City-School-Election"
   ],
-  "http_status": 404,
+  "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "c3d40fd9b16f3dbe1bc0694cd1bc2b66a0c1aadc6ea9dedcf0ce93a6f6aecb50",
-  "text_sha256": "5d933966ebbfdd71bab3a9e39a3c8e8f8f6122f307d92845a87b1fafe77f0ecc",
-  "byte_size": 40937,
-  "title": "Custom404 • Victoria County, TX • CivicEngage",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "7bcc5ca22898eb9da0bd4af303c36db09afd8587f98ddeb28d7fdf2313b8a0ac",
+  "text_sha256": "81cabc3caa90bc8a9c05a158710070c14edc85a5374aaecf9bdb3cec4338c442",
+  "byte_size": 62269,
+  "title": "May 1, 2027 City-School Election | Victoria County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "military_overseas_voter"
+    ],
+    "count": 2
   },
   "error": null
 }

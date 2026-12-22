@@ -1,20 +1,20 @@
 {
   "county": "Haskell",
   "page_type": "elections",
-  "requested_url": "https://www.haskellcountytx.gov/page/haskell.Elections",
-  "final_url": "https://www.haskellcountytx.gov/page/haskell.Elections",
+  "requested_url": "https://www.haskellcountytx.gov/1194/Elections",
+  "final_url": "https://www.haskellcountytx.gov/1194/Elections",
   "redirect_chain": [
-    "https://www.haskellcountytx.gov/page/haskell.Elections"
+    "https://www.haskellcountytx.gov/1194/Elections"
   ],
-  "http_status": 404,
+  "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "adbce84cc4d65a5a99bfc832bd52e8788252ba7d35e066713d5ee48b086a91c3",
-  "text_sha256": "4c80a9fec426edb63d12174498ae179c0f6550b6cfdf4861e1541875c02c84ff",
-  "byte_size": 37222,
-  "title": "Custom404 • Haskell County, TX • CivicEngage",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "33a038fdc19264ebc492dd41eaa84cfe14003bfabdd8ec06ff29a081e523c2ac",
+  "text_sha256": "93b43ff34eb1a2cffa371b51904f76ec34b0efe7559e59fd085a9a4fe66ed982",
+  "byte_size": 82788,
+  "title": "Elections | Haskell County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

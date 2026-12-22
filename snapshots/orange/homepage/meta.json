@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "b10859783974dacda08478e8efc460eb8ca5b1950472eafcd810f36b244aecae",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "fb3f144299bf41fdb618b9c017cc5644879af8974d1dca807cc2e8e37b881d22",
   "text_sha256": "d01b6c3ef227134cb53127d368ab576d9b88e03fbfdd96be4c8be68b772d7e0b",
-  "byte_size": 40652,
+  "byte_size": 40921,
   "title": "Welcome to the Official Website of Orange County, Texas - home",
   "noncitizen_voting": {
     "present": false,

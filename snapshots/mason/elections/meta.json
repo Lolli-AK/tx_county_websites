@@ -1,19 +1,19 @@
 {
   "county": "Mason",
   "page_type": "elections",
-  "requested_url": "https://www.co.mason.tx.us/page/mason.Elections",
-  "final_url": "https://www.co.mason.tx.us/page/mason.Elections",
+  "requested_url": "https://www.co.mason.tx.us/elections.php",
+  "final_url": "https://www.co.mason.tx.us/elections.php",
   "redirect_chain": [
-    "https://www.co.mason.tx.us/page/mason.Elections"
+    "https://www.co.mason.tx.us/elections.php"
   ],
-  "http_status": 404,
+  "http_status": 200,
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "8e47db3e0e6ee536c82cdef12c04facf23144a65b8f74df6fb52c1c51210cce4",
-  "text_sha256": "6a491fcbf48dee823040ebce253510be15c8434349843c27c004655f7415bd71",
-  "byte_size": 65748,
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "9d807c4dd279bfd746f726326da87b009bfc1774d017cea78b5290efeee31226",
+  "text_sha256": "f716ba4faa28db0620d1e7e721cdb5245e8953d37401ef2be3f060de299d3762",
+  "byte_size": 143534,
   "title": "Mason County, TX",
   "noncitizen_voting": {
     "present": false,
@@ -21,9 +21,13 @@
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "uocava_form",
+      "military_overseas_voter",
+      "citizen_abroad"
+    ],
+    "count": 19
   },
   "error": null
 }

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "b3ce5abda195fa435437cc5c280b6d664fbbbe740919c367ee4bc11b859ed04d",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "3a8103db1c27e5ea0995bb565955ccdd692f1b92df401896237e326717eb951d",
   "text_sha256": "31164cf93eb0d78654cd997855acd93a7980c7f7da9023d292f0566dc90e90bb",
-  "byte_size": 68728,
+  "byte_size": 68720,
   "title": "McCulloch County, Texas",
   "noncitizen_voting": {
     "present": false,

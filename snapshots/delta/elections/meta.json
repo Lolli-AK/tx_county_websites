@@ -6,26 +6,24 @@
   "redirect_chain": [
     "https://www.deltacountytx.com/elections"
   ],
-  "http_status": 200,
+  "http_status": 403,
   "content_type": "text/html; charset=UTF-8",
-  "render_mode": "plain",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "6d8ab1679cf45230e0cf2a1a663ed34f0379d8e873518882fe077d4dcdd300d2",
-  "text_sha256": "233acffb9629904f9d7e28266c16b02baad6706b9a427db5230032af0a935748",
-  "byte_size": 95047,
-  "title": "Elections | Delta County, TX",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "3bf119568d4e69dbc98e18d7caa909c0d93991de1361621f207b895ad1b3db63",
+  "text_sha256": "d2774f4551018ee0034850749903ca3cbcd8dee4529d532a39d2244f850ed90f",
+  "byte_size": 3216,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "military_overseas_voter"
-    ],
-    "count": 1
+    "present": false,
+    "terms": [],
+    "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

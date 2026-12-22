@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.calhouncotx.org/"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=UTF-8",
-  "render_mode": "plain",
+  "http_status": 500,
+  "content_type": "text/html",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "cbfaf7261c13b7939cb89ca53d39a5a6aaa0b4cd44093f1a24819a55e12044a9",
-  "text_sha256": "d99a24ed0878da7ab83f5b12c463eab6922c2ac0c256ae358121d32eebf46edf",
-  "byte_size": 22916,
-  "title": "Quick Links - Calhoun County Texas",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "7b9fb16b2de4075698b7515c9e84dd225d3a97aac022651b2e6641b459ea40b3",
+  "text_sha256": "1dafe8fbf880ba7421184cf34ca5e461605be4d714ca41707d15bbe018e30341",
+  "byte_size": 127,
+  "title": null,
   "noncitizen_voting": {
     "present": false,
     "terms": [],

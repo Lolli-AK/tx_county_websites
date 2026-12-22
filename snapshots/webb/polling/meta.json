@@ -1,29 +1,31 @@
 {
   "county": "Webb",
   "page_type": "polling",
-  "requested_url": "https://www.webbcountytx.gov/ElectionsAdministration/ElectionDaySites/",
-  "final_url": "https://www.webbcountytx.gov/ElectionsAdministration/ElectionDaySites/",
+  "requested_url": "https://www.webbcountytx.gov/1057/Election-Day-Sites",
+  "final_url": "https://www.webbcountytx.gov/1057/Election-Day-Sites",
   "redirect_chain": [
-    "https://www.webbcountytx.gov/ElectionsAdministration/ElectionDaySites/"
+    "https://www.webbcountytx.gov/1057/Election-Day-Sites"
   ],
-  "http_status": 404,
+  "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "c6e8fd94c23f5c1fb594ba08de7b9fe1f11b3fa5692b18ce30a151a9a3da2d91",
-  "text_sha256": "3a34a812d3c7581b5df9a383d374288c4f816deb32fe185d760d710ecdbf6992",
-  "byte_size": 40506,
-  "title": "Custom404 • Webb County, TX • CivicEngage",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "09b7a8e1670e990883e722814798493afdd697b691e8653fb45fe43421fcb792",
+  "text_sha256": "52bb992c639f45cff48b49ef8050a1d7a54b69f779a382b715fdb313f9fd9671",
+  "byte_size": 105034,
+  "title": "Election Day Sites | Webb County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "military_overseas_voter"
+    ],
+    "count": 1
   },
   "error": null
 }

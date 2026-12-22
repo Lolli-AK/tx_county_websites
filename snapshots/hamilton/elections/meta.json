@@ -1,29 +1,34 @@
 {
   "county": "Hamilton",
   "page_type": "elections",
-  "requested_url": "https://www.hamiltoncountytx.gov/page/hamilton.elections",
-  "final_url": "https://www.hamiltoncountytx.gov/page/hamilton.elections",
+  "requested_url": "https://www.hamiltoncountytx.gov/193/Elections",
+  "final_url": "https://www.hamiltoncountytx.gov/193/Elections",
   "redirect_chain": [
-    "https://www.hamiltoncountytx.gov/page/hamilton.elections"
+    "https://www.hamiltoncountytx.gov/193/Elections"
   ],
-  "http_status": 404,
+  "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "76b9be9ddb74d51d7af182d2f576bf78d9229aab932168dd595a8cdcff20162b",
-  "text_sha256": "6c91d5bf7e097f1b0a2376f0a454a577ec0bd3297c34bd6f3673a650e07393f8",
-  "byte_size": 30452,
-  "title": "Custom404 • Hamilton County, TX • CivicEngage",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "03535387dd7647d8bb8a06a49613b0cdd71087e5a502d7d8d4567798be6dd2fc",
+  "text_sha256": "97c7abfbdabca5d861662696a7190707d9f5c636f7f69ebae8ce4bc9696521d4",
+  "byte_size": 349346,
+  "title": "Elections | Hamilton County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "uocava_form",
+      "fvap",
+      "military_overseas_voter",
+      "citizen_abroad"
+    ],
+    "count": 44
   },
   "error": null
 }

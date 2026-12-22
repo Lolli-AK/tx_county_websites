@@ -2,18 +2,19 @@
   "county": "Gonzales",
   "page_type": "homepage",
   "requested_url": "https://www.co.gonzales.tx.us/",
-  "final_url": "https://www.co.gonzales.tx.us/",
+  "final_url": "https://www.gonzalescounty.gov",
   "redirect_chain": [
-    "https://www.co.gonzales.tx.us/"
+    "https://www.co.gonzales.tx.us/",
+    "https://www.gonzalescounty.gov"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "c1240b315d0408fce9cb4bbb27c962cb1bf4c4663aa679b6e06214982b38227d",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "4788dfe28b4b1150cd960bb23e4563d09928a44a23f00b6ab923918f2baa013d",
   "text_sha256": "7593f95226d11a04c6efb865e615ade2137e118545c2457a0efd0e9803cabdff",
-  "byte_size": 38792,
+  "byte_size": 38797,
   "title": "Gonzales County, TX",
   "noncitizen_voting": {
     "present": false,

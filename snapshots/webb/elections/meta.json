@@ -1,29 +1,31 @@
 {
   "county": "Webb",
   "page_type": "elections",
-  "requested_url": "https://www.webbcountytx.gov/electionsadministration/",
-  "final_url": "https://www.webbcountytx.gov/electionsadministration/",
+  "requested_url": "https://www.webbcountytx.gov/291/Elections-Department",
+  "final_url": "https://www.webbcountytx.gov/291/Elections-Department",
   "redirect_chain": [
-    "https://www.webbcountytx.gov/electionsadministration/"
+    "https://www.webbcountytx.gov/291/Elections-Department"
   ],
-  "http_status": 404,
+  "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "23a1e0b8de52731a0252b2d3db0c34a6147bea29430816b56062acd3a5e8b6b1",
-  "text_sha256": "7305fe9f57d60c74db199cc7d37d3f8640649d042dd7871130b9745417a57bd5",
-  "byte_size": 40489,
-  "title": "Custom404 • Webb County, TX • CivicEngage",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "df4d480911e6bd79203ecec0232059af5f66f5f684c57801256f7ab86c56702e",
+  "text_sha256": "cda8897538ab161e2dfe7d8861aaf10788029a21fe2da7821a2dd7fd2f88d67e",
+  "byte_size": 164318,
+  "title": "Elections Department | Webb County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "military_overseas_voter"
+    ],
+    "count": 1
   },
   "error": null
 }

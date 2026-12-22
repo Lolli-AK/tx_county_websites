@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "63f88743183025941b98c6d7e95b2a01e56414f2e984686895cd5a90e1bcc0a4",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "5fcac1872265f4a14ef6185f2221a1835ab8c89470569fe2cc12b5bea016f4f8",
   "text_sha256": "aa2c55eddd5a71627c98bd893e7f2e4f91f8b37c14d4c5470fbeec526b9733cc",
-  "byte_size": 51309,
+  "byte_size": 51314,
   "title": "Austin County Texas",
   "noncitizen_voting": {
     "present": false,

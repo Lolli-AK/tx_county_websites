@@ -1,21 +1,20 @@
 {
   "county": "Bowie",
   "page_type": "results",
-  "requested_url": "https://www.co.bowie.tx.us/page/bowie.PastElections",
-  "final_url": "https://www.bowiecounty.org/page/bowie.PastElections",
+  "requested_url": "https://www.bowiecounty.org/1241/Past-Election-Results",
+  "final_url": "https://www.bowiecounty.org/1241/Past-Election-Results",
   "redirect_chain": [
-    "https://www.co.bowie.tx.us/page/bowie.PastElections",
-    "https://www.bowiecounty.org/page/bowie.PastElections"
+    "https://www.bowiecounty.org/1241/Past-Election-Results"
   ],
-  "http_status": 404,
+  "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "c21db69b17396a083123f683f177637903b074bf9c9e4ee7b2d38ddb08e7486f",
-  "text_sha256": "3f91ec254106523141a09acab331929ba1990ace1141b905aa8f62243add3001",
-  "byte_size": 30830,
-  "title": "Custom404 • Bowie County, TX • CivicEngage",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "aa604a7f928406d1d4931aa6dbdd58141d3a8e9b6358ef3223f069c9f194f121",
+  "text_sha256": "bc9014282c38698bda5442a84e4c211634a57bc3aa41846c0e0519fd2c7d6ae7",
+  "byte_size": 81139,
+  "title": "Past Election Results | Bowie County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

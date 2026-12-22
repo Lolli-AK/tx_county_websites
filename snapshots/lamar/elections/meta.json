@@ -1,20 +1,20 @@
 {
   "county": "Lamar",
   "page_type": "elections",
-  "requested_url": "https://www.lamarcountytx.gov/1206/Elections",
-  "final_url": "https://www.lamarcountytx.gov/1206/Elections",
+  "requested_url": "https://www.lamarcountytx.gov/page/Elections",
+  "final_url": "https://www.lamarcountytx.gov/page/Elections",
   "redirect_chain": [
-    "https://www.lamarcountytx.gov/1206/Elections"
+    "https://www.lamarcountytx.gov/page/Elections"
   ],
-  "http_status": 404,
-  "content_type": "text/html",
-  "render_mode": "headless",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "8e8e662048a332a6ac9ece9f0b8fc6ed62293a848f43133dfb13d25033854cd5",
-  "text_sha256": "d93e34bd716933a43f3a14737af6e842da62c505daa73799a5f2ab797addaac4",
-  "byte_size": 695,
-  "title": "404 - File or directory not found.",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "3681a1070616bb8d040dac3f1e6033a638c796c8965742c7c23fbd44480f57c2",
+  "text_sha256": "3eeb534c0fbfc379d04a0e5375217d858be3d60c9c72a5967d94004552909491",
+  "byte_size": 74010,
+  "title": "Lamar County, Texas",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

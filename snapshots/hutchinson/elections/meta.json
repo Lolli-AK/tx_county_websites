@@ -1,29 +1,31 @@
 {
   "county": "Hutchinson",
   "page_type": "elections",
-  "requested_url": "https://www.co.hutchinson.tx.us/page/hutchinson.ElectionInformation",
-  "final_url": "https://www.co.hutchinson.tx.us/page/hutchinson.ElectionInformation",
+  "requested_url": "https://www.co.hutchinson.tx.us/county-information/election-information/",
+  "final_url": "https://www.co.hutchinson.tx.us/county-information/election-information/",
   "redirect_chain": [
-    "https://www.co.hutchinson.tx.us/page/hutchinson.ElectionInformation"
+    "https://www.co.hutchinson.tx.us/county-information/election-information/"
   ],
-  "http_status": 404,
+  "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "00dfe3f1294e170ec193a20dd67f6e9a3209d90b0501fe2f73a20edec148fc4f",
-  "text_sha256": "fd89137e3487e0ce6b373d0a0e2b5dcbcb12ac40da079da6014971ba9ba91768",
-  "byte_size": 21315,
-  "title": "Not Found 404 | Hutchinson County",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "6065dd6ae56ce8239cb632be9fe172092c4e81ce16da60f3def6d04635b6adc7",
+  "text_sha256": "cd720f2587cad08cb78f31320df92684d21e3515126287185c604ce0dc055307",
+  "byte_size": 26454,
+  "title": "Election Information | Hutchinson County",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "military_overseas_voter"
+    ],
+    "count": 1
   },
   "error": null
 }

@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.bexar.org/2237/Early-Vote-Information"
   ],
-  "http_status": 404,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 429,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "ea4d93291267c4966d62ff8b4fc64dc17abe8c2ccfb01cd7c2b48ea94439043f",
-  "text_sha256": "bc879f9120c66381d2c381ad4597ac9017b698056d211b1152e7a7af904a0869",
-  "byte_size": 51847,
-  "title": "Custom404 • Bexar County, TX • CivicEngage",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "707412da62a4966136f8f1dad8fd95c13df28d3ac21784e01f0c6bbf83149357",
+  "text_sha256": "733329be15bbc78ab499294ce4942af0f568a379fe235e58fc7aabc680da59f5",
+  "byte_size": 3192,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

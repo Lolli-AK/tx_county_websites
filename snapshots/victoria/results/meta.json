@@ -1,21 +1,20 @@
 {
   "county": "Victoria",
   "page_type": "results",
-  "requested_url": "https://www.vctx.org/page/elections.results",
-  "final_url": "https://www.victoriacountytx.gov/page/elections.results",
+  "requested_url": "https://www.victoriacountytx.gov/228/Election-Results",
+  "final_url": "https://www.victoriacountytx.gov/228/Election-Results",
   "redirect_chain": [
-    "https://www.vctx.org/page/elections.results",
-    "https://www.victoriacountytx.gov/page/elections.results"
+    "https://www.victoriacountytx.gov/228/Election-Results"
   ],
-  "http_status": 404,
+  "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "9da49ad5d6319f6515eb3cac1753267524d8fa50d0bcf941e3a3c327420cf037",
-  "text_sha256": "e1912869190f0241d37d88804d0647ae45c94e7318329f89cf63b31eb473d65c",
-  "byte_size": 40926,
-  "title": "Custom404 • Victoria County, TX • CivicEngage",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "1b12161af83bee12924d4949cd383486d289ef27ab26800ec1255f6cfefa8030",
+  "text_sha256": "66e407015e986ce1f5f44528ae9d97bc858f9f1beb4c8a1b5f762c649ad16c8a",
+  "byte_size": 54495,
+  "title": "Election Results | Victoria County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

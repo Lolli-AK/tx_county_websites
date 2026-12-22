@@ -1,29 +1,31 @@
 {
   "county": "Webb",
   "page_type": "results",
-  "requested_url": "https://www.webbcountytx.gov/ElectionsAdministration/UnofficialResults/default.aspx",
-  "final_url": "https://www.webbcountytx.gov/ElectionsAdministration/UnofficialResults/default.aspx",
+  "requested_url": "https://www.webbcountytx.gov/698/Unofficial-Results-2026",
+  "final_url": "https://www.webbcountytx.gov/698/Unofficial-Results-2026",
   "redirect_chain": [
-    "https://www.webbcountytx.gov/ElectionsAdministration/UnofficialResults/default.aspx"
+    "https://www.webbcountytx.gov/698/Unofficial-Results-2026"
   ],
-  "http_status": 404,
+  "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "608fd03fddba30e557b2ad9530382ad77a2ce9cca0ce72a4ea357d6aba9d73b1",
-  "text_sha256": "3e3be727ef3fbee979e63b7a3be534ad994bbfea75cd97b7f10d33618ade1f4f",
-  "byte_size": 40519,
-  "title": "Custom404 • Webb County, TX • CivicEngage",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "45164f85b42340f68da6c0a5e1d854eeeeeeddb70b53ed338746724ff489ef73",
+  "text_sha256": "0501098046b30ecf2141186af7c5cdea9fcfb8c7dc758abafff4aef50f33b1bf",
+  "byte_size": 105879,
+  "title": "Unofficial Results 2026 | Webb County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "military_overseas_voter"
+    ],
+    "count": 1
   },
   "error": null
 }

@@ -2,19 +2,20 @@
   "county": "Parker",
   "page_type": "elections",
   "requested_url": "https://www.parkercountytx.gov/Directory.aspx?did=43",
-  "final_url": "https://www.parkercountytx.gov/Directory.aspx?did=43",
+  "final_url": "https://www.parkercountytx.gov/m/directory/department?did=43",
   "redirect_chain": [
-    "https://www.parkercountytx.gov/Directory.aspx?did=43"
+    "https://www.parkercountytx.gov/Directory.aspx?did=43",
+    "https://www.parkercountytx.gov/m/directory/department?did=43"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "58ac4b120ec78050eb905fb76304b96a90fe082bc6f2c86712e790f5fdc172e1",
-  "text_sha256": "060df30ee92bfab146c9f5318838f95f9473ff22a439ac5f1dc056e460d0031b",
-  "byte_size": 2228,
-  "title": "Making sure you're not a bot!",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "9b3a27c699796a4459b36af03ac284e8b2e55414c37c10ab6c942ee9a3f07293",
+  "text_sha256": "07cbf3fe45b742ba8b16ed64507e9551594d2d375d59bcfa1ea930a25eb84bfa",
+  "byte_size": 49908,
+  "title": "Staff Directory • Elections",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

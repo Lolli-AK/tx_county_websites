@@ -2,34 +2,30 @@
   "county": "Gonzales",
   "page_type": "elections",
   "requested_url": "https://www.co.gonzales.tx.us/page/gonzales.Elections.Admin",
-  "final_url": "https://www.co.gonzales.tx.us/page/Elections.Admin",
+  "final_url": "https://www.gonzalescounty.gov",
   "redirect_chain": [
     "https://www.co.gonzales.tx.us/page/gonzales.Elections.Admin",
-    "https://www.co.gonzales.tx.us/page/Elections.Admin"
+    "https://www.co.gonzales.tx.us/page/Elections.Admin",
+    "https://www.gonzalescounty.gov"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "41846badd406f30b51ecf0718573748a4dc35b397b4f8f2130a83bb58ad586d1",
-  "text_sha256": "f0bc2b6284edfb1fd1bc62a3dc6afc10aff061e4044ca2def6c8469947fc4b40",
-  "byte_size": 134094,
-  "title": "Elections and Voting | Gonzales County, TX",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "4788dfe28b4b1150cd960bb23e4563d09928a44a23f00b6ab923918f2baa013d",
+  "text_sha256": "7593f95226d11a04c6efb865e615ade2137e118545c2457a0efd0e9803cabdff",
+  "byte_size": 38797,
+  "title": "Gonzales County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "uocava_form",
-      "fvap",
-      "military_overseas_voter",
-      "citizen_abroad"
-    ],
-    "count": 14
+    "present": false,
+    "terms": [],
+    "count": 0
   },
   "error": null
 }

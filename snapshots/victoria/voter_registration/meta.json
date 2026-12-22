@@ -1,30 +1,31 @@
 {
   "county": "Victoria",
   "page_type": "voter_registration",
-  "requested_url": "https://www.vctx.org/page/elections.registration",
-  "final_url": "https://www.victoriacountytx.gov/page/elections.registration",
+  "requested_url": "https://www.victoriacountytx.gov/240/Voter-Registration",
+  "final_url": "https://www.victoriacountytx.gov/240/Voter-Registration",
   "redirect_chain": [
-    "https://www.vctx.org/page/elections.registration",
-    "https://www.victoriacountytx.gov/page/elections.registration"
+    "https://www.victoriacountytx.gov/240/Voter-Registration"
   ],
-  "http_status": 404,
+  "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:20:09Z",
-  "html_sha256": "a3ff0fc97480fa78dbafa6ce94102aecd2ae07571456b2a212420505a4afcc1a",
-  "text_sha256": "bde435f11e5c985974e9a9b01da3de7f8ddc4e70be93377e734abc50485035ba",
-  "byte_size": 40928,
-  "title": "Custom404 • Victoria County, TX • CivicEngage",
+  "fetched_at": "2026-12-22T15:22:14Z",
+  "html_sha256": "b115e0c4df76b5798289651f8052f1b4e37f5169e5ad5dd364fd667098e5b79c",
+  "text_sha256": "03ef5496fb5b5baa2467f2c94a17724516d33943226e0a99e23a5f6b523b2953",
+  "byte_size": 59690,
+  "title": "Voter Registration | Victoria County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "military_overseas_voter"
+    ],
+    "count": 1
   },
   "error": null
 }
