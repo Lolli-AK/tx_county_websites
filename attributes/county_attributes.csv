@@ -1,0 +1,255 @@
+fips,state,county,snapshot_folder,population_2020,population_2025,registered_voters_2026,rucc_2023,metro,platform,election_spending_fy2022,election_spending_fy2022_basis,election_spending_fy2023,election_spending_fy2023_basis,election_spending_fy2024,election_spending_fy2024_basis,election_spending_fy2025,election_spending_fy2025_basis,election_spending_avg,election_spending_avg_years,election_spending_measure
+48001,TX,Anderson,anderson,57922,59805,29166,7,no,ezTask Titanium (TAC),187746,unaudited,183329,unaudited,218662,unaudited,245485,unaudited,208806,4,election line in county report
+48003,TX,Andrews,andrews,18610,18914,10113,6,no,CivicPlus,205480,audited,164359,audited,213894,audited,193347,unaudited,194270,4,election line in county report
+48005,TX,Angelina,angelina,86395,88154,53198,5,no,WordPress,591519,audited,539285,audited,620790,audited,555784,unaudited,576844,4,election line in county report
+48007,TX,Aransas,aransas,23830,26146,17970,2,yes,ezTask Titanium (TAC),434785,audited,255266,audited,279097,audited,257797,audited,306736,4,election line in county report
+48009,TX,Archer,archer,8560,9129,6808,3,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48011,TX,Armstrong,armstrong,1848,1843,1399,2,yes,ezTask Titanium (TAC),63438,unaudited,58004,budget only,54305,budget only,72632,budget only,63438,1,election line in county report
+48013,TX,Atascosa,atascosa,48981,53590,30774,1,yes,WordPress,,,,,,,,,,,
+48015,TX,Austin,austin,30167,33625,20916,1,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48017,TX,Bailey,bailey,6904,6963,2921,6,no,Revize,,,,,,,,,,,
+48019,TX,Bandera,bandera,20851,22876,18361,1,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48021,TX,Bastrop,bastrop,97216,118908,59723,1,yes,ezTask Titanium (TAC),767712,unaudited,716110,unaudited,883659,unaudited,799514,unaudited,791749,4,full elections office
+48023,TX,Baylor,baylor,3465,3472,2336,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48025,TX,Bee,bee,31047,32515,14313,6,no,CivicPlus,136322,unaudited,171893,unaudited,191092,unaudited,205057,unaudited,176091,4,election line in county report
+48027,TX,Bell,bell,370647,402248,213473,2,yes,Revize,1502850,audited,1667296,audited,2730251,audited,2105442,audited,2001460,4,election line in county report
+48029,TX,Bexar,bexar,2009324,2160088,1229127,1,yes,CivicPlus,5155008,audited,4876337,audited,6395249,audited,4575676,unaudited,5250568,4,election line in county report
+48031,TX,Blanco,blanco,11374,13581,10793,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48033,TX,Borden,borden,631,567,459,9,no,ezTask Titanium (TAC),22709,unaudited,26945,unaudited,46400,budget only,36000,budget only,24827,2,election line in county report
+48035,TX,Bosque,bosque,18235,18918,12992,2,yes,CivicPlus,,,,,,,,,,,
+48037,TX,Bowie,bowie,92893,92696,56278,3,yes,CivicPlus,,,,,,,,,,,
+48039,TX,Brazoria,brazoria,372031,419080,242972,1,yes,Granicus / Vision,1167461,audited,1049196,audited,1154881,unaudited,1323913,budget only,1123846,3,election line in county report
+48041,TX,Brazos,brazos,233849,249088,127281,2,yes,CivicPlus,1076934,audited,1252281,audited,1342064,audited,1266924,audited,1234551,4,election line in county report
+48043,TX,Brewster,brewster,9546,9458,6564,7,no,ezTask Titanium (TAC),136240,unaudited,117293,unaudited,137133,partial year,149562,unaudited,134365,3,election line in county report
+48045,TX,Briscoe,briscoe,1435,1474,972,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48047,TX,Brooks,brooks,7076,6579,4444,9,no,ezTask Titanium (TAC),74593,audited,93067,audited,104114,audited,147104,audited,104720,4,election line in county report
+48049,TX,Brown,brown,38095,38711,24196,5,no,ezTask Titanium (TAC),954438,unaudited,947705,unaudited,315548,unaudited,262318,unaudited,620002,4,election line in county report
+48051,TX,Burleson,burleson,17642,20549,13465,2,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48053,TX,Burnet,burnet,49130,57015,37701,6,no,CivicPlus,336296,audited,329622,audited,421478,audited,332439,unaudited,354959,4,election line in county report
+48055,TX,Caldwell,caldwell,45883,55150,26049,1,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48057,TX,Calhoun,calhoun,20106,19599,12415,6,no,WordPress,290516,audited,280290,audited,315093,audited,309447,audited,298836,4,election line in county report
+48059,TX,Callahan,callahan,13708,14491,9967,3,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48061,TX,Cameron,cameron,421017,433946,227639,2,yes,WordPress,2334986,audited,1732512,audited,2192377,audited,2853026,audited,2278225,4,election line in county report
+48063,TX,Camp,camp,12464,13380,8136,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48065,TX,Carson,carson,5807,5805,4049,2,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48067,TX,Cass,cass,28454,28651,20345,6,no,ezTask Titanium (TAC),,,,,,,,,,,
+48069,TX,Castro,castro,7371,7295,3488,9,no,ezTask Titanium (TAC),25067,audited,19779,audited,23218,audited,,,22688,3,election line in county report
+48071,TX,Chambers,chambers,46571,57594,36651,1,yes,CivicPlus,284821,audited,257332,audited,430079,audited,354253,audited,331621,4,election line in county report
+48073,TX,Cherokee,cherokee,50412,53337,30478,6,no,Other / unknown,414547,audited,425906,audited,290627,audited,292439,audited,355880,4,election line in county report
+48075,TX,Childress,childress,6664,6643,3466,9,no,Other / unknown,,,,,,,,,,,
+48077,TX,Clay,clay,10218,10764,7985,3,yes,Wix,,,,,,,,,,,
+48079,TX,Cochran,cochran,2547,2546,1408,2,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48081,TX,Coke,coke,3285,3412,2491,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48083,TX,Coleman,coleman,7684,7915,5896,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48085,TX,Collin,collin,1064465,1297179,696527,1,yes,Other / unknown,3262763,unaudited,2688071,unaudited,3031074,unaudited,4450885,unaudited,3358198,4,election line in county report
+48087,TX,Collingsworth,collingsworth,2652,2487,1936,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48089,TX,Colorado,colorado,20557,21439,13745,8,no,Wix,203761,audited,210742,audited,234945,audited,327357,audited,244201,4,election line in county report
+48091,TX,Comal,comal,161501,209166,140940,1,yes,CivicPlus,2701349,audited,891922,audited,1221760,audited,937196,audited,1438057,4,full elections office
+48093,TX,Comanche,comanche,13594,14432,9610,9,no,CivicPlus,,,,,,,,,,,
+48095,TX,Concho,concho,3303,3607,1641,8,no,ezTask Titanium (TAC),112290,unaudited,114150,unaudited,69809,unaudited,65633,partial year,98750,3,election line in county report
+48097,TX,Cooke,cooke,41668,44461,29369,6,no,ezTask Titanium (TAC),140041,audited,83699,audited,134086,audited,92878,audited,112676,4,election line in county report
+48099,TX,Coryell,coryell,83093,85592,41029,2,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48101,TX,Cottle,cottle,1380,1224,893,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48103,TX,Crane,crane,4675,4554,2655,8,no,ezTask Titanium (TAC),26333,audited,62998,audited,59498,audited,18786,audited,41904,4,election line in county report
+48105,TX,Crockett,crockett,3098,2769,2162,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48107,TX,Crosby,crosby,5133,4852,3298,2,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48109,TX,Culberson,culberson,2188,2267,1688,9,no,ezTask Titanium (TAC),21341,audited,16930,audited,21410,audited,15277,audited,18740,4,election line in county report
+48111,TX,Dallam,dallam,7115,7508,2533,7,no,Other / unknown,,,,,,,,,,,
+48113,TX,Dallas,dallas,2613539,2661397,1334693,1,yes,Other / unknown,,,,,,,,,,,
+48115,TX,Dawson,dawson,12456,11776,6112,6,no,ezTask Titanium (TAC),99579,unaudited,99504,unaudited,152094,unaudited,188601,unaudited,134944,4,election line in county report
+48117,TX,Deaf Smith,deaf_smith,18583,18626,8104,6,no,ezTask Titanium (TAC),,,,,,,,,,,
+48119,TX,Delta,delta,5230,5549,3962,8,no,Drupal,,,,,,,,,,,
+48121,TX,Denton,denton,906422,1069346,588597,1,yes,CivicPlus,5327962,audited,4817896,audited,6476506,audited,6741263,unaudited,5840907,4,election line in county report
+48123,TX,DeWitt,dewitt,19824,20309,10984,6,no,ezTask Titanium (TAC),156501,audited,133645,audited,158181,audited,154424,audited,150688,4,election line in county report
+48125,TX,Dickens,dickens,1770,1692,1293,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48127,TX,Dimmit,dimmit,8615,8024,6221,7,no,Revize,,,,,,,,,,,
+48129,TX,Donley,donley,3258,3213,2338,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48131,TX,Duval,duval,9831,9402,7536,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48133,TX,Eastland,eastland,17725,18143,11928,8,no,CivicPlus,,,,,,,,,,,
+48135,TX,Ector,ector,165171,173801,81372,3,yes,CivicPlus,945586,audited,719259,audited,801617,audited,,,822154,3,election line in county report
+48137,TX,Edwards,edwards,1422,1370,1408,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48139,TX,Ellis,ellis,192455,240867,139382,1,yes,CivicPlus,1106886,audited,1367503,audited,1472661,audited,1435821,audited,1345718,4,election line in county report
+48141,TX,El Paso,el_paso,865657,877858,471781,2,yes,CivicPlus,3198772,audited,1817851,audited,4981000,audited,6743769,budget only,3332541,3,election line in county report
+48143,TX,Erath,erath,42545,43911,25331,5,no,CivicPlus,49421,audited,68403,audited,91284,audited,296972,audited,126520,4,election line in county report
+48145,TX,Falls,falls,16968,17869,10185,2,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48147,TX,Fannin,fannin,35662,39265,23477,6,no,ezTask Titanium (TAC),178129,audited,327816,audited,306047,unaudited,329579,unaudited,285393,4,election line in county report
+48149,TX,Fayette,fayette,24435,25459,17758,6,no,ezTask Titanium (TAC),360453,audited,274309,audited,328243,audited,381236,unaudited,336060,4,election line in county report
+48151,TX,Fisher,fisher,3672,3692,2688,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48153,TX,Floyd,floyd,5402,4881,3474,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48155,TX,Foard,foard,1095,1044,764,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48157,TX,Fort Bend,fort_bend,822779,975191,524289,1,yes,Drupal,2525559,audited,2096715,audited,3032718,audited,2692830,audited,2586956,4,election line in county report
+48159,TX,Franklin,franklin,10359,10994,7530,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48161,TX,Freestone,freestone,19435,20811,13074,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48163,TX,Frio,frio,18385,18823,9113,6,no,ezTask Titanium (TAC),,,,,,,,,,,
+48165,TX,Gaines,gaines,21598,23956,10058,6,no,ezTask Titanium (TAC),250613,audited,268545,audited,,,,,259579,2,election line in county report
+48167,TX,Galveston,galveston,350682,372207,235112,1,yes,Granicus / Vision,,,,,,,,,,,
+48169,TX,Garza,garza,5816,4510,2312,2,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48171,TX,Gillespie,gillespie,26725,28527,21240,7,no,CivicPlus,,,,,,,,,,,
+48173,TX,Glasscock,glasscock,1116,1128,802,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48175,TX,Goliad,goliad,7012,7208,5435,3,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48177,TX,Gonzales,gonzales,19653,20159,13009,6,no,ezTask Titanium (TAC),281956,audited,256095,audited,265352,audited,275725,audited,269782,4,election line in county report
+48179,TX,Gray,gray,21227,20919,11406,6,no,ezTask Titanium (TAC),,,,,,,,,,,
+48181,TX,Grayson,grayson,135543,153613,92649,3,yes,ezTask Titanium (TAC),649096,audited,561276,audited,839885,audited,765799,audited,704014,4,election line in county report
+48183,TX,Gregg,gregg,124239,126095,70125,2,yes,Other / unknown,544724,audited,515245,audited,560018,audited,668795,audited,572196,4,election line in county report
+48185,TX,Grimes,grimes,29268,34252,20483,6,no,GovOffice,210494,audited,201368,audited,215012,audited,208678,audited,208888,4,election line in county report
+48187,TX,Guadalupe,guadalupe,172706,201111,118631,1,yes,Granicus / Vision,984760,audited,849345,audited,1203284,audited,1315471,audited,1088215,4,election line in county report
+48189,TX,Hale,hale,32522,31819,17884,4,no,Revize,284658,audited,43201,audited,108040,audited,77257,unaudited,128289,4,election line in county report
+48191,TX,Hall,hall,2825,2737,1757,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48193,TX,Hamilton,hamilton,8222,8680,5925,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48195,TX,Hansford,hansford,5285,4944,2842,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48197,TX,Hardeman,hardeman,3549,3292,2158,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48199,TX,Hardin,hardin,56231,58723,41005,2,yes,ezTask Titanium (TAC),89926,audited,90911,audited,186832,audited,257841,unaudited,156378,4,election line in county report
+48201,TX,Harris,harris,4731145,5045026,2504583,1,yes,Other / unknown,24260068,unaudited,27477549,unaudited,38732823,unaudited,34787708,budget only,30156813,3,full elections office
+48203,TX,Harrison,harrison,68839,71956,44866,2,yes,ezTask Titanium (TAC),348935,audited,286169,audited,388636,audited,,,341247,3,election line in county report
+48205,TX,Hartley,hartley,5382,4904,2603,9,no,ezTask Titanium (TAC),5049,partial year,11637,partial year,7157,partial year,777,partial year,,,election line in county report
+48207,TX,Haskell,haskell,5416,5499,3222,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48209,TX,Hays,hays,241067,304390,180935,1,yes,CivicPlus,1146758,unaudited,2690030,unaudited,1708822,unaudited,1426861,unaudited,1743118,4,election line in county report
+48211,TX,Hemphill,hemphill,3382,3083,2151,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48213,TX,Henderson,henderson,82150,88595,57822,4,no,CivicPlus,595818,audited,593730,audited,646794,audited,572320,audited,602166,4,election line in county report
+48215,TX,Hidalgo,hidalgo,870781,921549,432860,2,yes,Other / unknown,4202524,audited,3808246,audited,5551361,audited,6176462,audited,4934648,4,election line in county report
+48217,TX,Hill,hill,35874,39503,27331,6,no,ezTask Titanium (TAC),241335,audited,252157,audited,340471,audited,343334,audited,294324,4,election line in county report
+48219,TX,Hockley,hockley,21537,21600,13446,2,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48221,TX,Hood,hood,61598,70501,50597,4,no,Revize,278327,audited,260820,audited,301832,audited,349882,audited,297715,4,election line in county report
+48223,TX,Hopkins,hopkins,36787,39063,24620,6,no,ezTask Titanium (TAC),475839,audited,146710,audited,190396,audited,149934,audited,240720,4,election line in county report
+48225,TX,Houston,houston,22066,22316,12988,7,no,ezTask Titanium (TAC),150863,audited,161913,audited,196691,audited,202564,unaudited,178008,4,election line in county report
+48227,TX,Howard,howard,34860,30504,15840,4,no,CivicPlus,,,,,,,,,,,
+48229,TX,Hudspeth,hudspeth,3202,3433,2025,2,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48231,TX,Hunt,hunt,99956,123336,70295,1,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48233,TX,Hutchinson,hutchinson,20617,19633,12514,6,no,ezTask Titanium (TAC),105112,audited,63461,audited,71507,audited,73173,audited,78313,4,election line in county report
+48235,TX,Irion,irion,1513,1463,1159,3,yes,CivicPlus,,,,,,,,,,,
+48237,TX,Jack,jack,8472,9563,5612,8,no,Drupal,,,,,,,,,,,
+48239,TX,Jackson,jackson,14988,15393,9508,6,no,ezTask Titanium (TAC),24232,unaudited,38604,unaudited,29034,unaudited,35422,unaudited,31823,4,election line in county report
+48241,TX,Jasper,jasper,32980,33075,23441,6,no,ezTask Titanium (TAC),,,,,,,,,,,
+48243,TX,Jeff Davis,jeff_davis,1996,1711,1477,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48245,TX,Jefferson,jefferson,256526,254321,138861,2,yes,Other / unknown,908161,audited,721301,audited,946930,audited,866365,audited,860689,4,election line in county report
+48247,TX,Jim Hogg,jim_hogg,4838,4555,3254,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48249,TX,Jim Wells,jim_wells,38891,38804,24835,6,no,ezTask Titanium (TAC),380747,audited,251250,audited,386513,audited,312077,unaudited,332647,4,election line in county report
+48251,TX,Johnson,johnson,179927,218048,127159,1,yes,Granicus / Vision,664658,audited,729599,audited,1215307,audited,762305,audited,842967,4,election line in county report
+48253,TX,Jones,jones,19663,20861,10578,3,yes,ezTask Titanium (TAC),53410,audited,34699,audited,25582,audited,43912,audited,39401,4,election line in county report
+48255,TX,Karnes,karnes,14710,15018,7695,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48257,TX,Kaufman,kaufman,145310,209235,109083,1,yes,CivicPlus,932366,audited,845361,audited,1201493,audited,,,993073,3,election line in county report
+48259,TX,Kendall,kendall,44279,53289,38574,1,yes,CivicPlus,760170,unaudited,416880,unaudited,532849,unaudited,462666,unaudited,543141,4,election line in county report
+48261,TX,Kenedy,kenedy,350,319,241,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48263,TX,Kent,kent,753,674,591,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48265,TX,Kerr,kerr,52598,54037,37682,4,no,Other / unknown,,,,,,,,,,,
+48267,TX,Kimble,kimble,4286,4438,3171,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48269,TX,King,king,265,192,173,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48271,TX,Kinney,kinney,3129,3128,2076,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48273,TX,Kleberg,kleberg,31040,30315,16772,4,no,ezTask Titanium (TAC),,,,,,,,,,,
+48275,TX,Knox,knox,3353,3192,2199,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48277,TX,Lamar,lamar,50088,51503,31676,5,no,CivicPlus,241099,audited,301288,audited,304982,audited,319026,audited,291599,4,election line in county report
+48279,TX,Lamb,lamb,13045,12579,7343,6,no,ezTask Titanium (TAC),,,,,,,,,,,
+48281,TX,Lampasas,lampasas,21627,23657,17137,2,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48283,TX,La Salle,la_salle,6664,6517,3825,8,no,Joomla,332611,unaudited,292445,unaudited,262986,unaudited,228089,partial year,296014,3,election line in county report
+48285,TX,Lavaca,lavaca,20337,20651,13993,8,no,ezTask Titanium (TAC),305038,audited,294989,audited,279560,audited,269113,audited,287175,4,election line in county report
+48287,TX,Lee,lee,17478,18729,11253,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48289,TX,Leon,leon,15719,16894,12237,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48291,TX,Liberty,liberty,91628,121364,54813,1,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48293,TX,Limestone,limestone,22146,22849,13885,6,no,ezTask Titanium (TAC),,,,,,,,,,,
+48295,TX,Lipscomb,lipscomb,3059,2955,1809,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48297,TX,Live Oak,live_oak,11335,11929,6764,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48299,TX,Llano,llano,21243,23353,17546,7,no,ezTask Titanium (TAC),,,,,,,,,,,
+48301,TX,Loving,loving,64,52,138,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48303,TX,Lubbock,lubbock,310639,328906,188098,2,yes,Other / unknown,1869168,audited,1119902,audited,2212308,audited,1236363,audited,1609435,4,election line in county report
+48305,TX,Lynn,lynn,5596,6017,4201,2,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48307,TX,McCulloch,mcculloch,7630,7472,5029,9,no,ezTask Titanium (TAC),35990,unaudited,11413,unaudited,24669,unaudited,34374,unaudited,26611,4,election line in county report
+48309,TX,McLennan,mclennan,260579,272020,128724,2,yes,CivicPlus,869148,audited,620804,audited,966956,audited,1296962,audited,938468,4,election line in county report
+48311,TX,McMullen,mcmullen,600,544,657,8,no,WordPress,,,,,,,,,,,
+48313,TX,Madison,madison,13455,14226,8000,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48315,TX,Marion,marion,9725,9896,7318,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48317,TX,Martin,martin,5237,5284,3425,3,yes,CivicPlus,320661,unaudited,168218,unaudited,207446,unaudited,256550,budget only,232108,3,election line in county report
+48319,TX,Mason,mason,3953,3990,3176,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48321,TX,Matagorda,matagorda,36255,36463,20921,6,no,ezTask Titanium (TAC),633654,audited,66530,audited,108111,audited,73154,audited,220362,4,election line in county report
+48323,TX,Maverick,maverick,57887,58823,35034,3,yes,Other / unknown,327384,audited,339598,audited,351714,audited,378747,unaudited,349361,4,election line in county report
+48325,TX,Medina,medina,50748,56881,38125,1,yes,ezTask Titanium (TAC),381437,audited,413985,audited,509727,audited,483932,audited,447270,4,election line in county report
+48327,TX,Menard,menard,1962,1956,1413,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48329,TX,Midland,midland,169983,187855,92405,3,yes,Other / unknown,822653,audited,795662,audited,1058441,audited,1051327,audited,932021,4,election line in county report
+48331,TX,Milam,milam,24754,26258,16475,6,no,Revize,,,,,,,,,,,
+48333,TX,Mills,mills,4456,4580,3423,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48335,TX,Mitchell,mitchell,8990,8947,4257,7,no,ezTask Titanium (TAC),,,,,,,,,,,
+48337,TX,Montague,montague,19965,21966,15299,6,no,ezTask Titanium (TAC),,,,,,,,,,,
+48339,TX,Montgomery,montgomery,620443,781194,421537,1,yes,Revize,9930466,audited,2163377,audited,2365497,audited,2608296,audited,4266909,4,election line in county report
+48341,TX,Moore,moore,21358,21891,9600,7,no,ezTask Titanium (TAC),,,,,,,,,,,
+48343,TX,Morris,morris,11973,12133,8167,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48345,TX,Motley,motley,1063,1043,814,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48347,TX,Nacogdoches,nacogdoches,64653,66035,37025,5,no,CivicPlus,330130,audited,323751,audited,329613,unaudited,280676,audited,316042,4,election line in county report
+48349,TX,Navarro,navarro,52624,57181,32202,4,no,ezTask Titanium (TAC),,,,,,,,,,,
+48351,TX,Newton,newton,12217,11954,9055,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48353,TX,Nolan,nolan,14738,14117,8431,6,no,ezTask Titanium (TAC),,,,,,,,,,,
+48355,TX,Nueces,nueces,353178,352992,201963,2,yes,Granicus / Vision,1027716,unaudited,784997,audited,829734,unaudited,492932,partial year,880816,3,election line in county report
+48357,TX,Ochiltree,ochiltree,10015,9284,4876,7,no,ezTask Titanium (TAC),,,,,,,,,,,
+48359,TX,Oldham,oldham,1758,1783,1257,2,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48361,TX,Orange,orange,84808,86266,54454,2,yes,EvoGov,416993,unaudited,337952,unaudited,473522,unaudited,420424,unaudited,412223,4,election line in county report
+48363,TX,Palo Pinto,palo_pinto,28409,30791,19763,6,no,ezTask Titanium (TAC),220223,audited,203412,audited,268002,audited,300153,audited,247948,4,election line in county report
+48365,TX,Panola,panola,22491,23018,17076,6,no,CivicPlus,212006,audited,215898,audited,256260,audited,242778,audited,231736,4,election line in county report
+48367,TX,Parker,parker,148222,184767,122649,1,yes,CivicPlus,833548,audited,692744,audited,936000,audited,718500,audited,795198,4,election line in county report
+48369,TX,Parmer,parmer,9869,9678,4322,9,no,WordPress,,,20106,unaudited,70109,unaudited,89547,unaudited,59921,3,election line in county report
+48371,TX,Pecos,pecos,15193,14560,7603,7,no,WordPress,,,,,,,,,,,
+48373,TX,Polk,polk,50123,53434,39202,6,no,CivicPlus,,,,,,,,,,,
+48375,TX,Potter,potter,118525,114453,53205,2,yes,ezTask Titanium (TAC),576357,audited,526074,audited,587430,audited,549105,audited,559742,4,election line in county report
+48377,TX,Presidio,presidio,6131,5433,4157,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48379,TX,Rains,rains,12164,13542,9115,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48381,TX,Randall,randall,140753,152351,95483,2,yes,CivicPlus,550768,audited,536691,audited,615296,audited,642898,audited,586413,4,election line in county report
+48383,TX,Reagan,reagan,3385,3166,1676,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48385,TX,Real,real,2758,2745,2403,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48387,TX,Red River,red_river,11587,11816,8239,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48389,TX,Reeves,reeves,14748,12138,7392,7,no,Granicus / Vision,,,,,,,,,,,
+48391,TX,Refugio,refugio,6741,6657,4639,8,no,ezTask Titanium (TAC),149761,audited,135938,audited,108426,audited,145946,audited,135018,4,election line in county report
+48393,TX,Roberts,roberts,827,867,666,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48395,TX,Robertson,robertson,16757,17839,12097,2,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48397,TX,Rockwall,rockwall,107819,140738,87393,1,yes,CivicPlus,2063601,audited,1694892,audited,1766978,audited,1631456,audited,1789232,4,election line in county report
+48399,TX,Runnels,runnels,9900,9693,6322,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48401,TX,Rusk,rusk,52214,54854,32795,2,yes,ezTask Titanium (TAC),271219,audited,283718,audited,253714,audited,248052,audited,264176,4,election line in county report
+48403,TX,Sabine,sabine,9894,10012,8000,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48405,TX,San Augustine,san_augustine,7918,7722,5699,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48407,TX,San Jacinto,san_jacinto,27402,29488,20118,1,yes,ezTask Titanium (TAC),201906,unaudited,208608,unaudited,269121,unaudited,249337,unaudited,232243,4,election line in county report
+48409,TX,San Patricio,san_patricio,68755,72053,43036,2,yes,ezTask Titanium (TAC),622419,audited,599663,audited,618338,audited,672353,audited,628193,4,election line in county report
+48411,TX,San Saba,san_saba,5730,5787,3683,9,no,ezTask Titanium (TAC),16704,audited,32368,audited,25402,audited,36507,audited,27745,4,election line in county report
+48413,TX,Schleicher,schleicher,2451,2245,1713,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48415,TX,Scurry,scurry,16932,16162,8886,7,no,ezTask Titanium (TAC),,,,,,,,,,,
+48417,TX,Shackelford,shackelford,3105,3197,2291,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48419,TX,Shelby,shelby,24022,24286,15846,7,no,ezTask Titanium (TAC),55419,audited,126376,audited,164040,audited,156883,partial year,115278,3,election line in county report
+48421,TX,Sherman,sherman,2782,2781,1308,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48423,TX,Smith,smith,233479,252549,157566,3,yes,CivicPlus,688577,unaudited,632257,unaudited,741907,unaudited,773468,unaudited,709052,4,election line in county report
+48425,TX,Somervell,somervell,9205,10261,7242,8,no,CivicPlus,,,,,,,,,,,
+48427,TX,Starr,starr,65920,66319,35045,4,no,ezTask Titanium (TAC),,,,,,,,,,,
+48429,TX,Stephens,stephens,9101,9380,5560,7,no,ezTask Titanium (TAC),,,,,,,,,,,
+48431,TX,Sterling,sterling,1372,1349,879,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48433,TX,Stonewall,stonewall,1245,1186,978,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48435,TX,Sutton,sutton,3372,3203,2192,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48437,TX,Swisher,swisher,6971,6703,3615,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48439,TX,Tarrant,tarrant,2110640,2248466,1233360,1,yes,Other / unknown,9657000,audited,8528000,audited,9658000,audited,9392000,audited,9308750,4,election line in county report
+48441,TX,Taylor,taylor,143208,150077,78526,3,yes,CivicPlus,548407,audited,573551,audited,671675,audited,715599,audited,627308,4,election line in county report
+48443,TX,Terrell,terrell,760,702,592,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48445,TX,Terry,terry,11831,11720,6263,6,no,ezTask Titanium (TAC),,,,,,,,,,,
+48447,TX,Throckmorton,throckmorton,1440,1554,1144,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48449,TX,Titus,titus,31247,31563,17429,7,no,ezTask Titanium (TAC),,,,,,,,,,,
+48451,TX,Tom Green,tom_green,120003,120602,68999,3,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48453,TX,Travis,travis,1290188,1389670,849641,1,yes,Other / unknown,6497424,audited,5442480,audited,6773102,audited,5771884,audited,6121222,4,election line in county report
+48455,TX,Trinity,trinity,13602,14384,11685,8,no,ezTask Titanium (TAC),97610,audited,89136,audited,121697,unaudited,97806,unaudited,101562,4,election line in county report
+48457,TX,Tyler,tyler,19798,20443,14258,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48459,TX,Upshur,upshur,40892,44410,29880,2,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48461,TX,Upton,upton,3308,3131,1986,8,no,ezTask Titanium (TAC),,,,,,,,,,,
+48463,TX,Uvalde,uvalde,24564,24963,16758,6,no,Wix,234275,audited,247784,unaudited,326349,unaudited,281045,unaudited,272364,4,election line in county report
+48465,TX,Val Verde,val_verde,47586,47835,29577,5,no,CivicPlus,73976,audited,80301,audited,54923,audited,61986,audited,67796,4,election line in county report
+48467,TX,Van Zandt,van_zandt,59541,66130,40804,8,no,ezTask Titanium (TAC),132023,audited,654887,audited,146057,audited,135856,audited,267206,4,election line in county report
+48469,TX,Victoria,victoria,91319,92656,54930,3,yes,ezTask Titanium (TAC),356239,audited,314219,audited,427028,audited,361044,audited,364632,4,election line in county report
+48471,TX,Walker,walker,76400,83842,36968,4,no,Other / unknown,196710,audited,225785,audited,216709,audited,293604,audited,233202,4,election line in county report
+48473,TX,Waller,waller,56794,69858,42306,1,yes,ezTask Titanium (TAC),,,,,,,,,,,
+48475,TX,Ward,ward,11644,11125,6613,6,no,ezTask Titanium (TAC),42757,audited,26949,audited,46641,audited,57201,audited,43387,4,election line in county report
+48477,TX,Washington,washington,35805,38288,24727,6,no,ezTask Titanium (TAC),300637,audited,303023,audited,274758,unaudited,161391,partial year,292806,3,election line in county report
+48479,TX,Webb,webb,267114,281224,137918,2,yes,Other / unknown,899952,audited,731763,audited,1132994,audited,1343400,audited,1027027,4,election line in county report
+48481,TX,Wharton,wharton,41570,42060,25529,4,no,ezTask Titanium (TAC),240691,audited,197049,audited,232615,audited,232252,audited,225652,4,election line in county report
+48483,TX,Wheeler,wheeler,4990,4773,3185,9,no,ezTask Titanium (TAC),,,,,,,,,,,
+48485,TX,Wichita,wichita,129350,129555,72189,3,yes,WordPress,,,,,,,,,,,
+48487,TX,Wilbarger,wilbarger,12887,12481,7686,6,no,ezTask Titanium (TAC),,,,,,,,,,,
+48489,TX,Willacy,willacy,20164,19971,11375,6,no,ezTask Titanium (TAC),,,,,,,,,,,
+48491,TX,Williamson,williamson,609017,752827,419131,1,yes,CivicPlus,2400612,audited,2199108,audited,3037970,audited,2562269,audited,2549990,4,election line in county report
+48493,TX,Wilson,wilson,49753,56139,38641,1,yes,ezTask Titanium (TAC),334658,partial year,377247,audited,408229,audited,418446,audited,401307,3,election line in county report
+48495,TX,Winkler,winkler,7791,7540,3935,6,no,CivicPlus,,,,,,,,,,,
+48497,TX,Wise,wise,68632,83778,55502,1,yes,CivicPlus,440497,audited,388388,audited,606678,audited,514873,audited,487609,4,election line in county report
+48499,TX,Wood,wood,44843,49688,32002,6,no,ezTask Titanium (TAC),,,,,,,,,,,
+48501,TX,Yoakum,yoakum,7694,7438,4054,9,no,ezTask Titanium (TAC),46561,audited,32613,audited,76874,unaudited,52501,unaudited,52137,4,election line in county report
+48503,TX,Young,young,17867,18154,12432,7,no,ezTask Titanium (TAC),137517,audited,178832,audited,179999,audited,161251,unaudited,164400,4,election line in county report
+48505,TX,Zapata,zapata,13889,13753,7845,6,no,ezTask Titanium (TAC),35000,budget only,40000,budget only,40000,budget only,30000,budget only,,,election line in county report
+48507,TX,Zavala,zavala,9670,9037,7226,7,no,Other / unknown,,,,,,,,,,,
