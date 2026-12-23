@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.jackcounty.texas.gov/elections-administrator"
   ],
-  "http_status": 403,
+  "http_status": 200,
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-22T15:22:14Z",
-  "html_sha256": "17e862fe85f30fe614f8c6ec4759b169a4f5e32824ab30a34d48678faccd9dc6",
-  "text_sha256": "71e1d90ad121475db5a8ce4f0201fb4a702bb823d125f2b08d4b8a93ae13af43",
-  "byte_size": 3225,
-  "title": "Just a moment...",
+  "fetched_at": "2026-12-23T15:18:11Z",
+  "html_sha256": "0244b35b1119c699d61407c26c1eadf66e537fdaa012d6374346d63a52d500a8",
+  "text_sha256": "67dcd069727092aed6c8a1f78e03d97bd28a40cadceb7e4bfcbda86a1cf6d18b",
+  "byte_size": 57401,
+  "title": "Elections Administrator | Jack County TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content"
+  "error": null
 }

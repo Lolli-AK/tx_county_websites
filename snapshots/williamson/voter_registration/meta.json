@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-22T15:22:14Z",
-  "html_sha256": "115b91be4b762c24511259260c1ae9bad44e3bc007af052e9f1d0b3f841929cd",
-  "text_sha256": "409e250306421fedda2bc259fa9302bfc664abdcc0dcfa30cbc1ff0e194eb4ee",
+  "fetched_at": "2026-12-23T15:18:11Z",
+  "html_sha256": "773df4cbae5d2d418f46c60f9b6ac9e78c14ca3b6ee8b619bcad0b7da667d760",
+  "text_sha256": "74e8d838af0b9ef3c3f26090d55f227cc11a9a73b4aa613ec2cfda30411379db",
   "byte_size": 73406,
   "title": "Voter Registration | Williamson County, TX",
   "noncitizen_voting": {

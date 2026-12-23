@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-22T15:22:14Z",
-  "html_sha256": "5643b0e0ff718bba012feda3f567c88d52d835b414bb4c8f9abbbf75d1db0e4c",
+  "fetched_at": "2026-12-23T15:18:11Z",
+  "html_sha256": "2e2e9df78c6f5147b71dc411945457fffd668f46f746e6426fb867c101e15432",
   "text_sha256": "6e13fed7efc8b61875aed97ef23bc27ec8f61a84f3f07af1e68e9f69bd0b5984",
-  "byte_size": 34446,
+  "byte_size": 34488,
   "title": "Voter Registration - Denton County, TX Elections",
   "noncitizen_voting": {
     "present": false,

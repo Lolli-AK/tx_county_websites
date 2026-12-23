@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-22T15:22:14Z",
-  "html_sha256": "0d27785adc9a203cac3be0703eccb0fec3a23e19a1158faa1d5d293d2204a069",
+  "fetched_at": "2026-12-23T15:18:11Z",
+  "html_sha256": "e62452c715df1dc4ff772efa65e7e456838625769316dab7ae88a01b98544158",
   "text_sha256": "ea8ae565828f12ea14a082443139e1f24ab647566c7bf81adef18d8d1131c052",
-  "byte_size": 84360,
+  "byte_size": 84362,
   "title": "REGISTER TO VOTE | Kaufman County, TX",
   "noncitizen_voting": {
     "present": false,
