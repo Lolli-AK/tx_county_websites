@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.calhouncotx.org/march-5-2026-primary-election-information/"
   ],
-  "http_status": 503,
-  "content_type": "text/html; charset=us-ascii",
-  "render_mode": "headless",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-23T15:18:11Z",
-  "html_sha256": "0c7bfb6180db17817a63d51dd94eea0d070b8a76463c762fe3e2506202a32161",
-  "text_sha256": "c5b3d7cd992fb1cea565b681de11fc99eae9ceae28d27b57d2cfa4b84012ce97",
-  "byte_size": 361,
-  "title": "Service Unavailable",
+  "fetched_at": "2026-12-24T15:11:33Z",
+  "html_sha256": "c065f0d41cad55e632c4cf2be07127ebf95f6e4a47e5f4591afbe35069339c06",
+  "text_sha256": "b142b4547134f4ac55f7f4dfeef1987b3188c87c81c1984da9723fd9b23b57c5",
+  "byte_size": 11665,
+  "title": "March 5, 2026 Primary Election Information - Calhoun County Texas",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

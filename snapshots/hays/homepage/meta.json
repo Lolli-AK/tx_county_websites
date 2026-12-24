@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-23T15:18:11Z",
-  "html_sha256": "48c3d9267936309bd8f7195dab5ef3103053d6ff5d8e6f6ca76a6fa66ae25997",
+  "fetched_at": "2026-12-24T15:11:33Z",
+  "html_sha256": "c3b87140eb8dc48903f166b0393e78c254476ebfa2bbdf19bed8223005fed0e5",
   "text_sha256": "50dc73d0025cf225c930cb6c86f3e15ef6f5aa1f45ce6c41bf08c78c005be127",
-  "byte_size": 82696,
+  "byte_size": 82240,
   "title": "Hays County, TX | Official Website",
   "noncitizen_voting": {
     "present": false,

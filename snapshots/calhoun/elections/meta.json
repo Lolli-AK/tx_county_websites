@@ -6,24 +6,28 @@
   "redirect_chain": [
     "https://www.calhouncotx.org/calhoun-county-elections/"
   ],
-  "http_status": 503,
-  "content_type": "text/html; charset=us-ascii",
-  "render_mode": "headless",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-23T15:18:11Z",
-  "html_sha256": "0c7bfb6180db17817a63d51dd94eea0d070b8a76463c762fe3e2506202a32161",
-  "text_sha256": "c5b3d7cd992fb1cea565b681de11fc99eae9ceae28d27b57d2cfa4b84012ce97",
-  "byte_size": 361,
-  "title": "Service Unavailable",
+  "fetched_at": "2026-12-24T15:11:33Z",
+  "html_sha256": "fdca5c0fa6fd8f5bbecad2c76b684982ea2dc74fbb04dbcd32c9a17f921122d1",
+  "text_sha256": "8790a87644d80770fb8f186d9c7f14fc29161dec9d1c383e491ac26fe4f6fd7e",
+  "byte_size": 31818,
+  "title": "CALHOUN COUNTY ELECTIONS - Calhoun County Texas",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "uocava_form",
+      "fvap",
+      "military_overseas_voter"
+    ],
+    "count": 3
   },
   "error": null
 }

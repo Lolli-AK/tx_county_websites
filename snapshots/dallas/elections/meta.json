@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-23T15:18:11Z",
-  "html_sha256": "ba7e4dac5203711ed6cdf145ced800e38f05e3622d811c5ea61b68f968212118",
+  "fetched_at": "2026-12-24T15:11:33Z",
+  "html_sha256": "23efcf64b8e96f9703bdb42ad2319e2e32744c68abec8f1ff65032be9cdc2dba",
   "text_sha256": "025184955cd989c257a6bd8aa321fed1fedb9e2953c066c68fec17ba58b03be0",
-  "byte_size": 153990,
+  "byte_size": 153975,
   "title": "Dallas County Elections Department – Dallas County Elections – Your trusted source for voting information, resources, and updates. Explore voter registration, election details, polling locations, and essential tools to help you make informed choices. Empowering Dallas County to engage, educate, and vote",
   "noncitizen_voting": {
     "present": false,

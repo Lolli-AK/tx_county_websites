@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-23T15:18:11Z",
-  "html_sha256": "411343d1467471d388faa9f8367c719d00de622ac262bc88bc6f57dc938cbc99",
+  "fetched_at": "2026-12-24T15:11:33Z",
+  "html_sha256": "6d9dc0c6b1318a84fbd9c887eb043ce019961c8edc22bde5e9c645b940410953",
   "text_sha256": "9400a1fa17e1ff488d69b6684b72505b59e331e8e74257ee1c20ca0c4032c4dd",
-  "byte_size": 156506,
+  "byte_size": 156152,
   "title": "Elections Department | Nueces County, TX",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-23T15:18:11Z",
-  "html_sha256": "efdb94a8476ed1805831a3de66d11a7f80fca74499c77eb37abf6e530371db8f",
+  "fetched_at": "2026-12-24T15:11:33Z",
+  "html_sha256": "54464d57e8f3527218de7da663d6675a67dd2978ce551263eedfcf2d08f76fa2",
   "text_sha256": "b27a5a769304d5638d708eacb7cdfe19b1b94f265c6ff5070afc1f0adc00822a",
-  "byte_size": 87950,
+  "byte_size": 87474,
   "title": "Elections | Hays County, TX",
   "noncitizen_voting": {
     "present": false,

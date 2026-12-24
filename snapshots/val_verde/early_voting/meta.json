@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-23T15:18:11Z",
-  "html_sha256": "0ba4f7d1080813b56bdb72490f928cad530a04ef08e1d465a1d4613b68ebd9c8",
+  "fetched_at": "2026-12-24T15:11:33Z",
+  "html_sha256": "7e4e11777b02f92fe3d31ff4f0efc6465e8723231a1d833ef1705c84ef3a47d9",
   "text_sha256": "e42ef9fdbfe58ffbd408c4353aa05b15bd8ee3d020395fb66fa2e6dd87ec93ac",
-  "byte_size": 143199,
+  "byte_size": 143261,
   "title": "2020 CITY OF DEL RIO GENERAL RUNOFF ELECTION  | Val Verde County, TX",
   "noncitizen_voting": {
     "present": false,

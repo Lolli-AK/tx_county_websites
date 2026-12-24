@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.calhouncotx.org/ccisd-election-early-voting-rosters/"
   ],
-  "http_status": 503,
-  "content_type": "text/html; charset=us-ascii",
-  "render_mode": "headless",
+  "http_status": 200,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-23T15:18:11Z",
-  "html_sha256": "0c7bfb6180db17817a63d51dd94eea0d070b8a76463c762fe3e2506202a32161",
-  "text_sha256": "c5b3d7cd992fb1cea565b681de11fc99eae9ceae28d27b57d2cfa4b84012ce97",
-  "byte_size": 361,
-  "title": "Service Unavailable",
+  "fetched_at": "2026-12-24T15:11:33Z",
+  "html_sha256": "35122e15b02b214540065b4899cf9e1d04e5ac10d65c82d2cda1ce35cf26e622",
+  "text_sha256": "8c986cfaa2740eb2827fee9d49d91ef30d33ad2bf73c0f55beaa593340382c0b",
+  "byte_size": 10369,
+  "title": "CCISD ELECTION EARLY VOTING ROSTERS - Calhoun County Texas",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

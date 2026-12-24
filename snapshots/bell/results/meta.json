@@ -6,11 +6,11 @@
   "redirect_chain": [
     "https://results.enr.clarityelections.com/TX/Bell/"
   ],
-  "http_status": 202,
-  "content_type": "text/html; charset=UTF-8",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": true,
-  "fetched_at": "2026-12-23T15:18:11Z",
+  "fetched_at": "2026-12-24T15:11:33Z",
   "html_sha256": "14a4ab21e47cf871c8c7212dd2fad5e4e77ef5e26311e87fb8361bb8e8decef6",
   "text_sha256": "12d3dc809e54368cec11af7d990b0858488bfed5354f0dce089d8dfbe7391ecb",
   "byte_size": 21015,

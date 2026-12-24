@@ -6,11 +6,11 @@
   "redirect_chain": [
     "https://results.enr.clarityelections.com/TX/Galveston/"
   ],
-  "http_status": 202,
-  "content_type": "text/html; charset=UTF-8",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": true,
-  "fetched_at": "2026-12-23T15:18:11Z",
+  "fetched_at": "2026-12-24T15:11:33Z",
   "html_sha256": "475b555e4fa554616de324056a980a027513f2fa213881aa467a7a1c955c4751",
   "text_sha256": "db6b160474caf46497f17ce2da7e3d945236b51592e4c893f56849e8ca0b0b31",
   "byte_size": 11356,

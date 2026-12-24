@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-23T15:18:11Z",
-  "html_sha256": "b24246aa054cde3f694dd0e1d87c1974a628636a18c1a6904ac4d87953cb4ba0",
+  "fetched_at": "2026-12-24T15:11:33Z",
+  "html_sha256": "79524d2933d9d07c1e9c9a1de500a53cb6c30a5eac611ba923992262447632b2",
   "text_sha256": "568b71b522d7756f0a2b2b10d9a8eea5d69bd168f6844f4e3cbe6533f713980e",
-  "byte_size": 92223,
+  "byte_size": 92221,
   "title": "CURRENT ELECTION INFORMATION | Kaufman County, TX",
   "noncitizen_voting": {
     "present": false,
