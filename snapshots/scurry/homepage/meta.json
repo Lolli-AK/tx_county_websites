@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-24T15:11:33Z",
-  "html_sha256": "f93e2f26b460d2faae8000f71ce603d78ef239e3f581d05bd6369ed90e6b2a30",
+  "fetched_at": "2026-12-25T15:17:46Z",
+  "html_sha256": "4a2f16f1c8f057030f97da83fb8b71b8ebd22cd4aeb18cc856e4ec6841663560",
   "text_sha256": "1fc9243e2e1bfa939008ede47fa8d31d33523439fbef2f1158b32ced8e8c6410",
-  "byte_size": 41509,
+  "byte_size": 41523,
   "title": "Home Page | Scurry County, Texas",
   "noncitizen_voting": {
     "present": false,

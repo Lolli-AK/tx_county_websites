@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-24T15:11:33Z",
-  "html_sha256": "f8b4b1435f87458e30f45a4434be6e74674780aaf34294a218a70d4d023c28db",
+  "fetched_at": "2026-12-25T15:17:46Z",
+  "html_sha256": "68d321fed7b2145ddd57b48dd6d971598fe41ba993c416c8a306bbb3c3bb1626",
   "text_sha256": "64b192993d7d8d6402f3f84679ce81b4387a00ad6aa40f627d69453ed9d0f655",
-  "byte_size": 322323,
+  "byte_size": 322351,
   "title": "Lavaca County Elections",
   "noncitizen_voting": {
     "present": false,

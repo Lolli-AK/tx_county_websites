@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-24T15:11:33Z",
-  "html_sha256": "f14760ebeeedd2eef817af2f64636f350c9b55cd2a9dc8de7ce58696ea8d4cce",
+  "fetched_at": "2026-12-25T15:17:46Z",
+  "html_sha256": "b1f4c97873688e29e63a06aa0a905ad43fc7df595a677cd6c5124a5c290cbbc8",
   "text_sha256": "da1f27ac617fb0155f5594ff22b3a11ae1c2cb8774908491672b2a53f8b75b29",
-  "byte_size": 25129,
+  "byte_size": 25228,
   "title": "Elections Historic Election Results | Waller County TX",
   "noncitizen_voting": {
     "present": false,

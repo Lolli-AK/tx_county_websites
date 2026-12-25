@@ -2,15 +2,16 @@
   "county": "Pecos",
   "page_type": "homepage",
   "requested_url": "https://www.co.pecos.tx.us/",
-  "final_url": "https://www.co.pecos.tx.us/",
+  "final_url": "https://www.co.pecos.tx.us/?doing_wp_cron=1798213701.4749109745025634765625",
   "redirect_chain": [
-    "https://www.co.pecos.tx.us/"
+    "https://www.co.pecos.tx.us/",
+    "https://www.co.pecos.tx.us/?doing_wp_cron=1798213701.4749109745025634765625"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-24T15:11:33Z",
+  "fetched_at": "2026-12-25T15:17:46Z",
   "html_sha256": "434e5ba2bb66832853aaa2a56f9d02261841ea98cf8f77bb6752255e3ee952b9",
   "text_sha256": "6ce50e02193c2ea6710b25533d17513d1d93ca233e133869cd641428166821c9",
   "byte_size": 35217,

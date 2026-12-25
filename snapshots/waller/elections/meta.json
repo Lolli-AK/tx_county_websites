@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-24T15:11:33Z",
-  "html_sha256": "b345eaad66cfdc181ed55b45f08672b111ed604fb6bf504087c0b75b2a975ece",
+  "fetched_at": "2026-12-25T15:17:46Z",
+  "html_sha256": "5ce3935d5236c0ba0dc38c3852c2a163366e2b0a54dfa8a066139a230cbb2d48",
   "text_sha256": "90d87ff82f45966a8ac533ac55352ab0bd6db08bc134be46b0c63383fa77788f",
-  "byte_size": 24719,
+  "byte_size": 24818,
   "title": "Waller County, Texas",
   "noncitizen_voting": {
     "present": false,

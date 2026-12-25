@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.co.erath.tx.us/"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-24T15:11:33Z",
-  "html_sha256": "d6964c487269861902c2894b2460aebca17f659497dda72404b4f1c056bc6fcc",
-  "text_sha256": "8d6b2e88ca16b4e0d21c2a2caef233139e8e58cfd9cdffc97e3b5928ba505a8c",
-  "byte_size": 65068,
-  "title": "Erath County, TX | Official Website",
+  "fetched_at": "2026-12-25T15:17:46Z",
+  "html_sha256": "8fcf10dbdb4fb43211df12e4e1589f6da8094e2dc8ae670f76e83c7a9469936f",
+  "text_sha256": "23c4fe05259c7157395644e429313eac7081cd3d28e6837e8bfe1a93e4a6ba1e",
+  "byte_size": 3330,
+  "title": "Attention Required! | Cloudflare",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-24T15:11:33Z",
-  "html_sha256": "0bb0100e6b582a216c65544545369eb03cffb91f4d04d70cc0c786217c9bf66b",
+  "fetched_at": "2026-12-25T15:17:46Z",
+  "html_sha256": "6aa20313d24e32e680dcc47fc853f56c2f33e6a5cb567eec93d909f28f6908a2",
   "text_sha256": "8c0339aa36db41647758f0febd0951d61146c7437c01c0525b94f967f5d72d84",
-  "byte_size": 165629,
+  "byte_size": 165643,
   "title": "County Elections | Frio County, TX",
   "noncitizen_voting": {
     "present": false,

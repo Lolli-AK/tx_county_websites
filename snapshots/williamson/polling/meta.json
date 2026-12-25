@@ -2,20 +2,19 @@
   "county": "Williamson",
   "page_type": "polling",
   "requested_url": "https://www.wilcotx.gov/VoterLookup",
-  "final_url": "https://apps.wilcotx.gov/elections/voterlookup",
+  "final_url": "https://www.wilcotx.gov/VoterLookup",
   "redirect_chain": [
-    "https://www.wilcotx.gov/VoterLookup",
-    "https://apps.wilcotx.gov/elections/voterlookup"
+    "https://www.wilcotx.gov/VoterLookup"
   ],
-  "http_status": 200,
-  "content_type": "text/html",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-24T15:11:33Z",
-  "html_sha256": "f52b356da00cbc947b21c706dd38e687355832f502f85540a579b834f3ae3b84",
-  "text_sha256": "10e633aff5ff58d9f7268015d171868d505cf4dc74ad34199c719f6fe018d3f6",
-  "byte_size": 4423,
-  "title": null,
+  "fetched_at": "2026-12-25T15:17:46Z",
+  "html_sha256": "43249074d7c5d6595c2cd6e92fd40585d4733333cee50c7a8ed01aa86a5982e6",
+  "text_sha256": "2cd2ad59f0d63cdda7ddba9a43d26e2cf5aafadef704e572b3d833a3135e28d3",
+  "byte_size": 3330,
+  "title": "Attention Required! | Cloudflare",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -26,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

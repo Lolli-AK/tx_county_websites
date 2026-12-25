@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-24T15:11:33Z",
-  "html_sha256": "6f4db6b3781a0979c4d167e888ddc3954d4acf8902804fc9636d587e8f9e00ac",
+  "fetched_at": "2026-12-25T15:17:46Z",
+  "html_sha256": "f517f029033dc50c9086c7f497429ba31fe66ae53ab44e7b74f4d89394a63aa4",
   "text_sha256": "50378d15322086a2da07913bb0ee3ed33a433e69d0f14b450fbaf809b08f2543",
-  "byte_size": 36303,
+  "byte_size": 36323,
   "title": "Homepage | Waller County TX",
   "noncitizen_voting": {
     "present": false,

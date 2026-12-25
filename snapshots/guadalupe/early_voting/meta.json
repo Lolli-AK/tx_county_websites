@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-24T15:11:33Z",
-  "html_sha256": "11a2fe8494d61ad565bf6e5be4c33c234d896f3764a2e9c2596fae3eb98700e8",
+  "fetched_at": "2026-12-25T15:17:46Z",
+  "html_sha256": "a9a5f65789673b93d13a6651f4968596c6cc292baf8dac267e10523349891c9a",
   "text_sha256": "ae80dc29368c3ed324306ad02631ab412fb0af930264f1acc1bf57e6aac272d2",
-  "byte_size": 47867,
+  "byte_size": 47930,
   "title": "Early Voting | Guadalupe County, Texas",
   "noncitizen_voting": {
     "present": false,

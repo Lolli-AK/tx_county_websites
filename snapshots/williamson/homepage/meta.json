@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.wilcotx.gov/"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-24T15:11:33Z",
-  "html_sha256": "591d7bb5ab54e239fda4c170cd82e929baca95f64530b5190cd07d02906feef9",
-  "text_sha256": "8fae5be65867418ac3a4d06f7c2eef2d8e66b66fc3197a7da8b3f531a436aaa9",
-  "byte_size": 70626,
-  "title": "Williamson County, TX | Official Website",
+  "fetched_at": "2026-12-25T15:17:46Z",
+  "html_sha256": "e4e9c7e4932199040b808c3c37614e7fca936fa89e176d4e4202fd0ec890009f",
+  "text_sha256": "10a03055c1600c9e8a45dea5deffaf58d6d4990a511ac0bde29a00737cebdf0f",
+  "byte_size": 3330,
+  "title": "Attention Required! | Cloudflare",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

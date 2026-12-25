@@ -2,20 +2,19 @@
   "county": "Victoria",
   "page_type": "homepage",
   "requested_url": "https://www.vctx.org",
-  "final_url": "https://www.victoriacountytx.gov",
+  "final_url": "https://www.vctx.org",
   "redirect_chain": [
-    "https://www.vctx.org",
-    "https://www.victoriacountytx.gov"
+    "https://www.vctx.org"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": null,
+  "content_type": null,
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-24T15:11:33Z",
-  "html_sha256": "ac54187f3ec09ade88946419358b8948db62ab14f71cac393bd445868ed133a7",
-  "text_sha256": "8a6d090602c0485794fff60dffab673dbd5ac3dae3c865cc1468b67dd36a9d88",
-  "byte_size": 49864,
-  "title": "Victoria County, TX | Official Website",
+  "fetched_at": "2026-12-25T15:17:46Z",
+  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "byte_size": 0,
+  "title": null,
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -26,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "plain_fetch_error: ConnectTimeout: timed out"
 }
