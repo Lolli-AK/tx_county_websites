@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.deltacountytx.com/"
   ],
-  "http_status": 200,
+  "http_status": 403,
   "content_type": "text/html; charset=UTF-8",
-  "render_mode": "plain",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-25T15:17:46Z",
-  "html_sha256": "ddc4d53e19b026487dc9d9f2ad8f6c37c677a7d1f92f76184c527253814f7c7d",
-  "text_sha256": "5f126f1bd8e2da3f8ace103d9482730f30218f760f9929cea5d9ab2b095f758c",
-  "byte_size": 119719,
-  "title": "Homepage | Delta County, TX",
+  "fetched_at": "2026-12-26T14:31:03Z",
+  "html_sha256": "a22a75300997ffa00bce4a1e2d400df3f14317918738fbe921c09fc84aee7dd1",
+  "text_sha256": "68f114c1bf2fa7987b8d3d2f7590732bb086c119b653c6e5aa55fbbab9ed9dbc",
+  "byte_size": 3216,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

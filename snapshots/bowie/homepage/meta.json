@@ -2,19 +2,20 @@
   "county": "Bowie",
   "page_type": "homepage",
   "requested_url": "https://www.co.bowie.tx.us/",
-  "final_url": "https://www.co.bowie.tx.us/",
+  "final_url": "https://www.bowiecounty.org",
   "redirect_chain": [
-    "https://www.co.bowie.tx.us/"
+    "https://www.co.bowie.tx.us/",
+    "https://www.bowiecounty.org"
   ],
-  "http_status": null,
-  "content_type": null,
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-25T15:17:46Z",
-  "html_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "byte_size": 0,
-  "title": null,
+  "fetched_at": "2026-12-26T14:31:03Z",
+  "html_sha256": "08ddc55d18873d2c4dec5a43a6167ced428d520c978b5d5a529d9dee06654f6d",
+  "text_sha256": "97051b299b84a2c15bfc6472d164dd6423f5d7b09d525758b30b2732992dcd96",
+  "byte_size": 51162,
+  "title": "Bowie County, TX | Official Website",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +26,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "plain_fetch_error: ConnectTimeout: timed out"
+  "error": null
 }

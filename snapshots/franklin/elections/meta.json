@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-25T15:17:46Z",
-  "html_sha256": "6d2d3a0adf9b8d40d6bcbc55bbf9509979bfc666584b10a834b0935be5f0e72f",
+  "fetched_at": "2026-12-26T14:31:03Z",
+  "html_sha256": "ed8f5baa7f69bd537e98a4e6a3a10f0ebc3f0afcdeddae23b201aec4f3447775",
   "text_sha256": "e8311c8b89a2685dd054e67bc4405f6aef67f6f66d7893a67b119f120364d0e5",
-  "byte_size": 89514,
+  "byte_size": 89502,
   "title": "Franklin, TX – Franklin, TX – Elections Website",
   "noncitizen_voting": {
     "present": false,
