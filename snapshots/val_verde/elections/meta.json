@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-26T15:17:47Z",
-  "html_sha256": "6f0eeb834239657c4a66677f12386b27f6f91926387d087f85873d0e1cfd3cb2",
+  "fetched_at": "2026-12-27T14:55:18Z",
+  "html_sha256": "564a00373d57cf03b8c9c35af7499c5552c6802c3c73ad5c136417fc3785ea48",
   "text_sha256": "333198759811f39dbd98d7afcd3f57830db37adb236e809ee2fd8f74501cbae7",
-  "byte_size": 180726,
+  "byte_size": 180519,
   "title": "Voter Registration & Elections | Val Verde County, TX",
   "noncitizen_voting": {
     "present": false,
