@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-27T14:55:18Z",
-  "html_sha256": "be76582d7b6978b08bda0f5574dc54e02e9e9f97bfb6cd10c5a91194dc5d582b",
+  "fetched_at": "2026-12-28T18:15:49Z",
+  "html_sha256": "9cf2d9fdabfd390fcc9969193e2c3f930bb049f8b27b49345b6d7e2dc40addcc",
   "text_sha256": "23e1d782e43c822df3939af04513423cc2ff512279375f51264f41d5e350fe05",
-  "byte_size": 276794,
+  "byte_size": 276463,
   "title": "County of Upshur",
   "noncitizen_voting": {
     "present": false,

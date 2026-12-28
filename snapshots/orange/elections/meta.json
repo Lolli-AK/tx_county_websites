@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-27T14:55:18Z",
-  "html_sha256": "359c30a6b0f7e87395a0d6b0f07945b1c946ad9a97fabe218d32e51244223065",
+  "fetched_at": "2026-12-28T18:15:49Z",
+  "html_sha256": "55eb51a9ad24a06e0c5c6d0a6a00dd459efd9be08f811b716bebbf2dc6245f46",
   "text_sha256": "7352d6f3e985e5d3e8e7d1e0d5f1e236434365ce6b4c47a3865057e7478f1218",
-  "byte_size": 15921,
+  "byte_size": 15989,
   "title": "Welcome to the Official Website of Orange County, Texas - Elections Administration",
   "noncitizen_voting": {
     "present": false,

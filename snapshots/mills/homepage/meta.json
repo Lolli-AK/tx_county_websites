@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-27T14:55:18Z",
-  "html_sha256": "17f6842aaf2747d3af4c4269986348262fc67859453d43b0db923369204334d2",
+  "fetched_at": "2026-12-28T18:15:49Z",
+  "html_sha256": "20cbfad0f46e6f29af826f74f24b6163e00e4f5263f2d333d812b1a8481ae101",
   "text_sha256": "a872cdfa5a3e6086b9fb20b2dbbed92447f4b06e867709d6539e7c738fefa418",
-  "byte_size": 48641,
+  "byte_size": 48642,
   "title": "Mills County, Texas",
   "noncitizen_voting": {
     "present": false,

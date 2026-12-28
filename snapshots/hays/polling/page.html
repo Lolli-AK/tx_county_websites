@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html class="removeSetHeights" lang="en">
+<html class="removeSetHeights no-flexbox canvas canvastext webgl no-touch geolocation postmessage no-websqldatabase indexeddb hashchange history draganddrop websockets rgba hsla multiplebgs backgroundsize borderimage borderradius boxshadow textshadow opacity cssanimations csscolumns cssgradients cssreflections csstransforms csstransforms3d csstransitions fontface generatedcontent video audio localstorage sessionstorage webworkers no-applicationcache svg inlinesvg smil svgclippaths" lang="en">
  <head>
   <meta content="text/html; charset=utf-8" http-equiv="Content-type"/>
   <meta content="width=device-width, initial-scale=1" name="viewport"/>
@@ -15,7 +15,7 @@
   </title>
   <meta content="Find information about current elections." name="description"/>
  </head>
- <body class="wide doneLoading ae-current-elections-h1" data-audioeye-device-desktop="" data-audioeye-launcher="">
+ <body class="wide ae-current-elections-h1" data-audioeye-device-desktop="" data-audioeye-launcher="">
   <div aria-live="polite" class="ae-blurb-noaudio" data-nosnippet="" id="ae_enabled_site" role="status">
    <div>
     <p data-modulename="launcher">
@@ -503,16 +503,14 @@ Saturday
                         </td>
                        </tr>
                        <tr>
-                        <td class="today">
-                         <a aria-label="
-Sunday
- 27 December 2026 Click here for more information on events for this date." href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=27&amp;CID=29" tabindex="0">
+                        <td>
+                         <span>
                           <time datetime="2026-12-27">
                            27
                           </time>
-                         </a>
+                         </span>
                         </td>
-                        <td>
+                        <td class="today">
                          <a aria-label="
 Monday
  28 December 2026 Click here for more information on events for this date." href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=28&amp;CID=29" tabindex="0">
@@ -564,23 +562,7 @@ Friday
                     </div>
                     <div class="row narrow" data-event-list-row="true">
                      <input name="day-list" type="hidden"/>
-                     <div class="col col1 first">
-                      <ol class="semanticList" role="presentation">
-                       <li class="widgetItem" data-event-i-d="707">
-                        <h3 class="widgetTitle">
-                         Sun, Dec. 27
-                        </h3>
-                        <div class="widgetDesc">
-                         <strong>
-                          <a href="/Calendar.aspx?EID=707">
-                           Christmas - County Offices Closed
-                          </a>
-                         </strong>
-                        </div>
-                       </li>
-                      </ol>
-                     </div>
-                     <div class="col col1 last">
+                     <div class="col col1 first last">
                       <ol class="semanticList" role="presentation">
                        <li class="widgetItem" data-event-i-d="708">
                         <h3 class="widgetTitle">
@@ -594,6 +576,10 @@ Friday
                          </strong>
                         </div>
                        </li>
+                      </ol>
+                     </div>
+                     <div class="col col1">
+                      <ol class="semanticList" role="presentation">
                       </ol>
                      </div>
                     </div>
