@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-28T18:15:49Z",
-  "html_sha256": "52b69e81d0708ecc85d8c10615363a3ed31c6f85e563e3c0476420ed61107a62",
+  "fetched_at": "2026-12-29T16:13:26Z",
+  "html_sha256": "31ddd7b1dcde1dee87d8f92389bd86cf1708c9015dc6127e3372f49eb14306ff",
   "text_sha256": "628f2e123846717c5dddafae2996edb6c58a68efb16cb880d0370d5126cc542d",
-  "byte_size": 21844,
+  "byte_size": 21845,
   "title": "Camp County, Texas",
   "noncitizen_voting": {
     "present": false,

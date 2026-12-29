@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.co.la-salle.tx.us/"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-28T18:15:49Z",
-  "html_sha256": "252d620e70610c4910f13779fb20c2594ceb257c5b8655139d405860e00df89c",
-  "text_sha256": "9e41127256e0b6adda5a89986bcad8cc66f63876dfbb1901cf142094a9fecd3c",
-  "byte_size": 94466,
-  "title": "La Salle County, Texas - Official Website",
+  "fetched_at": "2026-12-29T16:13:26Z",
+  "html_sha256": "8be40be3421f5f54f3c2c012e73045a6d794f4928118048fc557c2196057400b",
+  "text_sha256": "aef88732b781b4ea702a043a2014093f3655eee27312f9c3a737a2ed40736556",
+  "byte_size": 388,
+  "title": "403: Access Forbidden",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

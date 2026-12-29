@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-28T18:15:49Z",
-  "html_sha256": "e929e9c35fc8471668c68baa322eb154796b9f5d9ee460b1f65ecba86c02c83c",
+  "fetched_at": "2026-12-29T16:13:26Z",
+  "html_sha256": "737fa0a96d9de133d5fdb0b4905dd4b86e2bacecb95c2e47dc54c10a635a85a0",
   "text_sha256": "d5aa60ee73b42ae1df660789d1ce5f0c5c6303291ae4d25a961dbe11a2f19d3c",
-  "byte_size": 28943,
+  "byte_size": 29071,
   "title": "Home | Palo Pinto County, Texas",
   "noncitizen_voting": {
     "present": false,

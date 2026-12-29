@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-28T18:15:49Z",
-  "html_sha256": "211df477c06296079b02d37fd777615880f94eb5024d8458b91cd66bb4330e37",
+  "fetched_at": "2026-12-29T16:13:26Z",
+  "html_sha256": "29f15d878198807db7e6f002a558130979b9ac7ce988a8e83bcfd53949c62cae",
   "text_sha256": "d6f4a9da28ef6e1aef07a5618536092a6286448ebd7890d6a3e42bc194a0fc32",
-  "byte_size": 34274,
+  "byte_size": 34281,
   "title": "Home | Lavaca County, Texas",
   "noncitizen_voting": {
     "present": false,

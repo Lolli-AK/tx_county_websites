@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-28T18:15:49Z",
-  "html_sha256": "6f33cd4262098e20a2e5dfc44c6295db60d193ba766ff264062fa3b0d4e4aa40",
+  "fetched_at": "2026-12-29T16:13:26Z",
+  "html_sha256": "2dabae61feca44e18b1cb556f05de500adac24792fdfcf2897ce5c7eb631689e",
   "text_sha256": "884cdb9244c5ee4a946479fe0b185a0a8523fdc7d7425262262585ad52d38eb1",
-  "byte_size": 103809,
+  "byte_size": 103769,
   "title": "Military & Overseas Voters | Delta County, TX",
   "noncitizen_voting": {
     "present": false,

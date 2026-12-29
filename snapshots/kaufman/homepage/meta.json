@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-28T18:15:49Z",
-  "html_sha256": "3dbe961cfac82a762e7715efbacd518c0867d4573af8ea380b8a109237451d10",
+  "fetched_at": "2026-12-29T16:13:26Z",
+  "html_sha256": "657c1c43891597463fdedb4c891c8bae9635e3befe705ed1ddf9391160543361",
   "text_sha256": "69582428cb2ae6510554bfdc650f358ea36da66617a3ade0543297b8d0953f44",
-  "byte_size": 99589,
+  "byte_size": 99585,
   "title": "Kaufman County, TX | Official Website",
   "noncitizen_voting": {
     "present": false,
