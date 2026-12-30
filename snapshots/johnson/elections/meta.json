@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-29T16:13:26Z",
-  "html_sha256": "d7aba9d2a5afc5c249595e68d8b36d5fd4bbde5ff743c603cb602933b37a63cb",
+  "fetched_at": "2026-12-30T15:38:00Z",
+  "html_sha256": "b90f469c9a838d1cf297649082f449992ef3a2ba3752865d7d7af6ed2da47f21",
   "text_sha256": "f37c30ba9b3f899775e19a284e45c9e0828085fa5b01d2692749ea367b4d8ca9",
-  "byte_size": 115293,
+  "byte_size": 115343,
   "title": "Elections Office | Johnson County, TX",
   "noncitizen_voting": {
     "present": false,

@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.jackcounty.texas.gov/elections-administrator/page/early-voting"
   ],
-  "http_status": 200,
+  "http_status": 403,
   "content_type": "text/html; charset=UTF-8",
-  "render_mode": "plain",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-29T16:13:26Z",
-  "html_sha256": "1a5471e3e93303f2e8b2270f3cd0101b4591c344ae1dcd2ef24362ab0f38f2ad",
-  "text_sha256": "4296e1cc9d13c727b59277b5c91f3739dbf5420927476492ab46971baa424065",
-  "byte_size": 42142,
-  "title": "Early Voting | Jack County TX",
+  "fetched_at": "2026-12-30T15:38:00Z",
+  "html_sha256": "d3dc3ad4558d75c40400ed8e7960e93962c812df282110044148b8c93bec6d88",
+  "text_sha256": "6c2e9384d145db4f65a36ea4f6611e7a207c986ad08268e9b6c5fe5d4e18e784",
+  "byte_size": 3225,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

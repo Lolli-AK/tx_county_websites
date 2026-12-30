@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.banderacounty.gov/page/elections.past.results"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": 404,
+  "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-29T16:13:26Z",
-  "html_sha256": "89368aa80bbabb51581609bdf1afc1ba63a00fa97845c9a11d37e0fa65ebcdfb",
-  "text_sha256": "58cbe0616e32236e87606626a769e3267155a6969005cad83b6c18d4b322b711",
-  "byte_size": 88536,
-  "title": "Bandera County, Texas",
+  "fetched_at": "2026-12-30T15:38:00Z",
+  "html_sha256": "4050a12d71f1d624e808176a6b5ce0422637c68ba2e7f5ba6011a06031a01309",
+  "text_sha256": "f10356781b34dd47f3bd05ad74a295772152525d526fa88afb3397040e155981",
+  "byte_size": 79446,
+  "title": "Bandera County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

@@ -6,26 +6,24 @@
   "redirect_chain": [
     "https://www.banderacounty.gov/page/elections.home"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": 404,
+  "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-29T16:13:26Z",
-  "html_sha256": "6172ffd239c9c09720526eecef0ff98b5239c13c4020e9d0a9707fdde666b187",
-  "text_sha256": "e98f31d9a79ea90b3314ccd7483dfb78d30fb1f0fbd2fae9e204f76caed628b9",
-  "byte_size": 40544,
-  "title": "Bandera County, Texas",
+  "fetched_at": "2026-12-30T15:38:00Z",
+  "html_sha256": "4050a12d71f1d624e808176a6b5ce0422637c68ba2e7f5ba6011a06031a01309",
+  "text_sha256": "f10356781b34dd47f3bd05ad74a295772152525d526fa88afb3397040e155981",
+  "byte_size": 79446,
+  "title": "Bandera County, TX",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "uocava_form"
-    ],
-    "count": 3
+    "present": false,
+    "terms": [],
+    "count": 0
   },
   "error": null
 }
