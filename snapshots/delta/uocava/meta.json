@@ -6,31 +6,24 @@
   "redirect_chain": [
     "https://www.deltacountytx.com/elections/page/military-overseas-voters"
   ],
-  "http_status": 200,
+  "http_status": 403,
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-30T15:38:00Z",
-  "html_sha256": "2dabae61feca44e18b1cb556f05de500adac24792fdfcf2897ce5c7eb631689e",
-  "text_sha256": "884cdb9244c5ee4a946479fe0b185a0a8523fdc7d7425262262585ad52d38eb1",
-  "byte_size": 103769,
-  "title": "Military & Overseas Voters | Delta County, TX",
+  "fetched_at": "2026-12-31T15:50:28Z",
+  "html_sha256": "b4228ed2f63f0cb66eb70fd0b57945b28c0196e6ba539e9513d56a21f8ca112c",
+  "text_sha256": "42ea98a9c361bdeb8b0cd12e0753ac7d68e28018eaf0ff7a411f974e121d55f2",
+  "byte_size": 3216,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "uocava",
-      "uocava_form",
-      "fvap",
-      "move_act",
-      "military_overseas_voter",
-      "citizen_abroad"
-    ],
-    "count": 29
+    "present": false,
+    "terms": [],
+    "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-30T15:38:00Z",
-  "html_sha256": "08d91401841740890a54665929a5ed14af6e1bb7b489500bc8710bf125b2a8e7",
+  "fetched_at": "2026-12-31T15:50:28Z",
+  "html_sha256": "9de500e0198c01147a05385ba0b18f04de9a16e4f15c1fd2f7da71ba752501a7",
   "text_sha256": "1390b3602388a9268d84ee1f1ed044b856399ad239793a454988b47cf054ff91",
-  "byte_size": 153914,
+  "byte_size": 153932,
   "title": "Voter Registration | Fort Bend County",
   "noncitizen_voting": {
     "present": false,

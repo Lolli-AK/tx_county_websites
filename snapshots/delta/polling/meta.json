@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.deltacountytx.com/commissioners/page/county-precinct-maps"
   ],
-  "http_status": 200,
+  "http_status": 403,
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-30T15:38:00Z",
-  "html_sha256": "c5334c3b870d961d61e48491b76bb0eb7dcd12931cce57ed98d40666bc83b2fc",
-  "text_sha256": "e7f54ccdb890247c4be02f11c9e8f2215b444527550c65abae768c692905f0cc",
-  "byte_size": 99244,
-  "title": "County Precinct Maps | Delta County, TX",
+  "fetched_at": "2026-12-31T15:50:28Z",
+  "html_sha256": "2ade4022cf25c12ced40f54fce29ebd698a9f68e2d0a977868caf5826ccf0fbf",
+  "text_sha256": "6aa7bd130c93c75f8494913b470ec664f48c05df9e810e3d49f6a1c305e0464e",
+  "byte_size": 3216,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }
