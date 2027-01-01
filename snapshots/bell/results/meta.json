@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "headless",
   "external": true,
-  "fetched_at": "2026-12-31T15:50:28Z",
-  "html_sha256": "14a4ab21e47cf871c8c7212dd2fad5e4e77ef5e26311e87fb8361bb8e8decef6",
-  "text_sha256": "12d3dc809e54368cec11af7d990b0858488bfed5354f0dce089d8dfbe7391ecb",
+  "fetched_at": "2027-01-01T16:10:21Z",
+  "html_sha256": "4b051bb51719c3dbd3b1f8f2388169fc86f5dad37e5e9f8daa390be08af20441",
+  "text_sha256": "039f3f7799cf173dd6d408238162bb1f242bb2ce7da2fc9a5b618cd1bebf0cad",
   "byte_size": 21015,
   "title": "List Elections",
   "noncitizen_voting": {

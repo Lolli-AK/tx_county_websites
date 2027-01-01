@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-31T15:50:28Z",
-  "html_sha256": "818d750e78654cdb47156dffee1d79000a93e46185f7ff9811688b9563cbb186",
-  "text_sha256": "95eddab3b6a9f4698cdbfcd73b2bb8de7beb85271c3eb2f5757a906a8ec57a8e",
-  "byte_size": 300454,
+  "fetched_at": "2027-01-01T16:10:21Z",
+  "html_sha256": "3d6169b4bf61ba699c8b83454c6a28cc6b1ab4f4bab1745f99db39811187bd27",
+  "text_sha256": "62094dc99b3f032ed1f8cd9ac972f78cc655e1c1ace0b902f3a8f1c22fc68f77",
+  "byte_size": 315137,
   "title": "Karnes County, Texas",
   "noncitizen_voting": {
     "present": false,
@@ -26,7 +26,7 @@
       "uocava_form",
       "military_overseas_voter"
     ],
-    "count": 11
+    "count": 13
   },
   "error": null
 }

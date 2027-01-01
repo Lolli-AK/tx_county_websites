@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-31T15:50:28Z",
-  "html_sha256": "55f8874dc6cd329fcd1a162678f1c9c5a8595df985ba32adc16c6c845e22bc34",
+  "fetched_at": "2027-01-01T16:10:21Z",
+  "html_sha256": "7e273e997a59cb0848f9e111237af22cc02321eab94efec1468383cd7d9d05aa",
   "text_sha256": "d5ea54cacbdc92e9a646f18d1f722f74e82bf139d9442deef92a9e1122d25bde",
-  "byte_size": 40779,
+  "byte_size": 40778,
   "title": "Tyler County, Texas",
   "noncitizen_voting": {
     "present": false,

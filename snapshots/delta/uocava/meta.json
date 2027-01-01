@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-31T15:50:28Z",
-  "html_sha256": "b4228ed2f63f0cb66eb70fd0b57945b28c0196e6ba539e9513d56a21f8ca112c",
-  "text_sha256": "42ea98a9c361bdeb8b0cd12e0753ac7d68e28018eaf0ff7a411f974e121d55f2",
+  "fetched_at": "2027-01-01T16:10:21Z",
+  "html_sha256": "073121adce6f9bfc77966e543b2930e5e607620ddcfae7101c5ebb38eef518a6",
+  "text_sha256": "50b85f1ed23eccbc58deba918c394ee3b4115b479dc87ac7fe583cf6af53faf5",
   "byte_size": 3216,
   "title": "Just a moment...",
   "noncitizen_voting": {

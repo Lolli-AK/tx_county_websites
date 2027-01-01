@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-31T15:50:28Z",
-  "html_sha256": "c4e91491cd200a5f86592ff4a0b98a7e64bf592405766ffbb80767c0b78dd4c0",
-  "text_sha256": "9fd85d5319f780ce9daa9b63ae1952a23363984fe32a547be126c1867a952c03",
+  "fetched_at": "2027-01-01T16:10:21Z",
+  "html_sha256": "52868cc7fc9ec81fdfcab428ba95ec9d8c4e5638167d0d3aea891eb66d4d44fe",
+  "text_sha256": "28deb0daae52f36ea84113931599c71f54a39305cafb39798544abc18e536b58",
   "byte_size": 113314,
   "title": "Election Results – Dallas County Elections Department",
   "noncitizen_voting": {

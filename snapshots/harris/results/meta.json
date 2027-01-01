@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": true,
-  "fetched_at": "2026-12-31T15:50:28Z",
-  "html_sha256": "70f8a834b442dff1fcb7a930cbb508116eab6976798b1f0a7029ac5f8a713d30",
-  "text_sha256": "bfd79347ac4bce2892630656487cd4649e491f8295829fd3a05b91921f4f6de7",
+  "fetched_at": "2027-01-01T16:10:21Z",
+  "html_sha256": "227c531071b3a00a985cffd732501634de746cd1943a800f83b555c0be7691ac",
+  "text_sha256": "f4659b22c7587f6f084980df152c47297bbd3ba9e5d4de2c3b919725a1354223",
   "byte_size": 37497,
   "title": "Election Results",
   "noncitizen_voting": {

@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-31T15:50:28Z",
-  "html_sha256": "f19d624c764326b32d9ef00e5821ca5dd40441ec1bda79291c83ebd4897eb4f6",
-  "text_sha256": "b06f5322040fb9159b82d9c2479fc03a30f59150cb34338e17cab34c904c879e",
+  "fetched_at": "2027-01-01T16:10:21Z",
+  "html_sha256": "a31abd2a386874a249075451c5bc68d0a65083f50c875554cfb77eef1dc893d8",
+  "text_sha256": "9ade192130a50cea681d6dbb63eac7d8b388972fe684c3d0a9b23348304be220",
   "byte_size": 36970,
   "title": "Voter Registration Information",
   "noncitizen_voting": {

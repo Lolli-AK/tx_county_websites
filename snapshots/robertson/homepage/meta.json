@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-31T15:50:28Z",
-  "html_sha256": "54cee03497f1f730c45dd0966ddf0e9756e645a46edffbaf90884339fe2ad001",
+  "fetched_at": "2027-01-01T16:10:21Z",
+  "html_sha256": "4b338d2ca6223855fb1cf5e4f6e3101569d8c35af5b58b0152ef931b69cd2ae9",
   "text_sha256": "ccb547555b59ef26e181a5392d93aace2701391b53cc20b7c84a7b5c4485a01f",
-  "byte_size": 53534,
+  "byte_size": 53539,
   "title": "Home Page - Robertson County",
   "noncitizen_voting": {
     "present": false,
