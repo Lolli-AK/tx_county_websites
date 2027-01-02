@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2027-01-01T16:10:21Z",
-  "html_sha256": "e165a7b0dedee1fdbd685c0cb24e31863d72ede62d9a61d4635866f2c938650d",
+  "fetched_at": "2027-01-02T14:54:20Z",
+  "html_sha256": "57c110706ca8213064d5b9fecd495bab17d532c4a1ec93e2328a9fbb70eb9b76",
   "text_sha256": "fbc186be36f71e2f0c8e8403bbf86b2e5176f2d9c02c8112edcf2790b36f1b9e",
-  "byte_size": 167692,
+  "byte_size": 167652,
   "title": "Cameron County Homepage - Cameron County",
   "noncitizen_voting": {
     "present": false,

@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.wilcotx.gov/294/Voter-Registration"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2027-01-01T16:10:21Z",
-  "html_sha256": "66e3a5be621a6d942ff4cb0f8f76f5effb875a3d25f163cad2a2527694358570",
-  "text_sha256": "409e250306421fedda2bc259fa9302bfc664abdcc0dcfa30cbc1ff0e194eb4ee",
-  "byte_size": 73406,
-  "title": "Voter Registration | Williamson County, TX",
+  "fetched_at": "2027-01-02T14:54:20Z",
+  "html_sha256": "98e207b6f5fd8a7cdc490daaec11dd7e7d50511dec7b2b0fbc82b7722ae0a8df",
+  "text_sha256": "571532fb6a79235832b663c190a3e86b49b7b5b5a03655c101ea68790ed48a1f",
+  "byte_size": 3198,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

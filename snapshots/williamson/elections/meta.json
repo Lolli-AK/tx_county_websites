@@ -6,27 +6,24 @@
   "redirect_chain": [
     "https://www.wilcotx.gov/185/Elections"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2027-01-01T16:10:21Z",
-  "html_sha256": "5e251ed6edfcab88f8ca2b71712d3743886c89218d57f9d4051916a77c9090c9",
-  "text_sha256": "2de3522225b5d8c9ce105d75a924874bbdeedf8b4424f7b3c1e30ab6a6cc67fb",
-  "byte_size": 94271,
-  "title": "Elections | Williamson County, TX",
+  "fetched_at": "2027-01-02T14:54:20Z",
+  "html_sha256": "d9c97ead377fedec1ee2d3074cf9a77879c9c670ca8ccb075345f3888e79f322",
+  "text_sha256": "fb900566017203d20467d7a6c1ee1c7ba71a8c48b9baed32a0be8cfb0c9cda74",
+  "byte_size": 3198,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "uocava_form",
-      "military_overseas_voter"
-    ],
-    "count": 2
+    "present": false,
+    "terms": [],
+    "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

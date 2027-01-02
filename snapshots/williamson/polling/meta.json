@@ -2,20 +2,19 @@
   "county": "Williamson",
   "page_type": "polling",
   "requested_url": "https://www.wilcotx.gov/VoterLookup",
-  "final_url": "https://apps.wilcotx.gov/elections/voterlookup",
+  "final_url": "https://www.wilcotx.gov/VoterLookup",
   "redirect_chain": [
-    "https://www.wilcotx.gov/VoterLookup",
-    "https://apps.wilcotx.gov/elections/voterlookup"
+    "https://www.wilcotx.gov/VoterLookup"
   ],
-  "http_status": 200,
-  "content_type": "text/html",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2027-01-01T16:10:21Z",
-  "html_sha256": "d74f9a03e983bf9ebda3c36d2913868ac32c610ad0b0ad1277b2abc6d3514aff",
-  "text_sha256": "10e633aff5ff58d9f7268015d171868d505cf4dc74ad34199c719f6fe018d3f6",
-  "byte_size": 4423,
-  "title": null,
+  "fetched_at": "2027-01-02T14:54:20Z",
+  "html_sha256": "ea550efb1d1a3d5953f52096f09af9669f6275f3603bd3ebea05bf198f23f82c",
+  "text_sha256": "0beaa313ba33a7814b0aa3d046ee4e24e8ac3990a7ebd76ff295724a55e8212d",
+  "byte_size": 3198,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -26,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

@@ -2,15 +2,16 @@
   "county": "Pecos",
   "page_type": "polling",
   "requested_url": "https://www.co.pecos.tx.us/pecos-county-precinct-map/",
-  "final_url": "https://www.co.pecos.tx.us/pecos-county-precinct-map/",
+  "final_url": "https://www.co.pecos.tx.us/pecos-county-precinct-map/?doing_wp_cron=1798904125.4935901165008544921875",
   "redirect_chain": [
-    "https://www.co.pecos.tx.us/pecos-county-precinct-map/"
+    "https://www.co.pecos.tx.us/pecos-county-precinct-map/",
+    "https://www.co.pecos.tx.us/pecos-county-precinct-map/?doing_wp_cron=1798904125.4935901165008544921875"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2027-01-01T16:10:21Z",
+  "fetched_at": "2027-01-02T14:54:20Z",
   "html_sha256": "446fcbb3c55770b5522fc3ff1fcea0b5587166aa04c22c1f891935f0d8a79211",
   "text_sha256": "1c913080424765f2de1b5fe9e140df3fa5f5c0ddd5d00e31fa0f98131615d367",
   "byte_size": 20323,

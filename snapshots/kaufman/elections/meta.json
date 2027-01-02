@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2027-01-01T16:10:21Z",
-  "html_sha256": "06d0f99fdcfeae7a8c5f0a857cb4de8b1e85fbf630b40f89e213db72d4f85cb5",
+  "fetched_at": "2027-01-02T14:54:20Z",
+  "html_sha256": "030d7952feae8212c6b79488f4f970fad95ac453c4cc1aaf088ee6297dac96f2",
   "text_sha256": "7c3ad23d38800938cf3ab74d88b3ad4de4d087fd3730215423449ca1588ab487",
-  "byte_size": 88822,
+  "byte_size": 88824,
   "title": "Elections | Kaufman County, TX",
   "noncitizen_voting": {
     "present": false,
