@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2027-01-01T16:10:21Z",
-  "html_sha256": "a76838db8400cf85d66811a582579187827be8dfba5122c7fe6efe8ee72e2813",
-  "text_sha256": "c43ccbb4c9315a2b2657af75ca8193379a79178adfc5056a38ac4357cda56605",
+  "fetched_at": "2027-01-02T15:41:50Z",
+  "html_sha256": "01d23edc3bdbc448b2b8d526de1bba306aa66a0ca8ee2fc8a5223796105de138",
+  "text_sha256": "649b4f926d7e2f81a695bbf643ab7a2aa39304289a27417b36db4892db871199",
   "byte_size": 7020,
   "title": "wichitacountytx.com | 520: Web server is returning an unknown error",
   "noncitizen_voting": {
